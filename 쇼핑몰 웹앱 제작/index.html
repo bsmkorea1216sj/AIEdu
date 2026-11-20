@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LUVÉ — 데일리 파인 주얼리</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body>
+<div class="notice">14K · 18K 파인 주얼리 컬렉션</div>
+<header class="header">
+  <a class="wordmark" href="./" aria-label="LUVÉ 홈">LUVÉ<span>FINE JEWELRY</span></a>
+  <nav aria-label="상품 카테고리"><button data-category="전체">전체</button><button data-category="귀걸이">귀걸이</button><button data-category="목걸이">목걸이</button><button data-category="반지">반지</button><button data-category="팔찌">팔찌</button></nav>
+  <div class="tools"><button id="search-toggle" class="icon-button" aria-label="검색" aria-expanded="false"><i class="search-icon"></i></button><button id="bag-toggle" class="icon-button" aria-label="장바구니"><i class="bag-icon"></i><span id="count">0</span></button></div>
+</header>
+<div id="search-panel" hidden><label for="query">상품 검색</label><input id="query" type="search" placeholder="이름, 소재 또는 카테고리"><button id="search-go">검색</button></div>
+<main>
+  <section class="hero">
+    <div class="hero-copy"><div class="eyebrow">THE EVERYDAY COLLECTION</div><h1>오래 간직할<br>오늘의 빛.</h1><p>매일의 순간을 위한 14K · 18K 골드 주얼리.</p><button data-category="전체" class="primary">컬렉션 둘러보기 <span>↗</span></button></div>
+    <div class="hero-photo"><img src="assets/hero.webp" alt="골드 물방울 목걸이 착용 모습"></div>
+  </section>
+  <section id="catalog" class="catalog" aria-labelledby="catalog-title">
+    <div class="section-head"><div><div class="eyebrow">SHOP THE COLLECTION</div><h2 id="catalog-title">주얼리 컬렉션</h2></div><div class="filters" aria-label="컬렉션 필터"><button data-category="전체" aria-pressed="true">전체</button><button data-category="신상품" aria-pressed="false">신상품</button><button data-category="타임딜" aria-pressed="false">타임딜</button></div></div>
+    <p id="results" role="status"></p><div id="products" class="grid"></div>
+  </section>
+</main>
+<footer><span>LUVÉ</span><p>파인 주얼리 쇼핑몰 프로토타입 · 샘플 상품</p></footer>
+<dialog id="detail" aria-labelledby="detail-title"><button class="close" aria-label="닫기">×</button><div id="detail-content"></div></dialog>
+<dialog id="bag" aria-labelledby="bag-title"><button class="close" aria-label="닫기">×</button><h2 id="bag-title">장바구니</h2><div id="bag-content"></div></dialog>
+</body></html>
