@@ -23,3 +23,11 @@ Codex가 처음 이 저장소를 열면 [`AGENTS.md`](./AGENTS.md)를 먼저 읽
 - [ ] 1일차-B/C: 환경설정 + GitHub 연동 테스트 (학생 실습)
 - [ ] 2일차: DB 연동 + AI 분류·요약 + 알림 + Codex 위임 1건
 - [ ] 3일차: GCP/오라클 배포 + Codex 위임 2건째
+
+
+## 클라우드 아키텍처
+
+- [교육용 사이트 소스](cloud_architecture/)
+- [기존 교육용 배포 사이트](https://bsmkorea1216sj.github.io/cloud_architecture/)
+
+이 폴더는 Cloud Architecture 저장소의 `19b75c5` 소스 스냅샷입니다. 기존 사이트는 원래 저장소의 GitHub Pages 워크플로에서 배포됩니다.
