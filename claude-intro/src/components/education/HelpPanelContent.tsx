@@ -292,7 +292,7 @@ export const HelpPanelContent: React.FC<HelpPanelContentProps> = ({
     const defaultTerms = [
       'Projects',
       'Artifacts',
-      'Claude Code',
+      'Skills (스킬)',
       '환각 (Hallucination)',
       'GitHub Pages',
     ];

@@ -3,11 +3,11 @@ title: '[7교시] 내 폰으로 여는 배포 쇼케이스'
 week: 2
 session: 3
 awsServices:
-  - Claude Code
+  - Claude Web
   - GitHub
   - GitHub Pages
 learningObjectives:
-  - Claude Code로 커밋·푸시하고 GitHub Pages로 웹앱을 무료 배포할 수 있습니다.
+  - GitHub 웹 화면에서 파일을 올리고 GitHub Pages로 웹앱을 무료 배포할 수 있습니다.
   - 배포 URL을 스마트폰에서 열어 실제 CSV로 동작을 확인할 수 있습니다.
   - 개인 웹앱 → 부서 DB 연동 → 전사 RAG로 넓히는 3단계 확장 로드맵을 설명할 수 있습니다.
 ---
@@ -18,6 +18,8 @@ learningObjectives:
 > 강의자료 **10쪽 7교시**의 실습과제입니다. 6교시에 완성한 웹앱을 **GitHub Pages**로 무료 배포하고, 발급된 URL을 **내 스마트폰**에서 열어 CSV를 올려 봅니다. 마지막으로 우수 결과물을 시연하고 현업 확장 로드맵을 정리합니다.
 >
 > **예상 시간**: 약 60분 · **결과물**: `https://내아이디.github.io/csv-webapp/` 배포 URL
+>
+> 프로그램 설치 없이 **브라우저만으로** 배포합니다. Claude 무료 계정과 GitHub 무료 계정이면 충분합니다.
 
 > [!DOWNLOAD]
 > 추가 다운로드는 없습니다. 6교시의 `csv-webapp` 폴더를 그대로 배포합니다.
@@ -31,25 +33,25 @@ learningObjectives:
 > |---|---|
 > | 저장소(Repository) | 프로젝트 파일을 모아 두는 GitHub 폴더 |
 > | 커밋(Commit) | "지금 상태 저장" 기록 |
-> | 푸시(Push) | 내 PC의 커밋을 GitHub로 올리기 |
+> | 업로드(Upload files) | 내 PC의 파일을 GitHub 웹 화면으로 올리기 |
 
 ## 태스크 0: 배포 전 보안 점검
 
-1. Claude Code에 아래를 요청합니다.
+1. claude.ai 새 대화에 6교시의 `index.html`을 올리고 아래를 요청합니다.
 
 ```text
-GitHub에 공개로 올리기 전에 이 폴더를 점검해줘.
-- 개인정보(이름·연락처)가 들어 있는 CSV가 있으면 알려줘
+이 파일을 GitHub에 공개로 올리려고 해. 올리기 전에 점검해줘.
+- 개인정보(이름·연락처)나 실제 데이터가 코드 안에 들어 있으면 알려줘
 - API 키, 비밀번호, 토큰처럼 보이는 문자열이 있으면 알려줘
-- 공개 저장소에 올리면 안 되는 파일은 .gitignore에 넣어줘
+- 데이터를 외부 서버로 보내는 코드가 있으면 알려줘
 ```
 
 > [!IMPORTANT]
-> 공개 저장소는 **전 세계 누구나** 볼 수 있습니다. 실제 회사 CSV는 절대 올리지 않습니다. 웹앱은 사용자가 그때그때 CSV를 올리는 구조이므로 **CSV 없이 `index.html`만** 올려도 됩니다. 샘플 CSV는 가상 데이터라 올려도 괜찮습니다.
+> 공개 저장소는 **전 세계 누구나** 볼 수 있습니다. 실제 회사 CSV는 절대 올리지 않습니다. 웹앱은 사용자가 그때그때 CSV를 올리는 구조이므로 **CSV 없이 `index.html`만** 올리면 됩니다.
 
 ✅ **태스크 완료**: 공개 배포 전에 민감 정보가 없는지 확인했습니다.
 
-## 태스크 1: GitHub 저장소 만들고 푸시하기
+## 태스크 1: GitHub 저장소 만들고 파일 올리기
 
 ### 1.1 저장소 만들기
 
@@ -63,27 +65,21 @@ GitHub에 공개로 올리기 전에 이 폴더를 점검해줘.
 | 공개 범위 | **Public** (무료 GitHub Pages는 공개 저장소 필요) |
 | Add a README | 체크 안 함 |
 
-4. 만들어진 페이지의 주소 `https://github.com/내아이디/csv-webapp.git`을 복사합니다.
+### 1.2 웹 화면에서 파일 올리기
 
-### 1.2 Claude Code로 커밋·푸시
+4. 만들어진 저장소 화면에서 **uploading an existing file** 링크(또는 **Add file → Upload files**)를 누릅니다.
 
-5. Claude Code에 요청합니다.
+5. 바탕화면 `csv-webapp` 폴더의 `index.html`을 끌어다 놓습니다. 파일 이름이 반드시 `index.html`이어야 주소로 바로 열립니다.
 
-```text
-이 폴더를 git 저장소로 만들고 첫 커밋을 해줘. 커밋 메시지는 "CSV BI 웹앱 1차 완성".
-그다음 원격 저장소 https://github.com/내아이디/csv-webapp.git 를 연결하고 main 브랜치로 푸시해줘.
-```
+6. 아래 **Commit changes** 칸에 `CSV BI 웹앱 1차 완성`이라고 적고 [[Commit changes]]를 누릅니다.
 
-6. 푸시할 때 GitHub 로그인 창이 뜨면 **브라우저로 로그인**을 승인합니다.
+> [!CONCEPT] 커밋(Commit)이란?
+>
+> "지금 상태를 저장하고 기록을 남긴다"는 뜻입니다. 파일을 올릴 때마다 커밋이 하나씩 쌓여, 언제 무엇을 바꿨는지 GitHub에 기록됩니다.
 
-> [!TROUBLESHOOTING]
-> - `git` 명령을 찾을 수 없다고 나오면: [Git 설치](https://git-scm.com/downloads) 후 VS Code를 다시 엽니다.
-> - 로그인 창이 안 뜨고 인증 오류가 나면: Claude Code에 오류 문구를 붙여 넣고 "GitHub 인증을 해결해줘"라고 요청합니다. GitHub CLI(`gh auth login`)로 로그인하는 방법을 안내받을 수 있습니다.
-> - **시간이 부족하면 대안**: GitHub 저장소 화면의 **Add file → Upload files**로 `index.html`을 끌어다 놓고 [[Commit changes]]를 누릅니다.
+7. 저장소 첫 화면에 `index.html`이 보이면 성공입니다.
 
-7. GitHub 저장소 페이지를 새로고침해 `index.html`이 올라갔는지 확인합니다.
-
-✅ **태스크 완료**: 웹앱 코드를 GitHub 저장소에 올렸습니다.
+✅ **태스크 완료**: 웹앱 파일을 GitHub 저장소에 올렸습니다.
 
 ## 태스크 2: GitHub Pages 활성화 & 내 폰으로 접속
 
@@ -114,7 +110,7 @@ GitHub에 공개로 올리기 전에 이 폴더를 점검해줘.
 | ☐ | 스마트폰에서 CSV를 올리면 카드·차트·알람이 동작한다 |
 
 > [!NOTE]
-> 코드를 고친 뒤 다시 배포하려면 Claude Code에 "변경 사항 커밋하고 푸시해줘" 한 줄이면 됩니다. 1~2분 뒤 같은 주소에 반영됩니다.
+> 코드를 고친 뒤 다시 배포하려면 새 `index.html`을 같은 방법(**Add file → Upload files**)으로 올리고 커밋하면 됩니다. 같은 이름의 파일은 덮어쓰고, 1~2분 뒤 같은 주소에 반영됩니다.
 
 ✅ **태스크 완료**: 내 웹앱을 무료 URL로 배포하고 스마트폰에서 열었습니다.
 

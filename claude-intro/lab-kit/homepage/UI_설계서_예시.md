@@ -1,7 +1,7 @@
 # UI 설계서 — 나만의 업무 홈페이지 (예시: 트랙 A 생산관리팀)
 
-> 5교시 태스크 2에서 Claude Code와 대화하며 만드는 `ui-spec.md`의 예시입니다.
-> 태스크 4에서 Claude Code는 이 파일을 읽고 Apps Script 코드(`Code.gs`, `Index.html`)를 만듭니다.
+> 5교시 태스크 2에서 클로드 웹 대화로 만드는 `ui-spec.md`의 예시입니다.
+> 태스크 4에서 클로드는 이 설계서를 읽고 Apps Script 코드(`Code.gs`, `Index.html`)를 만듭니다.
 
 ## 1. 목적
 - 누가 보나: 교대 근무자, 생산관리팀장 (PC와 스마트폰)
