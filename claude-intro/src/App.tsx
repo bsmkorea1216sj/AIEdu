@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import {
-  BrowserRouter as Router,
+  BrowserRouter,
+  HashRouter,
   Routes,
   Route,
   useLocation,
@@ -98,8 +99,12 @@ function AppContent() {
 
 function App() {
   // Vite 환경 변수: 프로덕션 빌드 시 base 경로 적용
-  const basename =
-    import.meta.env.MODE === 'production' ? '/AIEdu' : '/';
+  // claude.ai 아티팩트로 배포할 때는 주소 경로를 바꿀 수 없어 # 주소(HashRouter)를 쓴다
+  const isArtifact = import.meta.env.VITE_TARGET === 'artifact';
+  const Router = isArtifact ? HashRouter : BrowserRouter;
+  const basename = isArtifact
+    ? undefined
+    : import.meta.env.MODE === 'production' ? '/AIEdu' : '/';
 
   return (
     <ThemeProvider>

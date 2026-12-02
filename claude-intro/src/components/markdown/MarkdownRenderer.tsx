@@ -1,4 +1,5 @@
 import React, { useState, useCallback } from 'react';
+import { downloadFile, resolveFileUrl } from '@/utils/download';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import rehypeRaw from 'rehype-raw';
@@ -913,7 +914,14 @@ export const MarkdownRenderer: React.FC<MarkdownRendererProps> = ({
       // 사이트 내부 파일 링크(/files/...)는 배포 base 경로를 붙인다
       if (href?.startsWith('/files/')) {
         return (
-          <a href={`${import.meta.env.BASE_URL}${href.slice(1)}`} download>
+          <a
+            href={resolveFileUrl(href)}
+            download
+            onClick={(e) => {
+              e.preventDefault();
+              void downloadFile(href, href.split('/').pop() || 'download');
+            }}
+          >
             {children}
           </a>
         );

@@ -24,3 +24,24 @@ if (typeof (globalThis as any)['global'] === 'undefined') {
 }
 
 export { BufferPolyfill as Buffer }
+
+// 브라우저 저장소를 쓸 수 없는 환경(비공개 창, 샌드박스)에서도 화면이 멈추지 않도록 메모리 저장소로 대신한다
+(['localStorage', 'sessionStorage'] as const).forEach((name) => {
+  try {
+    const s = window[name];
+    const k = '__probe__';
+    s.setItem(k, '1');
+    s.removeItem(k);
+  } catch {
+    const mem = new Map<string, string>();
+    const fallback = {
+      getItem: (k: string) => (mem.has(k) ? (mem.get(k) as string) : null),
+      setItem: (k: string, v: string) => void mem.set(k, String(v)),
+      removeItem: (k: string) => void mem.delete(k),
+      clear: () => mem.clear(),
+      key: (i: number) => Array.from(mem.keys())[i] ?? null,
+      get length() { return mem.size; },
+    };
+    try { Object.defineProperty(window, name, { value: fallback, configurable: true }); } catch { /* 무시 */ }
+  }
+});

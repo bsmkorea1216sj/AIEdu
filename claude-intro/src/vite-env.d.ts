@@ -3,6 +3,7 @@
 interface ImportMetaEnv {
   readonly MODE: string;
   readonly BASE_URL: string;
+  readonly VITE_TARGET?: string;
   readonly PROD: boolean;
   readonly DEV: boolean;
   readonly SSR: boolean;

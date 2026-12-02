@@ -6,6 +6,7 @@ import {
   Icon,
   Box,
 } from '@cloudscape-design/components';
+import { downloadFile } from '@/utils/download';
 import '@/styles/download-files.css';
 import '@/styles/download-button-override.css';
 
@@ -36,12 +37,7 @@ export const FileDownload: React.FC<FileDownloadProps> = ({
     : `${import.meta.env.BASE_URL}${downloadUrl.replace(/^\//, '')}`;
 
   const handleDownload = () => {
-    const link = document.createElement('a');
-    link.href = fullDownloadUrl;
-    link.download = fileName;
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
+    void downloadFile(fullDownloadUrl, fileName);
   };
 
   return (
