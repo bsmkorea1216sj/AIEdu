@@ -24,14 +24,14 @@ export const siteConfig = {
 
     // 과정 개요
     courseOverview:
-        '본 과정은 코딩 경험이 없는 실무자가 클로드(Claude)로 반복 업무를 자동화하는 실습 중심 과정이다. 전반부(1~4교시)는 클로드 웹의 스타일·Projects·Artifacts로 실무 CSV를 분석하고 검증하며, 후반부(5~7교시)는 클로드 코드로 CSV 분석 웹앱을 만들어 GitHub Pages로 무료 배포한다.',
+        '본 과정은 코딩 경험이 없는 실무자가 클로드(Claude)로 반복 업무를 자동화하는 실습 중심 과정이다. 전반부(1~4교시)는 클로드 웹의 스타일·Projects·Artifacts로 실무 CSV를 분석하고 검증하며, 후반부(5~7교시)는 클로드 코드로 UI를 설계해 CSV·구글시트·Apps Script로 나만의 홈페이지를 만들고, CSV 분석 웹앱을 GitHub Pages로 무료 배포한다.',
 
     // 수업목표
     courseObjectives: [
         '프롬프트 4요소(역할·맥락·제약조건·출력형식)와 스타일로 업무 문서를 원하는 말투로 만든다.',
         'Projects에 사내 양식과 판단 기준을 등록해 CSV 주간 리포트를 규격화한다.',
         'Artifacts로 대시보드 시안을 만들고, 환각·개인정보 위험을 통제하는 프롬프트를 적용한다.',
-        '클로드 코드로 CSV 분석 웹앱을 만들고 GitHub Pages로 배포해 스마트폰에서 연다.',
+        '바이브코딩과 Apps Script로 CSV 기반 나만의 홈페이지를 만들고, CSV 분석 웹앱을 GitHub Pages로 배포해 스마트폰에서 연다.',
     ],
 
     // 홈 페이지 피처 아이콘

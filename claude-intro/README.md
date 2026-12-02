@@ -6,6 +6,7 @@
 - 배포 주소: https://bsmkorea1216sj.github.io/AIEdu/
 - 교시별 주소: `https://bsmkorea1216sj.github.io/AIEdu/week/{PART}/session/{순서}` (예: 2교시 = `/week/1/session/2`)
 - 강의 슬라이드: https://docs.google.com/presentation/d/1MREnJb7XAv1yxVP9LSbUQWF4khwpEy_A/edit
+- **GitHub에서 따라하기: [📘 클로드 입문 가이드북](./guidebook/README.md)**
 
 ## 구성
 
@@ -15,12 +16,13 @@
 | | 1-2 | 2교시 | CSV 분석 & Projects | `public/content/week1/1-2-csv-projects.md` |
 | | 1-3 | 3교시 | Artifacts 대시보드 | `public/content/week1/1-3-artifacts-dashboard.md` |
 | | 1-4 | 4교시 | 환각 검증·PII·PRD | `public/content/week1/1-4-verify-prd.md` |
-| 2. Claude Code | 2-1 | 5교시 | Claude Code 입문 | `public/content/week2/2-1-claude-code-start.md` |
+| 2. Claude Code | 2-1 | 5교시 | CSV로 나만의 홈페이지 (Apps Script) | `public/content/week2/2-1-csv-homepage.md` |
 | | 2-2 | 6교시 | BI 웹앱 풀코스 | `public/content/week2/2-2-bi-webapp.md` |
 | | 2-3 | 7교시 | GitHub Pages 배포 | `public/content/week2/2-3-github-pages.md` |
 
 ```
 claude-intro/
+├─ guidebook/           # GitHub에서 읽는 교시별 따라하기 (public/content에서 자동 생성)
 ├─ public/content/        # 교시별 실습 가이드 (마크다운) + setup.md(사전 준비)
 ├─ public/files/          # 교시별 실습 키트 zip (사이트에서 다운로드)
 ├─ lab-kit/               # 실습 키트 원본
@@ -43,6 +45,7 @@ claude-intro/
 cd claude-intro
 python3 lab-kit/tools/make_sample_data.py lab-kit
 python3 lab-kit/tools/build_kits.py
+python3 lab-kit/tools/build_guidebook.py   # 가이드북 다시 만들기
 ```
 
 ## 로컬 실행 / 배포

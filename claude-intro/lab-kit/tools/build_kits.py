@@ -12,7 +12,9 @@ KITS = {
     "week1/week1-2-csv-projects-kit.zip": [f"{D}/스톱워치_대결_설비점검.csv", *TRACKS,
                                            f"{P}/주간_요약_리포트_양식.md", f"{P}/임계치_판단기준표.md"],
     "week1/week1-4-verify-prd-kit.zip": [*TRAPS, f"{M}/PRD_템플릿.md"],
-    "week2/week2-1-claude-code-start-kit.zip": [f"{M}/PRD_예시_트랙A.md", *TRACKS, *TRAPS],
+    "week2/week2-1-csv-homepage-kit.zip": [f"{KIT}/homepage/홈페이지_콘텐츠.csv", f"{KIT}/homepage/UI_설계서_예시.md",
+                                          f"{KIT}/homepage/Code.gs", f"{KIT}/homepage/Index.html", *TRACKS],
+    "week2/week2-2-bi-webapp-kit.zip": [f"{M}/PRD_예시_트랙A.md", *TRACKS, *TRAPS],
 }
 for name, files in KITS.items():
     path = os.path.join(OUT, name)

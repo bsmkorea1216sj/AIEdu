@@ -97,20 +97,20 @@ export const curriculum: WeekCurriculum[] = [
     week: 2,
     title: 'Claude Code 바이브코딩 & 배포',
     description:
-      '후반부(5~7교시): VS Code + Claude Code, CSV BI 웹앱 완성, GitHub Pages 배포',
+      '후반부(5~7교시): CSV로 나만의 홈페이지(Apps Script), CSV BI 웹앱 완성, GitHub Pages 배포',
     sessions: [
       {
         session: 1,
         type: 'lab',
-        title: '[5교시] 코딩 0% 바이브코딩 입문 — Claude Code',
+        title: '[5교시] CSV로 나만의 홈페이지 만들기 — 바이브코딩 × Apps Script',
         hasContent: true,
-        markdownPath: '/content/week2/2-1-claude-code-start.md',
-        description: 'VS Code·Claude Code 세팅, PRD.md 투입, CSV 뷰어 첫 화면 구동',
-        awsServices: ['Claude Code', 'VS Code', 'PapaParse'],
+        markdownPath: '/content/week2/2-1-csv-homepage.md',
+        description: 'UI 설계(바이브코딩) → CSV를 구글시트로 → Apps Script 연결 → 웹앱 배포',
+        awsServices: ['Claude Code', 'Google Sheets', 'Google Apps Script'],
         learningObjectives: [
-          'VS Code 터미널에서 Claude Code를 설치·실행할 수 있습니다.',
-          'PRD.md를 근거로 첫 명령을 내려 CSV 뷰어를 만들 수 있습니다.',
-          '데이터가 브라우저 안에서만 처리되는 구조를 설명할 수 있습니다.',
+          '바이브코딩으로 원하는 화면을 말로 설명해 UI 설계서(ui-spec.md)를 만들 수 있습니다.',
+          '트랙 CSV와 콘텐츠 CSV를 구글시트로 가져와 홈페이지의 데이터로 쓸 수 있습니다.',
+          'Claude Code가 만든 Apps Script 코드로 웹앱을 배포해 나만의 홈페이지 URL을 만들 수 있습니다.',
         ],
       },
       {
@@ -119,7 +119,7 @@ export const curriculum: WeekCurriculum[] = [
         title: '[6교시] 실무용 BI 웹앱 풀코스',
         hasContent: true,
         markdownPath: '/content/week2/2-2-bi-webapp.md',
-        description: 'KPI·차트·임계치 알람, 리포트 모드 전환, 인코딩·결측치·모바일 디버깅',
+        description: 'CSV 드래그&드롭 웹앱 뼈대, KPI·차트·임계치 알람, 리포트 모드 전환, 디버깅',
         awsServices: ['Claude Code', 'Chart.js', 'PapaParse'],
         learningObjectives: [
           'KPI 카드·차트·임계치 알람 배지를 자연어로 구현할 수 있습니다.',
@@ -142,7 +142,7 @@ export const curriculum: WeekCurriculum[] = [
         ],
       },
     ],
-    prerequisites: ['PART 1 완료 (PRD.md)', 'VS Code·Node.js 설치', 'GitHub 계정'],
+    prerequisites: ['PART 1 완료 (PRD.md)', 'VS Code 설치', 'Google 계정', 'GitHub 계정'],
     estimatedTime: '180분',
     difficulty: 'beginner',
   },

@@ -7,7 +7,7 @@
 
 ## 다른 과정
 
-- [`claude-intro/`](./claude-intro) — 한국스마트미디어협회- 클로드 입문교육 (7시간, 실습 가이드 사이트: https://bsmkorea1216sj.github.io/AIEdu/)
+- [`claude-intro/`](./claude-intro) — 한국스마트미디어협회- 클로드 입문교육 (7시간) — [📘 따라하기 가이드북](./claude-intro/guidebook/README.md) · 웹: https://bsmkorea1216sj.github.io/AIEdu/
 
 ## 에이전트 협업 방식
 

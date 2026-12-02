@@ -10,6 +10,7 @@ title: '사전 준비 & 실습 키트'
 | 계정 | 용도 | 비고 |
 |---|---|---|
 | **Claude Pro 이상** 유료 계정 | Styles·Projects·Artifacts, 5~7교시 Claude Code | 무료 플랜은 Claude Code를 쓸 수 없습니다 |
+| **Google** 계정 | 5교시 구글시트 · Apps Script 홈페이지 | Gmail 계정이면 됩니다 |
 | **GitHub** 무료 계정 | 7교시 GitHub Pages 배포 | [github.com](https://github.com)에서 **사전 가입 필수** |
 
 ## 2. 노트북 & 소프트웨어
@@ -37,10 +38,11 @@ title: '사전 준비 & 실습 키트'
 | 1교시 | [week1-1-prompt-style-kit.zip](/files/week1/week1-1-prompt-style-kit.zip) | 회의메모, 스타일용 글 샘플 |
 | 2교시 | [week1-2-csv-projects-kit.zip](/files/week1/week1-2-csv-projects-kit.zip) | 트랙별 샘플 CSV 3종, 스톱워치 CSV, Projects 지식 파일 2종 |
 | 4교시 | [week1-4-verify-prd-kit.zip](/files/week1/week1-4-verify-prd-kit.zip) | 함정 CSV 3종, PRD 템플릿 |
-| 5교시 | [week2-1-claude-code-start-kit.zip](/files/week2/week2-1-claude-code-start-kit.zip) | 예시 PRD, 샘플·함정 CSV |
+| 5교시 | [week2-1-csv-homepage-kit.zip](/files/week2/week2-1-csv-homepage-kit.zip) | 홈페이지 콘텐츠 CSV, UI 설계서 예시, Apps Script 참고 코드, 트랙 CSV |
+| 6교시 | [week2-2-bi-webapp-kit.zip](/files/week2/week2-2-bi-webapp-kit.zip) | 예시 PRD, 샘플·함정 CSV |
 
 - 모든 CSV는 **가상 데이터**이며 UTF-8(BOM)로 저장되어 있습니다.
-- 3·6·7교시는 앞 교시 결과물을 그대로 이어서 씁니다.
+- 3·7교시는 앞 교시 결과물을 그대로 이어서 씁니다.
 
 ## 4. 직군별 실습 트랙 (택 1)
 
