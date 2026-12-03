@@ -632,7 +632,7 @@ CSV에서 개인정보로 볼 수 있는 열을 골라주고, 각각 삭제/가�
 9. 아래 PRD 템플릿을 복사해 2교시 Project 대화에 붙여 넣고, 이어서 아래처럼 요청합니다.
 
 <!-- sample: materials/PRD_템플릿.md -->
-**📄 PRD_템플릿.md** (46줄) · [GitHub에서 보기](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/materials/PRD_%ED%85%9C%ED%94%8C%EB%A6%BF.md)
+**📄 PRD_템플릿.md** (46줄) · [파일 보기](https://drive.google.com/file/d/1sNmY2UFyl0LVMqXdyB6p8kwfDyFHvXvr/view)
 
 <details><summary>📂 펼쳐 보기 (46줄) — 펼친 뒤 상자 오른쪽 위 복사 버튼</summary>
 

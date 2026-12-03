@@ -50,7 +50,7 @@
 1. claude.ai에서 2교시에 만든 프로젝트를 열고 **새 대화**를 엽니다. 4교시에 저장한 `PRD.md` 내용을 대화에 붙여 넣습니다. 없으면 아래 예시 PRD를 복사해 붙여 넣습니다.
 
 <!-- sample: materials/PRD_예시_트랙A.md -->
-**📄 PRD_예시_트랙A.md** (53줄) · [GitHub에서 보기](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/materials/PRD_%EC%98%88%EC%8B%9C_%ED%8A%B8%EB%9E%99A.md)
+**📄 PRD_예시_트랙A.md** (53줄) · [파일 보기](https://drive.google.com/file/d/1pxR2ZX7E7U3rHSsmC55uVo0QvtEdJYbL/view)
 
 <details><summary>📂 펼쳐 보기 (53줄) — 펼친 뒤 상자 오른쪽 위 복사 버튼</summary>
 

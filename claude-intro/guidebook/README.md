@@ -35,9 +35,9 @@
 
 | 트랙 | 샘플 CSV | 핵심 알람 |
 |---|---|---|
-| **A** 제조·설비·품질 | [트랙A_설비점검_로그.csv](../lab-kit/data/트랙A_설비점검_로그.csv) | 온도 100℃ 이상, 진동 7.1mm/s 이상, 메모 이상 징후 |
-| **B** 영업·마케팅·CS | [트랙B_월간_매출_및_고객VOC.csv](../lab-kit/data/트랙B_월간_매출_및_고객VOC.csv) | 전월 대비 매출 30% 이상 급락, 초기 불량 반품 |
-| **C** 경영지원·인사·총무 | [트랙C_부서별_경비_및_근태.csv](../lab-kit/data/트랙C_부서별_경비_및_근태.csv) | 예산 초과, 심야·휴일 사용, 중복결제 의심 |
+| **A** 제조·설비·품질 | [트랙A_설비점검_로그.csv](https://docs.google.com/spreadsheets/d/1B9G0rx6I0O33bPjYnhPTI7x5E-abSaadZaN-XdtHoM0/edit) | 온도 100℃ 이상, 진동 7.1mm/s 이상, 메모 이상 징후 |
+| **B** 영업·마케팅·CS | [트랙B_월간_매출_및_고객VOC.csv](https://docs.google.com/spreadsheets/d/1SFpkMn27IxcXPkSIFeaDK9qgn7i9Zzyo0Me-CngbVoE/edit) | 전월 대비 매출 30% 이상 급락, 초기 불량 반품 |
+| **C** 경영지원·인사·총무 | [트랙C_부서별_경비_및_근태.csv](https://docs.google.com/spreadsheets/d/1Se7X9bO2_2dO9RCx70oOvDTKH1O3F-AUOmcslh9al-E/edit) | 예산 초과, 심야·휴일 사용, 중복결제 의심 |
 
 ## 샘플 자료 전체 목록
 
@@ -45,18 +45,18 @@
 
 | 교시 | 파일 | 용도 |
 |---|---|---|
-| 1 | [1교시_회의메모.txt](../lab-kit/materials/1교시_회의메모.txt) | 톤 변신·주간보고 재료 |
-| 1 | [1교시_샘플_보고서_이메일.md](../lab-kit/materials/1교시_샘플_보고서_이메일.md) | 말투 스킬 만들기용 글 샘플 |
-| 2 | [스톱워치_대결_설비점검.csv](../lab-kit/data/스톱워치_대결_설비점검.csv) | 사람 vs 클로드 이상치 찾기 (30행) |
-| 2 | [주간_요약_리포트_양식.md](../lab-kit/project-knowledge/주간_요약_리포트_양식.md) | Projects 지식 ① 사내 보고서 양식 |
-| 2 | [임계치_판단기준표.md](../lab-kit/project-knowledge/임계치_판단기준표.md) | Projects 지식 ② 트랙별 알람 기준 |
-| 2~7 | [lab-kit/data/](../lab-kit/data/) | 트랙 A·B·C 샘플 CSV |
-| 4 | 함정 CSV 3종 ([A](../lab-kit/data/함정_트랙A_설비점검_로그.csv) · [B](../lab-kit/data/함정_트랙B_월간_매출_및_고객VOC.csv) · [C](../lab-kit/data/함정_트랙C_부서별_경비_및_근태.csv)) | 누락·훼손 데이터로 환각 확인 |
-| 4·6 | [PRD_템플릿.md](../lab-kit/materials/PRD_템플릿.md) · [PRD_예시_트랙A.md](../lab-kit/materials/PRD_예시_트랙A.md) | 웹앱 기능 명세서 |
-| 5 | [홈페이지_콘텐츠.csv](../lab-kit/homepage/홈페이지_콘텐츠.csv) | 홈페이지 문구 (구글시트 '홈' 탭) |
-| 5 | [UI_설계서_예시.md](../lab-kit/homepage/UI_설계서_예시.md) | 바이브코딩으로 만드는 화면 설계서 예시 |
-| 5 | [Code.gs](../lab-kit/homepage/Code.gs) · [Index.html](../lab-kit/homepage/Index.html) | Apps Script 홈페이지 참고용 완성본 |
-| 6 | [sample-app/index.html](../public/sample-app/index.html) | CSV BI 웹앱 참고용 완성본 ([바로 열기](https://bsmkorea1216sj.github.io/AIEdu/sample-app/)) |
+| 1 | [1교시_회의메모.txt](https://drive.google.com/file/d/1JoWj9WHwRK4mnwAIoIacDydo5ThtT0Av/view) | 톤 변신·주간보고 재료 |
+| 1 | [1교시_샘플_실무보고체.md](https://drive.google.com/file/d/10z-pA7Gpx5IyYj6vn3pjhjj-gT4DRsPK/view) | 실습 ① 말투 스킬(실무보고체)용 글 샘플 2건 |
+| 1 | [1교시_샘플_임원3줄요약체.md](https://drive.google.com/file/d/1WdcCYQE3zzXcl9XVtz9wMfSow7z_grGH/view) | 실습 ② 말투 스킬(임원_3줄요약체)용 글 샘플 2건 |
+| 2 | [스톱워치_대결_설비점검.csv](https://docs.google.com/spreadsheets/d/1wo-3-H7LAn68W0yj-GSoNRPm5gdpFkH7ZkBvYDixFk4/edit) | 사람 vs 클로드 이상치 찾기 (30행) |
+| 2 | [주간_요약_리포트_양식.md](https://drive.google.com/file/d/1ARTTIqJ__LVWLFxO4riQhxYYY0u0Yj0-/view) | Projects 지식 ① 사내 보고서 양식 |
+| 2 | [임계치_판단기준표.md](https://drive.google.com/file/d/1WQeubzuwX89uQB_I8T7_d0zwsdLMmUDl/view) | Projects 지식 ② 트랙별 알람 기준 |
+| 4 | 함정 CSV 3종 ([A](https://docs.google.com/spreadsheets/d/185G1GyidXHs5IL6aqwoXdoGoHbfFvjtmSxUBacV6ZuE/edit) · [B](https://docs.google.com/spreadsheets/d/1L4EdXj-ZbgJBZBCgcdqYbQUCzFrarUiZnxcOjdywhSA/edit) · [C](https://docs.google.com/spreadsheets/d/1cpBNNeW0Zp0sKHpCvjfxzQBfDhXQPYNA0egXhDi-7lI/edit)) | 누락·훼손 데이터로 환각 확인 |
+| 4·6 | [PRD_템플릿.md](https://drive.google.com/file/d/1sNmY2UFyl0LVMqXdyB6p8kwfDyFHvXvr/view) · [PRD_예시_트랙A.md](https://drive.google.com/file/d/1pxR2ZX7E7U3rHSsmC55uVo0QvtEdJYbL/view) | 웹앱 기능 명세서 |
+| 5 | [홈페이지_콘텐츠.csv](https://drive.google.com/file/d/16IS50tBPSMW3G8dU7y1F9lzUiA0CPWOF/view) | 홈페이지 문구 (구글시트 '홈' 탭) |
+| 5 | [UI_설계서_예시.md](https://drive.google.com/file/d/1WwaanUi6KdS9xIgNav-lc9G7ERs27LaG/view) | 바이브코딩으로 만드는 화면 설계서 예시 |
+| 5 | [Code.gs](https://drive.google.com/file/d/1_OEFuNo1VJPwTTgtp5Ek_0650i7lEc8m/view) · [Index.html](https://drive.google.com/file/d/1qFIc41BwIQvBSEI8eslk2liApU4NDa7P/view) | Apps Script 홈페이지 참고용 완성본 |
+| 6 | sample-app/index.html | CSV BI 웹앱 참고용 완성본 ([바로 열기](https://bsmkorea1216sj.github.io/AIEdu/sample-app/)) |
 
 
 ## 공유 구글시트 (보기 전용)

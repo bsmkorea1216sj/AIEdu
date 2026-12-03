@@ -21,6 +21,12 @@ SITE_PATH = {"00-setup": "/setup", "01-prompt-style": "/week/1/session/1", "02-c
              "03-artifacts-dashboard": "/week/1/session/3", "04-verify-prd": "/week/1/session/4",
              "05-csv-homepage": "/week/2/session/1", "06-bi-webapp": "/week/2/session/2", "07-github-pages": "/week/2/session/3"}
 
+import json
+_D = json.load(open(os.path.join(ROOT, "lab-kit/drive.json"), encoding="utf-8"))
+_S = json.load(open(os.path.join(ROOT, "lab-kit/sheets.json"), encoding="utf-8"))
+DRIVE_URL = {os.path.basename(k): f"https://drive.google.com/file/d/{v}/view" for k, v in _D.items()}
+SHEET_URL = {os.path.basename(k): f"https://docs.google.com/spreadsheets/d/{v}/edit" for k, v in _S.items() if k.endswith(".csv")}
+
 # lab-kit 안의 실습 파일 이름 → 경로 (강사용 폴더 제외)
 KIT = {}
 for d, _, fs in os.walk(os.path.join(ROOT, "lab-kit")):
@@ -62,7 +68,7 @@ def convert_block(lines):
     if kind == "TROUBLESHOOTING":
         return ["> [!WARNING]", "> **문제가 생기면**"] + body
     if kind == "DOWNLOAD":
-        out = ["> [!TIP]", "> **📦 실습 자료** — 파일 이름을 누르면 GitHub에서 열립니다. 내려받으려면 파일 화면 오른쪽 위의 다운로드(Download raw file) 버튼을 누릅니다."]
+        out = ["> [!TIP]", "> **📦 실습 자료** — 파일 이름을 누르면 구글 드라이브에서 열립니다."]
         for b in body:
             zm = re.match(r"^>\s*\[([^\]]+)\]\((/files/[^)]+)\)\s*$", b)
             if zm:
@@ -70,7 +76,8 @@ def convert_block(lines):
                 continue
             def link(mm):
                 name = mm.group(1)
-                return f"[`{name}`]({rel(KIT[name])})" if name in KIT else mm.group(0)
+                url = DRIVE_URL.get(name) or SHEET_URL.get(name)
+                return f"[`{name}`]({url})" if url else mm.group(0)
             out.append(re.sub(r"`([^`]+)`", link, b, count=1))
         return out
     return lines
