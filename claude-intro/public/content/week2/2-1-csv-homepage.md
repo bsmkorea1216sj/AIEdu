@@ -21,13 +21,12 @@ learningObjectives:
 >
 > **예상 시간**: 약 60분 · **결과물**: `ui-spec.md`, 구글시트(홈·데이터 탭), 홈페이지 웹앱 URL
 
-> [!DOWNLOAD]
-> [week2-1-csv-homepage-kit.zip](/files/week2/week2-1-csv-homepage-kit.zip)
-> - `홈페이지_콘텐츠.csv` - 홈페이지 제목·소개·공지·링크·문의 문구 (구글시트 '홈' 탭용)
-> - `UI_설계서_예시.md` - 태스크 2에서 만드는 ui-spec.md의 완성 예시
-> - `Code.gs` - Apps Script 서버 코드 참고용 완성본 (시트 읽기 + 웹앱 화면 연결)
-> - `Index.html` - 홈페이지 화면 참고용 완성본
-> - `트랙A·B·C CSV` - 2교시와 같은 트랙 샘플 CSV 3종 (구글시트 '데이터' 탭용)
+> [!NOTE]
+> **실습 자료는 단계 안에 들어 있습니다.** 회색 상자의 **복사** 버튼으로 복사해 프로젝트와 구글시트에 붙여 넣습니다. 내려받을 파일은 없습니다.
+> - `홈페이지_콘텐츠.csv` - 홈페이지 제목·소개·공지·링크·문의 문구 → 3번 단계
+> - 내 트랙 CSV - 2교시 태스크 0에서 다시 복사
+> - `UI_설계서_예시.md` - 태스크 2에서 비교용
+> - `Code.gs` · `Index.html` - 막혔을 때 비교하는 참고용 완성본 (태스크 4 끝)
 
 > [!ARCHITECTURE] 오늘 만드는 구조
 >
@@ -54,7 +53,21 @@ learningObjectives:
 
 2. claude.ai에서 **Projects → 새 프로젝트**를 만들고 이름을 `나만의 홈페이지`로 정합니다. (무료 계정은 5개까지이니 필요하면 지난 연습용 프로젝트를 정리합니다.)
 
-3. 프로젝트 **지식**에 실습 키트의 `홈페이지_콘텐츠.csv`와 **내 트랙 CSV**를 올립니다.
+3. 프로젝트 **지식 → 텍스트 추가**로 아래 `홈페이지_콘텐츠.csv`와 **내 트랙 CSV**(2교시 태스크 0에서 복사)를 하나씩 붙여 넣습니다. 제목은 파일 이름과 같게 적습니다.
+
+<!-- sample: homepage/홈페이지_콘텐츠.csv -->
+**📄 홈페이지_콘텐츠.csv** (7줄 · 데이터 6행) · [GitHub에서 표로 보기](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/homepage/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80_%EC%BD%98%ED%85%90%EC%B8%A0.csv) · [원본 주소(raw)](https://raw.githubusercontent.com/bsmkorea1216sj/AIEdu/main/claude-intro/lab-kit/homepage/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80_%EC%BD%98%ED%85%90%EC%B8%A0.csv)
+
+```csv
+구역,제목,내용,링크,순서
+헤더,생산관리팀 설비 현황 홈,교대 근무자와 팀장이 함께 보는 우리 팀 홈페이지,,1
+소개,우리 팀은,A~D 4개 설비를 하루 4번(08·12·16·20시) 점검합니다. 이 홈페이지는 구글시트의 '데이터' 탭을 그대로 보여 줍니다.,,2
+공지,12/15 정기 설비 점검,A-프레스·B-냉각수펌프 라인 정지 (09~17시),,3
+공지,C-사출기 히터 부품 입고,12/2 입고 예정. 교체 전까지 2시간마다 온도를 수기로 확인합니다.,,4
+링크,점검 판단 기준표,온도·진동 임계치와 조치 기준,https://bsmkorea1216sj.github.io/AIEdu/setup,5
+문의,담당자,생산관리팀 김OO (내선 1234),,6
+```
+<!-- /sample -->
 
 4. 프로젝트 **지침**에 아래를 붙여 넣습니다.
 
@@ -98,21 +111,76 @@ learningObjectives:
 ```
 
 > [!NOTE]
-> 막히면 실습 키트의 `UI_설계서_예시.md`를 열어 비교합니다. 설계서에 **데이터가 어디서 오는지(시트 탭 이름·열 이름)** 가 적혀 있어야 다음 태스크에서 코드가 한 번에 맞게 나옵니다.
+> 막히면 아래 `UI_설계서_예시.md`와 비교합니다. 설계서에 **데이터가 어디서 오는지(시트 탭 이름·열 이름)** 가 적혀 있어야 다음 태스크에서 코드가 한 번에 맞게 나옵니다.
+
+<!-- sample: homepage/UI_설계서_예시.md -->
+**📄 UI_설계서_예시.md** (48줄) · [GitHub에서 보기](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/homepage/UI_%EC%84%A4%EA%B3%84%EC%84%9C_%EC%98%88%EC%8B%9C.md)
+
+````markdown
+# UI 설계서 — 나만의 업무 홈페이지 (예시: 트랙 A 생산관리팀)
+
+> 5교시 태스크 2에서 클로드 웹 대화로 만드는 `ui-spec.md`의 예시입니다.
+> 태스크 4에서 클로드는 이 설계서를 읽고 Apps Script 코드(`Code.gs`, `Index.html`)를 만듭니다.
+
+## 1. 목적
+- 누가 보나: 교대 근무자, 생산관리팀장 (PC와 스마트폰)
+- 무엇을 보나: 우리 팀 소개·공지, 이번 주 설비 점검 현황
+- 데이터 출처: 구글시트 한 개
+  - `홈` 탭 = `홈페이지_콘텐츠.csv` (구역, 제목, 내용, 링크, 순서)
+  - `데이터` 탭 = 내 트랙 CSV (예: `트랙A_설비점검_로그.csv`)
+
+## 2. 화면 구성 (위에서 아래로)
+
+```
+┌──────────────────────────────────────────────┐
+│ 헤더: [홈 탭 '헤더' 제목]                      │
+│       [헤더 내용 한 줄]                         │
+├──────────────────────────────────────────────┤
+│ 소개 카드: [홈 탭 '소개' 제목 · 내용]           │
+├───────────┬───────────┬───────────┬──────────┤
+│ 전체 건수  │ 긴급 건수  │ 최근 기록  │ 대상 수   │  ← 현황 카드 4개 (데이터 탭에서 계산)
+├───────────┴───────────┴───────────┴──────────┤
+│ 공지 목록: [홈 탭 '공지' 행들, 순서대로]         │
+├──────────────────────────────────────────────┤
+│ 데이터 표: 데이터 탭 최근 20행                  │
+│            긴급 행은 빨간 배경                   │
+├──────────────────────────────────────────────┤
+│ 링크 · 문의: [홈 탭 '링크', '문의' 행]          │
+└──────────────────────────────────────────────┘
+```
+
+## 3. 규칙
+- 긴급 기준(트랙 A): 온도 100℃ 이상, 진동 7.1mm/s 이상, 메모에 냄새·연기·이상음·소음·경고·누수
+  - 트랙 B: 반품사유 "초기 불량" 행을 긴급으로 표시
+  - 트랙 C: 사용시각 22:00~05:59 또는 휴일 10만 원 이상을 긴급으로 표시
+- 빈칸·글자("측정불가")는 계산에서 빼고 "데이터 확인 필요 n건"으로 표시
+- 홈 탭의 `순서` 열 순서대로 보여 준다
+
+## 4. 디자인
+- 색: 남색(#1E3A8A) 헤더, 흰 카드, 긴급은 빨강(#DC2626)
+- 글꼴: 시스템 기본(맑은 고딕)
+- 스마트폰(가로 390px)에서 카드는 2열, 표는 가로 스크롤
+
+## 5. 기술
+- Google Apps Script 웹앱 (`doGet` + `HtmlService`)
+- 화면은 `Index.html` 한 파일, 데이터는 `google.script.run`으로 시트에서 읽음
+- 외부 라이브러리 없이 동작
+````
+<!-- /sample -->
 
 ✅ **태스크 완료**: 바이브코딩으로 `ui-spec.md` 화면 설계서를 만들었습니다.
 
-## 태스크 3: CSV 데이터 준비 — 구글시트로 가져오기
+## 태스크 3: CSV 데이터 준비 — 구글시트에 붙여넣기
 
 8. [Google Sheets](https://sheets.google.com)에서 **빈 스프레드시트**를 새로 만들고 이름을 `나만의 홈페이지 데이터`로 정합니다.
 
-9. 메뉴 **파일 → 가져오기 → 업로드**로 `홈페이지_콘텐츠.csv`를 올리고, **가져오기 위치**를 **새 시트 삽입**으로 골라 [[데이터 가져오기]]를 누릅니다.
+9. 아래쪽 탭 이름 `시트1`을 더블클릭해 `홈`으로 바꾸고, **+** 를 눌러 탭을 하나 더 만들어 이름을 `데이터`로 정합니다.
 
-10. 같은 방법으로 **내 트랙 CSV**도 새 시트로 가져옵니다.
+10. `홈` 탭의 **A1** 칸을 누르고, 3번 단계의 `홈페이지_콘텐츠.csv`를 복사해 붙여 넣습니다(Ctrl+V). 내용이 A열에 쉼표째로 들어가면, 붙여 넣은 곳 옆에 뜨는 작은 아이콘에서 **텍스트를 열로 분할**을 누릅니다. 아이콘이 안 보이면 A열을 선택하고 메뉴 **데이터 → 텍스트를 열로 분할 → 구분자: 쉼표**를 고릅니다.
 
-11. 아래쪽 탭 이름을 더블클릭해 정확히 이렇게 바꿉니다. 빈 `시트1` 탭은 지워도 됩니다.
+11. `데이터` 탭도 같은 방법으로 **내 트랙 CSV**를 A1에 붙여 넣고 열로 분할합니다.
 
-| 가져온 파일 | 탭 이름 |
+| 붙여 넣은 CSV | 탭 이름 |
 |---|---|
 | `홈페이지_콘텐츠.csv` | `홈` |
 | 내 트랙 CSV | `데이터` |
@@ -120,7 +188,7 @@ learningObjectives:
 > [!IMPORTANT]
 > 탭 이름이 `홈`, `데이터`와 한 글자라도 다르면 홈페이지가 비어 보입니다. 실제 회사 데이터를 쓸 때는 4교시처럼 **개인정보를 지운 뒤** 가져옵니다.
 
-✅ **태스크 완료**: CSV 두 개를 구글시트의 `홈`·`데이터` 탭으로 가져왔습니다.
+✅ **태스크 완료**: CSV 두 개를 구글시트의 `홈`·`데이터` 탭에 붙여 넣었습니다. 파일을 내려받거나 올릴 필요가 없습니다.
 
 ## 태스크 4: Apps Script 연결 — 웹앱 코드 만들기
 
@@ -146,6 +214,186 @@ learningObjectives:
 
 > [!TIP]
 > 함수 선택 상자에서 `getSiteData`(또는 테스트 함수)를 골라 [[실행]]해 보면 시트를 제대로 읽는지 **실행 로그**로 확인할 수 있습니다. 처음 실행하면 **권한 검토**가 뜹니다 → 내 계정 선택 → **고급 → (프로젝트 이름)(으)로 이동(안전하지 않음)** → **허용**. 내가 만든 스크립트가 내 시트를 읽겠다는 요청입니다.
+
+> [!NOTE]
+> 클로드가 만든 코드가 잘 안 되면 아래 **참고용 완성본**을 붙여 넣어 먼저 동작을 확인한 뒤, 내 코드와 다른 점을 클로드에게 물어봅니다.
+
+<!-- sample: homepage/Code.gs -->
+**📄 Code.gs** (46줄) · [GitHub에서 보기](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/homepage/Code.gs)
+
+```javascript
+/**
+ * 나만의 업무 홈페이지 — Apps Script 서버 코드 (5교시 참고용 완성본)
+ *
+ * 준비: 구글시트에 '홈' 탭(홈페이지_콘텐츠.csv)과 '데이터' 탭(내 트랙 CSV)을 만든다.
+ * 사용: 시트 메뉴 [확장 프로그램 → Apps Script] → 이 코드를 Code.gs에 붙여넣기
+ *       → [+] → HTML → 이름 'Index' → Index.html 붙여넣기 → 저장
+ *       → [배포 → 새 배포 → 웹 앱] → 내 홈페이지 URL
+ */
+
+/** 웹앱 주소로 들어오면 Index.html 화면을 돌려준다 */
+function doGet() {
+  return HtmlService.createHtmlOutputFromFile('Index')
+    .setTitle('나만의 업무 홈페이지')
+    .addMetaTag('viewport', 'width=device-width, initial-scale=1');
+}
+
+/** 화면(Index.html)이 google.script.run 으로 부르는 함수: 두 탭을 한 번에 읽어 돌려준다 */
+function getSiteData() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  return {
+    content: readSheet_(ss, '홈'),
+    data: readSheet_(ss, '데이터'),
+    updatedAt: Utilities.formatDate(new Date(), 'Asia/Seoul', 'yyyy-MM-dd HH:mm'),
+  };
+}
+
+/** 탭 하나를 [{열이름: 값}, ...] 목록으로 바꾼다. 화면에 보이는 그대로(문자)를 읽는다 */
+function readSheet_(ss, name) {
+  const sheet = ss.getSheetByName(name);
+  if (!sheet) return [];
+  const values = sheet.getDataRange().getDisplayValues();
+  const header = values.shift() || [];
+  return values
+    .filter((row) => row.join('') !== '')
+    .map((row) => {
+      const obj = {};
+      header.forEach((key, i) => (obj[String(key).trim()] = row[i]));
+      return obj;
+    });
+}
+
+/** 편집기에서 실행해 보는 테스트: 보기 → 로그에서 결과 확인 */
+function test_getSiteData() {
+  const d = getSiteData();
+  Logger.log('홈 %s행, 데이터 %s행, 첫 데이터 행: %s', d.content.length, d.data.length, JSON.stringify(d.data[0]));
+}
+```
+<!-- /sample -->
+
+<!-- sample: homepage/Index.html -->
+**📄 Index.html** (117줄) · [GitHub에서 보기](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/homepage/Index.html)
+
+```html
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<base target="_top">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --navy:#1e3a8a; --ink:#0f172a; --body:#334155; --muted:#64748b; --line:#e2e8f0; --bg:#f8fafc; --red:#dc2626; --red-bg:#fef2f2; --amber:#b45309; --amber-bg:#fffbeb; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif; background:var(--bg); color:var(--ink); }
+  header { background:var(--navy); color:#fff; padding:28px 20px; }
+  header h1 { margin:0; font-size:24px; }
+  header p { margin:6px 0 0; opacity:.85; }
+  main { max-width:1000px; margin:0 auto; padding:16px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px; margin:12px 0; }
+  .card h2 { margin:0 0 8px; font-size:17px; }
+  .card p { margin:0; color:var(--body); line-height:1.6; }
+  .kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+  .kpi { background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px; }
+  .kpi b { display:block; font-size:24px; }
+  .kpi span { color:var(--muted); font-size:13px; }
+  .kpi.hot b { color:var(--red); }
+  .notice { list-style:none; margin:0; padding:0; }
+  .notice li { padding:10px 0; border-bottom:1px solid var(--line); }
+  .notice li:last-child { border-bottom:0; }
+  .notice b { display:block; }
+  .warn { background:var(--amber-bg); color:var(--amber); border:1px solid #fde68a; border-radius:10px; padding:10px 14px; margin:12px 0; font-size:14px; }
+  .table-wrap { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th, td { border-bottom:1px solid var(--line); padding:8px; text-align:left; white-space:nowrap; }
+  th { background:#f1f5f9; }
+  tr.hot td { background:var(--red-bg); color:var(--red); font-weight:700; }
+  a { color:var(--navy); }
+  footer { color:var(--muted); font-size:12px; text-align:center; padding:20px; }
+  #loading { padding:40px; text-align:center; color:var(--muted); }
+  @media (max-width:700px) { .kpis { grid-template-columns:1fr 1fr; } header h1 { font-size:20px; } }
+</style>
+</head>
+<body>
+<header><h1 id="title">나만의 업무 홈페이지</h1><p id="subtitle"></p></header>
+<main>
+  <div id="loading">구글시트에서 불러오는 중…</div>
+  <div id="app" hidden>
+    <section class="card" id="intro"></section>
+    <section class="kpis" id="kpis"></section>
+    <div id="warn"></div>
+    <section class="card"><h2>공지</h2><ul class="notice" id="notices"></ul></section>
+    <section class="card"><h2>최근 데이터 <span style="font-weight:400;color:var(--muted);font-size:13px">(최근 20행 · 긴급은 빨간색)</span></h2>
+      <div class="table-wrap"><table id="table"></table></div></section>
+    <section class="card" id="links"></section>
+  </div>
+</main>
+<footer id="footer"></footer>
+
+<script>
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const num = (v) => { const s = String(v ?? '').replace(/,/g, '').trim(); if (s === '') return null; const n = Number(s); return Number.isFinite(n) ? n : null; };
+
+  // 트랙별 긴급 판단 (ui-spec.md 3. 규칙)
+  const RULES = {
+    A: { detect: (h) => h.includes('설비명'), dateKey: '점검일시', who: '설비명', label: '설비',
+         check(r, warns, i) {
+           const t = num(r['온도(℃)']), v = num(r['진동(mm/s)']), memo = r['메모'] || '';
+           if (t === null || v === null) warns.push(i);
+           return (t !== null && t >= 100) || (v !== null && v >= 7.1) || ['냄새', '연기', '이상음', '소음', '경고', '누수'].some((w) => memo.includes(w));
+         } },
+    B: { detect: (h) => h.includes('지점') && h.includes('품목'), dateKey: '거래일', who: '지점', label: '지점',
+         check(r, warns, i) { if (num(r['매출액(원)']) === null) warns.push(i); return r['반품사유'] === '초기 불량'; } },
+    C: { detect: (h) => h.includes('부서') && h.includes('지출항목'), dateKey: '사용일자', who: '부서', label: '부서',
+         check(r, warns, i) {
+           const amt = num(r['금액(원)']), hh = parseInt(r['사용시각'], 10);
+           if (amt === null || isNaN(hh)) warns.push(i);
+           return (!isNaN(hh) && (hh >= 22 || hh < 6)) || (r['휴일여부'] === 'Y' && amt !== null && amt >= 100000);
+         } },
+  };
+
+  function render(site) {
+    const content = (site.content || []).slice().sort((a, b) => (+a['순서'] || 0) - (+b['순서'] || 0));
+    const pick = (zone) => content.filter((r) => r['구역'] === zone);
+    const head = pick('헤더')[0];
+    if (head) { document.getElementById('title').textContent = head['제목']; document.getElementById('subtitle').textContent = head['내용']; document.title = head['제목']; }
+    const intro = pick('소개')[0];
+    document.getElementById('intro').innerHTML = intro ? `<h2>${esc(intro['제목'])}</h2><p>${esc(intro['내용'])}</p>` : '';
+    document.getElementById('notices').innerHTML = pick('공지').map((r) => `<li><b>${esc(r['제목'])}</b>${esc(r['내용'])}</li>`).join('') || '<li>공지가 없습니다</li>';
+    document.getElementById('links').innerHTML = '<h2>링크 · 문의</h2>' + [...pick('링크'), ...pick('문의')].map((r) =>
+      r['링크'] ? `<p><a href="${esc(r['링크'])}" target="_blank" rel="noopener">${esc(r['제목'])}</a> — ${esc(r['내용'])}</p>` : `<p><b>${esc(r['제목'])}</b> ${esc(r['내용'])}</p>`).join('');
+
+    const data = site.data || [];
+    const headers = data.length ? Object.keys(data[0]) : [];
+    const rule = Object.values(RULES).find((x) => x.detect(headers));
+    const warns = [];
+    const hot = rule ? data.map((r, i) => rule.check(r, warns, i + 1)) : data.map(() => false);
+    const dates = rule ? data.map((r) => r[rule.dateKey]).filter(Boolean).sort() : [];
+    const kpis = [
+      ['전체 건수', data.length],
+      ['긴급 건수', hot.filter(Boolean).length, true],
+      ['최근 기록', dates.length ? dates[dates.length - 1] : '-'],
+      [rule ? rule.label + ' 수' : '열 수', rule ? new Set(data.map((r) => r[rule.who])).size : headers.length],
+    ];
+    document.getElementById('kpis').innerHTML = kpis.map(([k, v, h]) => `<div class="kpi ${h && v > 0 ? 'hot' : ''}"><b>${esc(v)}</b><span>${k}</span></div>`).join('');
+    document.getElementById('warn').innerHTML = warns.length ? `<div class="warn">데이터 확인 필요 ${warns.length}건 (시트 ${warns.slice(0, 5).map((i) => i + 1 + '행').join(', ')}${warns.length > 5 ? ' 외' : ''}) — 빈칸·글자 값은 계산에서 뺐습니다</div>` : '';
+
+    const start = Math.max(0, data.length - 20);
+    document.getElementById('table').innerHTML = `<tr>${headers.map((h) => `<th>${esc(h)}</th>`).join('')}</tr>` +
+      data.slice(start).map((r, k) => `<tr class="${hot[start + k] ? 'hot' : ''}">${headers.map((h) => `<td>${esc(r[h])}</td>`).join('')}</tr>`).join('');
+    document.getElementById('footer').textContent = `구글시트 기준 · 불러온 시각 ${site.updatedAt || ''} · 시트를 고치고 새로고침하면 바로 반영됩니다`;
+    document.getElementById('loading').hidden = true;
+    document.getElementById('app').hidden = false;
+  }
+
+  google.script.run
+    .withSuccessHandler(render)
+    .withFailureHandler((e) => { document.getElementById('loading').textContent = '불러오기 실패: ' + e.message + ' (시트에 홈·데이터 탭이 있는지 확인하세요)'; })
+    .getSiteData();
+</script>
+</body>
+</html>
+```
+<!-- /sample -->
 
 ✅ **태스크 완료**: 시트를 읽어 홈페이지를 그리는 Apps Script 코드를 넣었습니다.
 

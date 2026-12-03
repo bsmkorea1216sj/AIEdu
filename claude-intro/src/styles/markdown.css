@@ -388,3 +388,27 @@
   font-family: 'D2Coding', 'D2 coding', 'SF Mono', 'Fira Code', 'Fira Mono', 'Roboto Mono', 'Consolas', 'Monaco', 'Menlo', 'Ubuntu Mono', monospace !important;
   font-weight: 500 !important;
 }
+/* 긴 샘플 자료: 높이 제한 + 상자 안 스크롤, 복사 버튼은 위쪽 막대에 고정 */
+.markdown-code-block--long {
+  border: 1px solid var(--color-border-divider-default, #d5dbdb);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.markdown-code-block__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 4px 8px 4px 12px;
+  font-size: 12px;
+  color: var(--color-text-body-secondary, #5f6b7a);
+  background: var(--color-background-container-header, #f4f4f4);
+  border-bottom: 1px solid var(--color-border-divider-default, #d5dbdb);
+}
+.markdown-code-block__scroll {
+  max-height: 360px;
+  overflow: auto;
+}
+@media print {
+  .markdown-code-block__scroll { max-height: none; overflow: visible; }
+}

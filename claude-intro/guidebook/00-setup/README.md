@@ -1,4 +1,4 @@
-# 사전 준비 & 실습 키트
+# 사전 준비 & 실습 자료
 
 [← 가이드북 목차](../README.md) · [웹에서 보기](https://bsmkorea1216sj.github.io/AIEdu/setup)
 
@@ -38,17 +38,27 @@
 | 엑셀 또는 구글시트 | CSV를 열어 보기 위해 |
 | 스마트폰 | 5·7교시에 내 홈페이지·웹앱 열어 보기 |
 
-## 3. 강사 제공 실습 키트
+## 3. 실습 자료 (내려받기 없음)
 
-| 교시 | 다운로드 | 내용 |
-|---|---|---|
-| 1교시 | [week1-1-prompt-style-kit.zip](../../public/files/week1/week1-1-prompt-style-kit.zip) | 회의메모, 스킬용 글 샘플 |
-| 2교시 | [week1-2-csv-projects-kit.zip](../../public/files/week1/week1-2-csv-projects-kit.zip) | 트랙별 샘플 CSV 3종, 스톱워치 CSV, Projects 지식 파일 2종 |
-| 4교시 | [week1-4-verify-prd-kit.zip](../../public/files/week1/week1-4-verify-prd-kit.zip) | 함정 CSV 3종, PRD 템플릿 |
-| 5교시 | [week2-1-csv-homepage-kit.zip](../../public/files/week2/week2-1-csv-homepage-kit.zip) | 홈페이지 콘텐츠 CSV, UI 설계서 예시, Apps Script 참고 코드, 트랙 CSV |
-| 6교시 | [week2-2-bi-webapp-kit.zip](../../public/files/week2/week2-2-bi-webapp-kit.zip) | 예시 PRD, 샘플·함정 CSV |
+실습 자료는 **각 교시 단계 안에 바로 들어 있습니다.** 수강생은 파일을 내려받거나 압축을 풀 필요가 없습니다.
 
-- 모든 CSV는 **가상 데이터**이며 UTF-8(BOM)로 저장되어 있습니다.
+| 이렇게 쓸 때 | 방법 |
+|---|---|
+| 클로드에게 줄 때 (1~5교시 대부분) | 회색 상자 오른쪽 위 **복사** 버튼 → 대화에 붙여넣기 |
+| Projects 지식에 넣을 때 (2·5교시) | 프로젝트 **지식 → 텍스트 추가**에 붙여넣기 |
+| 구글시트에 넣을 때 (5교시) | A1 칸에 붙여넣기 → **텍스트를 열로 분할** |
+| 사람이 표로 볼 때 (2·4교시) | 상자 위 **GitHub에서 표로 보기** 링크 |
+| 파일이 꼭 필요할 때 (6교시 웹앱 테스트) | GitHub 화면 오른쪽 위 **다운로드** 버튼 한 번 |
+
+| 교시 | 자료가 있는 곳 |
+|---|---|
+| 1교시 | 회의메모(3번 단계), 스킬용 글 샘플(6번 단계) |
+| 2교시 | 스톱워치 CSV, 트랙 A·B·C CSV(태스크 0), Projects 지식 2종 |
+| 4교시 | 함정 CSV 3종, PRD 템플릿 |
+| 5교시 | 홈페이지 콘텐츠 CSV, UI 설계서 예시, Apps Script 참고 코드 |
+| 6교시 | 예시 PRD, CSV 파일 받기 링크 |
+
+- 모든 CSV는 **가상 데이터**입니다. 긴 자료는 상자 안에서 스크롤해 봅니다.
 - 3·7교시는 앞 교시 결과물을 그대로 이어서 씁니다.
 
 ## 4. 직군별 실습 트랙 (택 1)
