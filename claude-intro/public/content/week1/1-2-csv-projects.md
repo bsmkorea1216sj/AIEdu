@@ -37,13 +37,13 @@ learningObjectives:
 
 ## 태스크 0: 트랙 고르기
 
-1. 내 업무와 가장 비슷한 트랙 하나를 고릅니다.
+1. 내 업무와 가장 비슷한 트랙 하나를 고릅니다. 표의 **파일 이름을 누르면 구글시트**로 열립니다.
 
 | 트랙 | 파일 | 핵심 알람 |
 |---|---|---|
-| **A** 제조·설비·품질 | `트랙A_설비점검_로그.csv` | 온도 100℃ 이상, 진동 7.1mm/s 이상, 메모 속 이상 징후 |
-| **B** 영업·마케팅·CS | `트랙B_월간_매출_및_고객VOC.csv` | 전월 대비 매출 30% 이상 급락, 초기 불량 반품 급증 |
-| **C** 경영지원·인사·총무 | `트랙C_부서별_경비_및_근태.csv` | 부서 예산 초과, 심야·휴일 사용, 중복결제 의심 |
+| **A** 제조·설비·품질 | [`트랙A_설비점검_로그.csv`](https://docs.google.com/spreadsheets/d/1B9G0rx6I0O33bPjYnhPTI7x5E-abSaadZaN-XdtHoM0/edit) | 온도 100℃ 이상, 진동 7.1mm/s 이상, 메모 속 이상 징후 |
+| **B** 영업·마케팅·CS | [`트랙B_월간_매출_및_고객VOC.csv`](https://docs.google.com/spreadsheets/d/1SFpkMn27IxcXPkSIFeaDK9qgn7i9Zzyo0Me-CngbVoE/edit) | 전월 대비 매출 30% 이상 급락, 초기 불량 반품 급증 |
+| **C** 경영지원·인사·총무 | [`트랙C_부서별_경비_및_근태.csv`](https://docs.google.com/spreadsheets/d/1Se7X9bO2_2dO9RCx70oOvDTKH1O3F-AUOmcslh9al-E/edit) | 부서 예산 초과, 심야·휴일 사용, 중복결제 의심 |
 
 **트랙 A** 설비점검 로그
 
