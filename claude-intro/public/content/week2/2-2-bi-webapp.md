@@ -28,10 +28,10 @@ learningObjectives:
 > - 들어 있는 파일: 트랙A·B·C CSV 3종 · 함정_트랙A·B·C CSV 3종 · `PRD_예시_트랙A.md`
 
 > [!NOTE]
-> **이번 교시는 웹앱에 CSV '파일'을 올려 시험하므로 파일이 필요합니다.** 아래 링크를 누르면 CSV 파일이 바로 내려받아집니다(강사 구글시트, 로그인 불필요).
+> **이번 교시는 웹앱에 CSV '파일'을 올려 시험하므로 파일이 필요합니다.** 위 **준비물 폴더**의 CSV 파일을 그대로 올리면 됩니다. 폴더를 못 받았다면 아래 링크로 파일을 바로 내려받을 수 있습니다(강사 구글시트, 로그인 불필요).
 > - 내 트랙 CSV: [트랙 A](https://docs.google.com/spreadsheets/d/1B9G0rx6I0O33bPjYnhPTI7x5E-abSaadZaN-XdtHoM0/export?format=csv) · [트랙 B](https://docs.google.com/spreadsheets/d/1SFpkMn27IxcXPkSIFeaDK9qgn7i9Zzyo0Me-CngbVoE/export?format=csv) · [트랙 C](https://docs.google.com/spreadsheets/d/1Se7X9bO2_2dO9RCx70oOvDTKH1O3F-AUOmcslh9al-E/export?format=csv)
 > - 함정 CSV(태스크 3 디버깅용): [트랙 A](https://docs.google.com/spreadsheets/d/185G1GyidXHs5IL6aqwoXdoGoHbfFvjtmSxUBacV6ZuE/export?format=csv) · [트랙 B](https://docs.google.com/spreadsheets/d/1L4EdXj-ZbgJBZBCgcdqYbQUCzFrarUiZnxcOjdywhSA/export?format=csv) · [트랙 C](https://docs.google.com/spreadsheets/d/1cpBNNeW0Zp0sKHpCvjfxzQBfDhXQPYNA0egXhDi-7lI/export?format=csv)
-> - PRD 예시(4교시 PRD를 못 끝낸 경우) → 1번 단계에서 복사
+> - PRD 예시(4교시 PRD를 못 끝낸 경우) → 준비물 폴더의 `PRD_예시_트랙A.md`, 1번 단계에서 사용
 
 > [!TIP]
 > 막히면 **참고용 완성본**과 비교해 봅니다: [https://bsmkorea1216sj.github.io/AIEdu/sample-app/](https://bsmkorea1216sj.github.io/AIEdu/sample-app/) — 샘플 CSV·함정 CSV를 올리면 이 교시의 기대값(긴급·경고 건수, 데이터 확인 필요 경고)이 그대로 나옵니다. 코드를 그대로 베끼기보다, 내 앱과 다른 점을 클로드에게 설명해 고치게 하는 데 씁니다.
@@ -49,7 +49,7 @@ learningObjectives:
 
 ## 태스크 0: 웹앱 뼈대 만들기
 
-1. claude.ai에서 2교시에 만든 프로젝트를 열고 **새 대화**를 엽니다. 4교시에 저장한 `PRD.md` 내용을 대화에 붙여 넣습니다. 없으면 아래 예시 PRD를 복사해 붙여 넣습니다.
+1. claude.ai에서 2교시에 만든 프로젝트를 열고 **새 대화**를 엽니다. 4교시에 저장한 `PRD.md` 내용을 대화에 붙여 넣습니다. 없으면 **준비물 폴더의 `PRD_예시_트랙A.md`** 를 붙여 넣거나 파일째 첨부합니다. (아래 상자를 **복사**해도 같습니다.)
 
 <!-- sample: materials/PRD_예시_트랙A.md -->
 **📄 PRD_예시_트랙A.md** (53줄) · [파일 보기](https://drive.google.com/file/d/1pxR2ZX7E7U3rHSsmC55uVo0QvtEdJYbL/view)
@@ -120,7 +120,7 @@ learningObjectives:
 - 데이터는 외부로 보내지 마
 ```
 
-3. 오른쪽 **아티팩트 창**에 웹앱이 나타나면, 위 링크에서 받은 내 트랙 CSV를 끌어다 놓거나 파일 선택 버튼으로 올려 표가 나오는지 확인합니다. 행 수가 엑셀과 같으면(A 112 / B 320 / C 122) 다음으로 넘어갑니다.
+3. 오른쪽 **아티팩트 창**에 웹앱이 나타나면, 준비물 폴더의 내 트랙 CSV를 끌어다 놓거나 파일 선택 버튼으로 올려 표가 나오는지 확인합니다. 행 수가 엑셀과 같으면(A 112 / B 320 / C 122) 다음으로 넘어갑니다.
 
 > [!NOTE]
 > 데이터가 **브라우저 안에서만** 처리되므로 사내 보안 정책과 부딪히지 않습니다. 완성한 뒤에는 태스크 3에서 내 PC로 내려받아 Chrome으로 엽니다.
@@ -198,7 +198,7 @@ learningObjectives:
 
 ### 3.2 결측치 예외 처리
 
-11. 위 링크에서 받은 **함정 CSV**를 올립니다. 화면이 멈추거나 숫자가 `NaN`으로 나오면 에러 화면을 붙여 넣습니다.
+11. 준비물 폴더의 **함정 CSV**를 올립니다. 화면이 멈추거나 숫자가 `NaN`으로 나오면 에러 화면을 붙여 넣습니다.
 
 ```text
 함정 CSV를 올리면 차트가 멈춰(에러 문구 붙여넣기). 빈칸이나 "측정불가", "미집계" 같은 글자가 있어도 멈추지 않게 고쳐줘.
