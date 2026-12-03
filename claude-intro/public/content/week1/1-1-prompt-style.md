@@ -23,7 +23,7 @@ learningObjectives:
 > **무료 계정으로 모두 실습할 수 있습니다.** 무료 계정은 사용량 한도(5시간마다 초기화)가 있으니, 같은 대화를 길게 끌기보다 태스크마다 새 대화를 여는 것이 좋습니다.
 
 > [!TIP]
-> **📦 준비물 — 1교시 압축파일 한 번에 받기**: [1교시_준비물.zip](https://drive.google.com/uc?export=download&id=1R5fY4n2aD_CkgQYJIr88ho6Js7fMwVIj)
+> **📦 준비물 — 1교시 압축파일 한 번에 받기**: [1교시_준비물.zip](https://drive.google.com/file/d/1R5fY4n2aD_CkgQYJIr88ho6Js7fMwVIj/view) (열리면 왼쪽 위 **↓ 다운로드** 아이콘을 누릅니다 · [바로 받기](https://drive.google.com/uc?export=download&id=1R5fY4n2aD_CkgQYJIr88ho6Js7fMwVIj))
 > 미리 내려받아 압축을 한 번에 풀어 두면, 이 교시에 쓰는 파일이 모두 한 폴더에 모입니다. 프로젝트 지식·웹앱·구글시트에 올릴 때 이 폴더에서 파일을 고르면 됩니다.
 > - 들어 있는 파일: `1교시_회의메모.txt` · `1교시_샘플_실무보고체.md` · `1교시_샘플_임원3줄요약체.md`
 

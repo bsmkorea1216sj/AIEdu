@@ -19,7 +19,7 @@ learningObjectives:
 > **예상 시간**: 약 60분 · **결과물**: 환각 방어 프롬프트, 마스킹된 CSV, `PRD.md`
 
 > [!TIP]
-> **📦 준비물 — 4교시 압축파일 한 번에 받기**: [4교시_준비물.zip](https://drive.google.com/uc?export=download&id=1d3rLdoqm8f4ArS3z9Hoy_yyztQIDuA4D)
+> **📦 준비물 — 4교시 압축파일 한 번에 받기**: [4교시_준비물.zip](https://drive.google.com/file/d/1d3rLdoqm8f4ArS3z9Hoy_yyztQIDuA4D/view) (열리면 왼쪽 위 **↓ 다운로드** 아이콘을 누릅니다 · [바로 받기](https://drive.google.com/uc?export=download&id=1d3rLdoqm8f4ArS3z9Hoy_yyztQIDuA4D))
 > 미리 내려받아 압축을 한 번에 풀어 두면, 이 교시에 쓰는 파일이 모두 한 폴더에 모입니다. 프로젝트 지식·웹앱·구글시트에 올릴 때 이 폴더에서 파일을 고르면 됩니다.
 > - 들어 있는 파일: 함정_트랙A·B·C CSV 3종 · `PRD_템플릿.md`
 

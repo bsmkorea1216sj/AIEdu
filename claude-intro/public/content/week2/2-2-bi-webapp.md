@@ -23,7 +23,7 @@ learningObjectives:
 > **무료 계정**으로 진행합니다. 코드는 클로드 웹 대화가 **아티팩트(Artifacts)** 로 만들고, 오른쪽 아티팩트 창에서 바로 실행해 확인합니다.
 
 > [!TIP]
-> **📦 준비물 — 6교시 압축파일 한 번에 받기**: [6교시_준비물.zip](https://drive.google.com/uc?export=download&id=1YDZvSbH1GI5zwk9Z4PpTZ-KhxF-Wg7Dz)
+> **📦 준비물 — 6교시 압축파일 한 번에 받기**: [6교시_준비물.zip](https://drive.google.com/file/d/1YDZvSbH1GI5zwk9Z4PpTZ-KhxF-Wg7Dz/view) (열리면 왼쪽 위 **↓ 다운로드** 아이콘을 누릅니다 · [바로 받기](https://drive.google.com/uc?export=download&id=1YDZvSbH1GI5zwk9Z4PpTZ-KhxF-Wg7Dz))
 > 미리 내려받아 압축을 한 번에 풀어 두면, 이 교시에 쓰는 파일이 모두 한 폴더에 모입니다. 프로젝트 지식·웹앱·구글시트에 올릴 때 이 폴더에서 파일을 고르면 됩니다.
 > - 들어 있는 파일: 트랙A·B·C CSV 3종 · 함정_트랙A·B·C CSV 3종 · `PRD_예시_트랙A.md`
 

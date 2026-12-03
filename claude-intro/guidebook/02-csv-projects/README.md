@@ -25,7 +25,7 @@
 > **예상 시간**: 약 60분 · **결과물**: 전용 Project 1개, 트랙 CSV 주간 요약 리포트 1건, 검증표
 
 > [!TIP]
-> **📦 준비물 — 2교시 압축파일 한 번에 받기**: [2교시_준비물.zip](https://drive.google.com/uc?export=download&id=1myZfrZNVztXd9jwXKvs65pvX8-7aZa2Q)
+> **📦 준비물 — 2교시 압축파일 한 번에 받기**: [2교시_준비물.zip](https://drive.google.com/file/d/1myZfrZNVztXd9jwXKvs65pvX8-7aZa2Q/view) (열리면 왼쪽 위 **↓ 다운로드** 아이콘을 누릅니다 · [바로 받기](https://drive.google.com/uc?export=download&id=1myZfrZNVztXd9jwXKvs65pvX8-7aZa2Q))
 > 미리 내려받아 압축을 한 번에 풀어 두면, 이 교시에 쓰는 파일이 모두 한 폴더에 모입니다. 프로젝트 지식·웹앱·구글시트에 올릴 때 이 폴더에서 파일을 고르면 됩니다.
 > - 들어 있는 파일: `주간_요약_리포트_양식.md` · `임계치_판단기준표.md` · `스톱워치_대결_설비점검.csv` · 트랙A·B·C CSV 3종
 
@@ -741,7 +741,7 @@
 
 7. 프로젝트 **지식(Project knowledge)** 에서 **텍스트 추가(Add text content)** 를 눌러 아래 두 문서를 하나씩 붙여 넣습니다. 제목은 각각 `주간_요약_리포트_양식`, `임계치_판단기준표`로 적습니다.
 
-**이 단계에서 쓰는 파일은 2개입니다.** 아래 링크로 받은 압축파일 [**2교시_준비물.zip 내려받기**](https://drive.google.com/uc?export=download&id=1myZfrZNVztXd9jwXKvs65pvX8-7aZa2Q)(이 페이지 맨 위 준비물 상자에도 같은 링크가 있습니다)의 압축을 풀면 아래 파일이 들어 있습니다. 내려받은 파일은 보통 **다운로드 폴더**에 저장됩니다. 나머지 파일은 다른 교시에 쓰니 지금은 넣지 않습니다.
+**이 단계에서 쓰는 파일은 2개입니다.** 아래 링크로 받은 압축파일 [**2교시_준비물.zip 내려받기**](https://drive.google.com/file/d/1myZfrZNVztXd9jwXKvs65pvX8-7aZa2Q/view)(열리면 왼쪽 위 **↓ 다운로드** 아이콘을 누릅니다)(이 페이지 맨 위 준비물 상자에도 같은 링크가 있습니다)의 압축을 풀면 아래 파일이 들어 있습니다. 내려받은 파일은 보통 **다운로드 폴더**에 저장됩니다. 나머지 파일은 다른 교시에 쓰니 지금은 넣지 않습니다.
 
 | 순서 | 파일 | 프로젝트 지식에 넣는 방법 | 제목 |
 |---|---|---|---|
