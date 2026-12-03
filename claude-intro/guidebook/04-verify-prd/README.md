@@ -40,7 +40,7 @@
 **트랙 A 함정 CSV**
 
 <!-- sample: data/함정_트랙A_설비점검_로그.csv -->
-**📄 함정_트랙A_설비점검_로그.csv** (105줄 · 데이터 104행) · [GitHub에서 표로 보기](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/data/%ED%95%A8%EC%A0%95_%ED%8A%B8%EB%9E%99A_%EC%84%A4%EB%B9%84%EC%A0%90%EA%B2%80_%EB%A1%9C%EA%B7%B8.csv) · [원본 주소(raw)](https://raw.githubusercontent.com/bsmkorea1216sj/AIEdu/main/claude-intro/lab-kit/data/%ED%95%A8%EC%A0%95_%ED%8A%B8%EB%9E%99A_%EC%84%A4%EB%B9%84%EC%A0%90%EA%B2%80_%EB%A1%9C%EA%B7%B8.csv)
+**📄 함정_트랙A_설비점검_로그.csv** (105줄 · 데이터 104행) · [구글시트로 보기](https://docs.google.com/spreadsheets/d/185G1GyidXHs5IL6aqwoXdoGoHbfFvjtmSxUBacV6ZuE/edit) · [CSV 파일 받기](https://docs.google.com/spreadsheets/d/185G1GyidXHs5IL6aqwoXdoGoHbfFvjtmSxUBacV6ZuE/export?format=csv)
 
 <details><summary>📂 펼쳐 보기 (105줄) — 펼친 뒤 상자 오른쪽 위 복사 버튼</summary>
 
@@ -158,7 +158,7 @@
 **트랙 B 함정 CSV**
 
 <!-- sample: data/함정_트랙B_월간_매출_및_고객VOC.csv -->
-**📄 함정_트랙B_월간_매출_및_고객VOC.csv** (273줄 · 데이터 272행) · [GitHub에서 표로 보기](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/data/%ED%95%A8%EC%A0%95_%ED%8A%B8%EB%9E%99B_%EC%9B%94%EA%B0%84_%EB%A7%A4%EC%B6%9C_%EB%B0%8F_%EA%B3%A0%EA%B0%9DVOC.csv) · [원본 주소(raw)](https://raw.githubusercontent.com/bsmkorea1216sj/AIEdu/main/claude-intro/lab-kit/data/%ED%95%A8%EC%A0%95_%ED%8A%B8%EB%9E%99B_%EC%9B%94%EA%B0%84_%EB%A7%A4%EC%B6%9C_%EB%B0%8F_%EA%B3%A0%EA%B0%9DVOC.csv)
+**📄 함정_트랙B_월간_매출_및_고객VOC.csv** (273줄 · 데이터 272행) · [구글시트로 보기](https://docs.google.com/spreadsheets/d/1L4EdXj-ZbgJBZBCgcdqYbQUCzFrarUiZnxcOjdywhSA/edit) · [CSV 파일 받기](https://docs.google.com/spreadsheets/d/1L4EdXj-ZbgJBZBCgcdqYbQUCzFrarUiZnxcOjdywhSA/export?format=csv)
 
 <details><summary>📂 펼쳐 보기 (273줄) — 펼친 뒤 상자 오른쪽 위 복사 버튼</summary>
 
@@ -444,7 +444,7 @@
 **트랙 C 함정 CSV**
 
 <!-- sample: data/함정_트랙C_부서별_경비_및_근태.csv -->
-**📄 함정_트랙C_부서별_경비_및_근태.csv** (105줄 · 데이터 104행) · [GitHub에서 표로 보기](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/data/%ED%95%A8%EC%A0%95_%ED%8A%B8%EB%9E%99C_%EB%B6%80%EC%84%9C%EB%B3%84_%EA%B2%BD%EB%B9%84_%EB%B0%8F_%EA%B7%BC%ED%83%9C.csv) · [원본 주소(raw)](https://raw.githubusercontent.com/bsmkorea1216sj/AIEdu/main/claude-intro/lab-kit/data/%ED%95%A8%EC%A0%95_%ED%8A%B8%EB%9E%99C_%EB%B6%80%EC%84%9C%EB%B3%84_%EA%B2%BD%EB%B9%84_%EB%B0%8F_%EA%B7%BC%ED%83%9C.csv)
+**📄 함정_트랙C_부서별_경비_및_근태.csv** (105줄 · 데이터 104행) · [구글시트로 보기](https://docs.google.com/spreadsheets/d/1cpBNNeW0Zp0sKHpCvjfxzQBfDhXQPYNA0egXhDi-7lI/edit) · [CSV 파일 받기](https://docs.google.com/spreadsheets/d/1cpBNNeW0Zp0sKHpCvjfxzQBfDhXQPYNA0egXhDi-7lI/export?format=csv)
 
 <details><summary>📂 펼쳐 보기 (105줄) — 펼친 뒤 상자 오른쪽 위 복사 버튼</summary>
 
@@ -608,7 +608,7 @@
 > | 분석에 필요한 것만 남긴다 | 이름 대신 "담당자 수"만 필요하면 이름 열 삭제 |
 > | 대상 | 이름, 전화번호, 사번, 주민번호, 계좌번호, 주소, 이메일 |
 
-7. 함정 CSV(A·C 트랙)의 **GitHub에서 표로 보기**를 열어 **연락처 열**이 들어 있는 것을 확인합니다. 실제 업무 파일이라면 엑셀에서 이 열을 지운 **뒤에** 클로드에 올립니다.
+7. 함정 CSV(A·C 트랙)의 **구글시트로 보기**를 열어 **연락처 열**이 들어 있는 것을 확인합니다. 실제 업무 파일이라면 엑셀에서 이 열을 지운 **뒤에** 클로드에 올립니다.
 
 8. 어떤 열을 지울지 헷갈리면 마스킹 **규칙만** 클로드에게 물어봅니다.
 

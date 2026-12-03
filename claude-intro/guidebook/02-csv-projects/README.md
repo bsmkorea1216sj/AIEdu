@@ -33,8 +33,8 @@
 > [!TIP]
 > **CSV를 쓰는 세 가지 방법** — 상황에 맞게 하나만 고릅니다.
 > - **클로드에게 줄 때**: 회색 상자의 **복사** 버튼 → 대화에 그대로 붙여넣기 (파일 필요 없음)
-> - **사람이 눈으로 볼 때**: **GitHub에서 표로 보기** 링크 → 행 번호가 붙은 표로 바로 열림
-> - **파일이 꼭 필요할 때**(6교시 웹앱 테스트 등): GitHub 화면 오른쪽 위 **다운로드(Download raw file)** 버튼 한 번
+> - **사람이 눈으로 볼 때**: 상자 위 **구글시트로 보기** 링크 → 강사가 공유한 시트가 행 번호와 함께 열림 (보기 전용)
+> - **파일이 꼭 필요할 때**(6교시 웹앱 테스트 등): 상자 위 **CSV 파일 받기** 링크 한 번 → 바로 내려받아짐
 
 > [!NOTE]
 > 모든 CSV는 **가상 데이터**입니다. 오늘 고른 트랙 CSV로 **7교시까지** 계속 진행합니다. 이 페이지에서 언제든 다시 복사할 수 있습니다.
@@ -52,7 +52,7 @@
 **트랙 A** 설비점검 로그
 
 <!-- sample: data/트랙A_설비점검_로그.csv -->
-**📄 트랙A_설비점검_로그.csv** (113줄 · 데이터 112행) · [GitHub에서 표로 보기](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/data/%ED%8A%B8%EB%9E%99A_%EC%84%A4%EB%B9%84%EC%A0%90%EA%B2%80_%EB%A1%9C%EA%B7%B8.csv) · [원본 주소(raw)](https://raw.githubusercontent.com/bsmkorea1216sj/AIEdu/main/claude-intro/lab-kit/data/%ED%8A%B8%EB%9E%99A_%EC%84%A4%EB%B9%84%EC%A0%90%EA%B2%80_%EB%A1%9C%EA%B7%B8.csv)
+**📄 트랙A_설비점검_로그.csv** (113줄 · 데이터 112행) · [구글시트로 보기](https://docs.google.com/spreadsheets/d/1B9G0rx6I0O33bPjYnhPTI7x5E-abSaadZaN-XdtHoM0/edit) · [CSV 파일 받기](https://docs.google.com/spreadsheets/d/1B9G0rx6I0O33bPjYnhPTI7x5E-abSaadZaN-XdtHoM0/export?format=csv)
 
 <details><summary>📂 펼쳐 보기 (113줄) — 펼친 뒤 상자 오른쪽 위 복사 버튼</summary>
 
@@ -178,7 +178,7 @@
 **트랙 B** 월간 매출 및 고객 VOC
 
 <!-- sample: data/트랙B_월간_매출_및_고객VOC.csv -->
-**📄 트랙B_월간_매출_및_고객VOC.csv** (321줄 · 데이터 320행) · [GitHub에서 표로 보기](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/data/%ED%8A%B8%EB%9E%99B_%EC%9B%94%EA%B0%84_%EB%A7%A4%EC%B6%9C_%EB%B0%8F_%EA%B3%A0%EA%B0%9DVOC.csv) · [원본 주소(raw)](https://raw.githubusercontent.com/bsmkorea1216sj/AIEdu/main/claude-intro/lab-kit/data/%ED%8A%B8%EB%9E%99B_%EC%9B%94%EA%B0%84_%EB%A7%A4%EC%B6%9C_%EB%B0%8F_%EA%B3%A0%EA%B0%9DVOC.csv)
+**📄 트랙B_월간_매출_및_고객VOC.csv** (321줄 · 데이터 320행) · [구글시트로 보기](https://docs.google.com/spreadsheets/d/1SFpkMn27IxcXPkSIFeaDK9qgn7i9Zzyo0Me-CngbVoE/edit) · [CSV 파일 받기](https://docs.google.com/spreadsheets/d/1SFpkMn27IxcXPkSIFeaDK9qgn7i9Zzyo0Me-CngbVoE/export?format=csv)
 
 <details><summary>📂 펼쳐 보기 (321줄) — 펼친 뒤 상자 오른쪽 위 복사 버튼</summary>
 
@@ -512,7 +512,7 @@
 **트랙 C** 부서별 경비 및 근태
 
 <!-- sample: data/트랙C_부서별_경비_및_근태.csv -->
-**📄 트랙C_부서별_경비_및_근태.csv** (123줄 · 데이터 122행) · [GitHub에서 표로 보기](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/data/%ED%8A%B8%EB%9E%99C_%EB%B6%80%EC%84%9C%EB%B3%84_%EA%B2%BD%EB%B9%84_%EB%B0%8F_%EA%B7%BC%ED%83%9C.csv) · [원본 주소(raw)](https://raw.githubusercontent.com/bsmkorea1216sj/AIEdu/main/claude-intro/lab-kit/data/%ED%8A%B8%EB%9E%99C_%EB%B6%80%EC%84%9C%EB%B3%84_%EA%B2%BD%EB%B9%84_%EB%B0%8F_%EA%B7%BC%ED%83%9C.csv)
+**📄 트랙C_부서별_경비_및_근태.csv** (123줄 · 데이터 122행) · [구글시트로 보기](https://docs.google.com/spreadsheets/d/1Se7X9bO2_2dO9RCx70oOvDTKH1O3F-AUOmcslh9al-E/edit) · [CSV 파일 받기](https://docs.google.com/spreadsheets/d/1Se7X9bO2_2dO9RCx70oOvDTKH1O3F-AUOmcslh9al-E/export?format=csv)
 
 <details><summary>📂 펼쳐 보기 (123줄) — 펼친 뒤 상자 오른쪽 위 복사 버튼</summary>
 
@@ -651,10 +651,10 @@
 
 ### 1.1 Round 1 — 사람 (최대 8분)
 
-2. 아래 상자의 **GitHub에서 표로 보기** 링크를 새 탭으로 엽니다. 행 번호가 붙은 표로 보입니다. **클로드는 쓰지 않습니다.**
+2. 아래 상자의 **구글시트로 보기** 링크를 새 탭으로 엽니다. 행 번호가 붙은 시트로 보입니다. **클로드는 쓰지 않습니다.**
 
 <!-- sample: data/스톱워치_대결_설비점검.csv -->
-**📄 스톱워치_대결_설비점검.csv** (31줄 · 데이터 30행) · [GitHub에서 표로 보기](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/data/%EC%8A%A4%ED%86%B1%EC%9B%8C%EC%B9%98_%EB%8C%80%EA%B2%B0_%EC%84%A4%EB%B9%84%EC%A0%90%EA%B2%80.csv) · [원본 주소(raw)](https://raw.githubusercontent.com/bsmkorea1216sj/AIEdu/main/claude-intro/lab-kit/data/%EC%8A%A4%ED%86%B1%EC%9B%8C%EC%B9%98_%EB%8C%80%EA%B2%B0_%EC%84%A4%EB%B9%84%EC%A0%90%EA%B2%80.csv)
+**📄 스톱워치_대결_설비점검.csv** (31줄 · 데이터 30행) · [구글시트로 보기](https://docs.google.com/spreadsheets/d/1wo-3-H7LAn68W0yj-GSoNRPm5gdpFkH7ZkBvYDixFk4/edit) · [CSV 파일 받기](https://docs.google.com/spreadsheets/d/1wo-3-H7LAn68W0yj-GSoNRPm5gdpFkH7ZkBvYDixFk4/export?format=csv)
 
 <details><summary>📂 펼쳐 보기 (31줄) — 펼친 뒤 상자 오른쪽 위 복사 버튼</summary>
 
@@ -721,7 +721,7 @@
 5. 사람이 찾은 것과 클로드가 찾은 것을 비교하고, 다르면 **원본 행을 직접 열어** 누가 맞는지 확인합니다.
 
 > [!IMPORTANT]
-> GitHub 표와 엑셀은 헤더(열 이름) 줄이 1행이라 **데이터 n번째 행 = 화면의 n+1행**입니다. 클로드가 말한 행 번호와 1씩 차이 나는지 꼭 확인합니다. 빠른 것보다 **근거 행 번호를 함께 받는 것**이 중요합니다. 행 번호가 있어야 사람이 10초 만에 검증할 수 있습니다.
+> 구글시트와 엑셀은 헤더(열 이름) 줄이 1행이라 **데이터 n번째 행 = 화면의 n+1행**입니다. 클로드가 말한 행 번호와 1씩 차이 나는지 꼭 확인합니다. 빠른 것보다 **근거 행 번호를 함께 받는 것**이 중요합니다. 행 번호가 있어야 사람이 10초 만에 검증할 수 있습니다.
 
 ✅ **태스크 완료**: 사람과 클로드의 이상치 찾기 시간과 정확도를 비교했습니다.
 
@@ -876,7 +876,7 @@
 이번 주 주간 요약 리포트 만들어줘.
 ```
 
-11. 리포트의 이상 항목 중 **3개를 골라** 태스크 0의 **GitHub에서 표로 보기**로 원본 행을 직접 확인하고 검증표를 채웁니다.
+11. 리포트의 이상 항목 중 **3개를 골라** 태스크 0의 **구글시트로 보기**로 원본 행을 직접 확인하고 검증표를 채웁니다.
 
 | 리포트의 이상 항목 | 리포트가 말한 행 번호 | 원본에서 확인한 값 | 일치(O/X) |
 |---|---|---|---|

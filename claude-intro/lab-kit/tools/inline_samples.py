@@ -2,11 +2,13 @@
 자리표시: <!-- sample: data/트랙A_설비점검_로그.csv --> ... <!-- /sample -->
 사용법 (claude-intro 폴더에서): python3 lab-kit/tools/inline_samples.py
 샘플 파일을 고쳤으면 이 스크립트를 다시 돌리면 가이드 속 내용이 바뀐다."""
-import glob, os, re
+import glob, json, os, re
 from urllib.parse import quote
 
 REPO = "bsmkorea1216sj/AIEdu"
 BASE = "claude-intro/lab-kit/"
+# 강사 구글 드라이브에 올린 공유 시트(링크가 있는 사람 누구나 보기) — 파일 ↔ 시트 ID
+SHEETS = json.load(open("lab-kit/sheets.json", encoding="utf-8"))
 
 LANG = {".csv": "csv", ".txt": "text", ".md": "markdown", ".gs": "javascript", ".html": "html"}
 PAT = re.compile(r"<!-- sample: (\S+) -->\n.*?<!-- /sample -->", re.S)
@@ -19,9 +21,12 @@ def block(rel):
     rows = f" · 데이터 {lines - 1}행" if name.endswith(".csv") else ""
     fence = "````" if "```" in text else "```"
     q = quote(BASE + rel)
-    links = (f"[GitHub에서 표로 보기](https://github.com/{REPO}/blob/main/{q}) · "
-             f"[원본 주소(raw)](https://raw.githubusercontent.com/{REPO}/main/{q})") if name.endswith(".csv") else \
-            f"[GitHub에서 보기](https://github.com/{REPO}/blob/main/{q})"
+    sid = SHEETS.get(rel)
+    if sid:
+        links = (f"[구글시트로 보기](https://docs.google.com/spreadsheets/d/{sid}/edit) · "
+                 f"[CSV 파일 받기](https://docs.google.com/spreadsheets/d/{sid}/export?format=csv)")
+    else:
+        links = f"[GitHub에서 보기](https://github.com/{REPO}/blob/main/{q})"
     return (f"<!-- sample: {rel} -->\n"
             f"**📄 {name}** ({lines}줄{rows}) · {links}\n\n"
             f"{fence}{LANG.get(os.path.splitext(name)[1], 'text')}\n{text}\n{fence}\n"
