@@ -24,6 +24,11 @@
 >
 > **무료 계정**으로 진행합니다. 코드는 클로드 웹 대화가 **아티팩트(Artifacts)** 로 만들고, 오른쪽 아티팩트 창에서 바로 실행해 확인합니다.
 
+> [!TIP]
+> **📦 준비물 — 6교시 압축파일 한 번에 받기**: [6교시_준비물.zip](https://drive.google.com/uc?export=download&id=1YDZvSbH1GI5zwk9Z4PpTZ-KhxF-Wg7Dz)
+> 미리 내려받아 압축을 한 번에 풀어 두면, 이 교시에 쓰는 파일이 모두 한 폴더에 모입니다. 프로젝트 지식·웹앱·구글시트에 올릴 때 이 폴더에서 파일을 고르면 됩니다.
+> - 들어 있는 파일: 트랙A·B·C CSV 3종 · 함정_트랙A·B·C CSV 3종 · `PRD_예시_트랙A.md`
+
 > [!NOTE]
 > **이번 교시는 웹앱에 CSV '파일'을 올려 시험하므로 파일이 필요합니다.** 아래 링크를 누르면 CSV 파일이 바로 내려받아집니다(강사 구글시트, 로그인 불필요).
 > - 내 트랙 CSV: [트랙 A](https://docs.google.com/spreadsheets/d/1B9G0rx6I0O33bPjYnhPTI7x5E-abSaadZaN-XdtHoM0/export?format=csv) · [트랙 B](https://docs.google.com/spreadsheets/d/1SFpkMn27IxcXPkSIFeaDK9qgn7i9Zzyo0Me-CngbVoE/export?format=csv) · [트랙 C](https://docs.google.com/spreadsheets/d/1Se7X9bO2_2dO9RCx70oOvDTKH1O3F-AUOmcslh9al-E/export?format=csv)
