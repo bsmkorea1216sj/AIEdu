@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import { copyText } from '@/utils/copyText'
 import {
     Box,
     Button,
@@ -27,12 +28,9 @@ export const CopyableCode: React.FC<CopyableCodeProps> = ({
     const [copied, setCopied] = useState(false)
 
     const handleCopy = async () => {
-        try {
-            await navigator.clipboard.writeText(term)
+        if (await copyText(term)) {
             setCopied(true)
             setTimeout(() => setCopied(false), 2000)
-        } catch (err) {
-            console.error('복사 실패:', err)
         }
     }
 
