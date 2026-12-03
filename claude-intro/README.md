@@ -1,6 +1,6 @@
 # 한국스마트미디어협회- 클로드 입문교육
 
-초보자 대상 7시간 실무 집중 과정 「클로드(Claude)로 완성하는 CSV 기반 실무 웹앱 제작·배포」의 실습 가이드 사이트.
+초보자 대상 8시간 실무 집중 과정 「클로드(Claude)로 완성하는 CSV 기반 실무 웹앱 제작·배포」의 실습 가이드 사이트.
 [cloud_architecture](https://github.com/bsmkorea1216sj/cloud_architecture) 실습 가이드와 같은 구성(React + Vite + Cloudscape)이다.
 
 - 배포 주소: https://bsmkorea1216sj.github.io/AIEdu/
@@ -19,6 +19,7 @@
 | 2. 바이브코딩 | 2-1 | 5교시 | CSV로 나만의 홈페이지 (Apps Script) | `public/content/week2/2-1-csv-homepage.md` |
 | | 2-2 | 6교시 | BI 웹앱 풀코스 | `public/content/week2/2-2-bi-webapp.md` |
 | | 2-3 | 7교시 | GitHub Pages 배포 | `public/content/week2/2-3-github-pages.md` |
+| | 2-4 | 8교시 | 우리 회사 적용 사례 공유 | `public/content/week2/2-4-case-sharing.md` |
 
 ```
 claude-intro/

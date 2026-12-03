@@ -225,7 +225,7 @@ export const Dashboard: React.FC = () => {
             variant="h2"
             description="각 교시를 클릭하여 실습 가이드를 확인하세요"
           >
-            <span className="section-title">📅 7시간 실습 로드맵</span>
+            <span className="section-title">📅 8시간 실습 로드맵</span>
           </Header>
         }
       >

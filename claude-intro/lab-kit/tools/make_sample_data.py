@@ -1,5 +1,5 @@
 """클로드 입문교육 실습용 샘플 CSV 생성 (사용법: python3 tools/make_sample_data.py lab-kit)
-1~7교시 + 강사용 정답(이상치 목록) 계산.
+1~8교시 + 강사용 정답(이상치 목록) 계산.
 모든 데이터는 가상 데이터. 결과는 UTF-8 BOM(엑셀 한글 호환)으로 저장."""
 import csv, random, sys, os, json
 from datetime import datetime, timedelta

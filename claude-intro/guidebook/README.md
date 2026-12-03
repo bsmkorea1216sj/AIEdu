@@ -1,10 +1,10 @@
 # 📘 클로드 입문 가이드북 — 따라하기
 
-**한국스마트미디어협회- 클로드 입문교육** (초보자 대상 7시간 · 실습 70% 이상 · **Claude 무료 계정과 브라우저만으로 진행**)의 실습을 GitHub에서 읽으며 그대로 따라 하는 가이드북입니다.
+**한국스마트미디어협회- 클로드 입문교육** (초보자 대상 8시간 · 실습 70% 이상 · **Claude 무료 계정과 브라우저만으로 진행**)의 실습을 GitHub에서 읽으며 그대로 따라 하는 가이드북입니다.
 강의 슬라이드 5쪽 이후의 실습 내용을 교시별로 정리했고, 필요한 **샘플 자료는 모두 이 저장소에** 들어 있습니다.
 
 - 웹으로 보기: https://bsmkorea1216sj.github.io/AIEdu/
-- 강의 슬라이드: [입문자 대상 클로드 7시간 실습 커리큘럼](https://docs.google.com/presentation/d/1MREnJb7XAv1yxVP9LSbUQWF4khwpEy_A/edit)
+- 강의 슬라이드: [입문자 대상 클로드 8시간 실습 커리큘럼](https://docs.google.com/presentation/d/1MREnJb7XAv1yxVP9LSbUQWF4khwpEy_A/edit)
 
 ## 이렇게 따라 하세요
 
@@ -25,10 +25,11 @@
 | 5교시 | [05. CSV로 나만의 홈페이지 — 바이브코딩 × Apps Script](./05-csv-homepage/README.md) | UI 설계서, 홈페이지 웹앱 URL |
 | 6교시 | [06. 실무용 BI 웹앱 풀코스](./06-bi-webapp/README.md) | CSV 드래그&드롭 BI 웹앱 (Artifacts) |
 | 7교시 | [07. 내 폰으로 여는 배포 쇼케이스](./07-github-pages/README.md) | GitHub Pages 배포 URL |
+| 8교시 | [08. 우리 회사 적용 사례 공유](./08-case-sharing/README.md) | 사례 카드, 현업 적용 계획서 |
 
 ```
-1~4교시 클로드 웹                        5~7교시 클로드 웹 바이브코딩
-말투 복제 → CSV 분석 → 대시보드 → 검증·PRD  →  UI 설계 → CSV 구글시트 → Apps Script 홈페이지 → BI 웹앱 → 배포
+1~4교시 클로드 웹                        5~7교시 클로드 웹 바이브코딩                                    8교시
+말투 복제 → CSV 분석 → 대시보드 → 검증·PRD  →  UI 설계 → CSV 구글시트 → Apps Script 홈페이지 → BI 웹앱 → 배포  →  사례 공유
 ```
 
 ## 실습 트랙 (택 1)
@@ -72,7 +73,7 @@
 
 ## 수료 조건
 
-1교시 말투 스킬 2종 · 2교시 주간 리포트와 검증표 · 3교시 대시보드 · 4교시 PRD.md · 5교시 홈페이지 웹앱 URL · 6교시 BI 웹앱 · **7교시 배포 URL**
+1교시 말투 스킬 2종 · 2교시 주간 리포트와 검증표 · 3교시 대시보드 · 4교시 PRD.md · 5교시 홈페이지 웹앱 URL · 6교시 BI 웹앱 · **7교시 배포 URL** · **8교시 사례 카드·현업 적용 계획서**
 
 > [!NOTE]
 > 이 가이드북은 웹 가이드(`public/content`)에서 자동으로 만듭니다. 내용을 고칠 때는 `public/content/*.md`를 고친 뒤 `claude-intro` 폴더에서 `python3 lab-kit/tools/build_guidebook.py`를 실행합니다.

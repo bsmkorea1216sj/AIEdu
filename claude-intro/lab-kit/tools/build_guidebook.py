@@ -15,11 +15,12 @@ CHAPTERS = [  # (폴더, 원본, 짧은 제목)
     ("05-csv-homepage", "public/content/week2/2-1-csv-homepage.md", "5교시 · CSV로 나만의 홈페이지"),
     ("06-bi-webapp", "public/content/week2/2-2-bi-webapp.md", "6교시 · BI 웹앱 풀코스"),
     ("07-github-pages", "public/content/week2/2-3-github-pages.md", "7교시 · GitHub Pages 배포"),
+    ("08-case-sharing", "public/content/week2/2-4-case-sharing.md", "8교시 · 우리 회사 적용 사례 공유"),
 ]
 SITE = "https://bsmkorea1216sj.github.io/AIEdu"
 SITE_PATH = {"00-setup": "/setup", "01-prompt-style": "/week/1/session/1", "02-csv-projects": "/week/1/session/2",
              "03-artifacts-dashboard": "/week/1/session/3", "04-verify-prd": "/week/1/session/4",
-             "05-csv-homepage": "/week/2/session/1", "06-bi-webapp": "/week/2/session/2", "07-github-pages": "/week/2/session/3"}
+             "05-csv-homepage": "/week/2/session/1", "06-bi-webapp": "/week/2/session/2", "07-github-pages": "/week/2/session/3", "08-case-sharing": "/week/2/session/4"}
 
 # lab-kit 안의 실습 파일 이름 → 경로 (강사용 폴더 제외)
 KIT = {}
