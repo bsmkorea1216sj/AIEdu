@@ -6,7 +6,7 @@ import rehypeRaw from 'rehype-raw';
 import remarkKoreanBold from '@/utils/remarkKoreanBold';
 import { Box, Icon } from '@cloudscape-design/components';
 import StatusIndicator from '@cloudscape-design/components/status-indicator';
-import CopyToClipboard from '@cloudscape-design/components/copy-to-clipboard';
+import { CopyButton } from '@/components/ui/CopyButton';
 import CodeView from '@cloudscape-design/code-view/code-view';
 import bashHighlight from '@cloudscape-design/code-view/highlight/sh';
 import pythonHighlight from '@cloudscape-design/code-view/highlight/python';
@@ -306,12 +306,7 @@ export const MarkdownRenderer: React.FC<MarkdownRendererProps> = ({
               highlight={highlight}
               lineNumbers
               actions={
-                <CopyToClipboard
-                  copyButtonAriaLabel="코드 복사"
-                  copyErrorText="복사 실패"
-                  copySuccessText="복사됨"
-                  textToCopy={normalizedCode}
-                />
+                <CopyButton textToCopy={normalizedCode} />
               }
             />
           </div>
@@ -792,12 +787,7 @@ export const MarkdownRenderer: React.FC<MarkdownRendererProps> = ({
                     highlight={highlight}
                     lineNumbers
                     actions={
-                      <CopyToClipboard
-                        copyButtonAriaLabel="코드 복사"
-                        copyErrorText="복사 실패"
-                        copySuccessText="복사됨"
-                        textToCopy={code.trim()}
-                      />
+                      <CopyButton textToCopy={code.trim()} />
                     }
                   />
                 </Box>

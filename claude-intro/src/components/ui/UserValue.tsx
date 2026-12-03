@@ -1,5 +1,5 @@
 import React from 'react'
-import CopyToClipboard from '@cloudscape-design/components/copy-to-clipboard'
+import { CopyButton } from '@/components/ui/CopyButton'
 import '@/styles/user-value.css'
 
 interface UserValueProps {
@@ -20,13 +20,7 @@ export const UserValue: React.FC<UserValueProps> = ({
         <span className="user-value-wrapper">
             {copyable && (
                 <span className="user-value-copy-button">
-                    <CopyToClipboard
-                        copyButtonAriaLabel={`${textValue} 복사`}
-                        copyErrorText="복사 실패"
-                        copySuccessText="복사됨"
-                        textToCopy={textValue}
-                        variant="icon"
-                    />
+                    <CopyButton ariaLabel={`${textValue} 복사`} textToCopy={textValue} />
                 </span>
             )}
             <code className="user-value-code">
