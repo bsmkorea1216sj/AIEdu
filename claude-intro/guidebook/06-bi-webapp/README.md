@@ -25,9 +25,9 @@
 > **무료 계정**으로 진행합니다. 코드는 클로드 웹 대화가 **아티팩트(Artifacts)** 로 만들고, 오른쪽 아티팩트 창에서 바로 실행해 확인합니다.
 
 > [!NOTE]
-> **이번 교시는 웹앱에 CSV '파일'을 올려 시험하므로 파일이 필요합니다.** 아래 링크에서 GitHub 화면 오른쪽 위 **다운로드(Download raw file)** 버튼을 한 번 누르면 받아집니다.
-> - 내 트랙 CSV: [트랙 A](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/data/%ED%8A%B8%EB%9E%99A_%EC%84%A4%EB%B9%84%EC%A0%90%EA%B2%80_%EB%A1%9C%EA%B7%B8.csv) · [트랙 B](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/data/%ED%8A%B8%EB%9E%99B_%EC%9B%94%EA%B0%84_%EB%A7%A4%EC%B6%9C_%EB%B0%8F_%EA%B3%A0%EA%B0%9DVOC.csv) · [트랙 C](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/data/%ED%8A%B8%EB%9E%99C_%EB%B6%80%EC%84%9C%EB%B3%84_%EA%B2%BD%EB%B9%84_%EB%B0%8F_%EA%B7%BC%ED%83%9C.csv)
-> - 함정 CSV(태스크 3 디버깅용): [트랙 A](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/data/%ED%95%A8%EC%A0%95_%ED%8A%B8%EB%9E%99A_%EC%84%A4%EB%B9%84%EC%A0%90%EA%B2%80_%EB%A1%9C%EA%B7%B8.csv) · [트랙 B](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/data/%ED%95%A8%EC%A0%95_%ED%8A%B8%EB%9E%99B_%EC%9B%94%EA%B0%84_%EB%A7%A4%EC%B6%9C_%EB%B0%8F_%EA%B3%A0%EA%B0%9DVOC.csv) · [트랙 C](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/data/%ED%95%A8%EC%A0%95_%ED%8A%B8%EB%9E%99C_%EB%B6%80%EC%84%9C%EB%B3%84_%EA%B2%BD%EB%B9%84_%EB%B0%8F_%EA%B7%BC%ED%83%9C.csv)
+> **이번 교시는 웹앱에 CSV '파일'을 올려 시험하므로 파일이 필요합니다.** 아래 링크를 누르면 CSV 파일이 바로 내려받아집니다(강사 구글시트, 로그인 불필요).
+> - 내 트랙 CSV: [트랙 A](https://docs.google.com/spreadsheets/d/1B9G0rx6I0O33bPjYnhPTI7x5E-abSaadZaN-XdtHoM0/export?format=csv) · [트랙 B](https://docs.google.com/spreadsheets/d/1SFpkMn27IxcXPkSIFeaDK9qgn7i9Zzyo0Me-CngbVoE/export?format=csv) · [트랙 C](https://docs.google.com/spreadsheets/d/1Se7X9bO2_2dO9RCx70oOvDTKH1O3F-AUOmcslh9al-E/export?format=csv)
+> - 함정 CSV(태스크 3 디버깅용): [트랙 A](https://docs.google.com/spreadsheets/d/185G1GyidXHs5IL6aqwoXdoGoHbfFvjtmSxUBacV6ZuE/export?format=csv) · [트랙 B](https://docs.google.com/spreadsheets/d/1L4EdXj-ZbgJBZBCgcdqYbQUCzFrarUiZnxcOjdywhSA/export?format=csv) · [트랙 C](https://docs.google.com/spreadsheets/d/1cpBNNeW0Zp0sKHpCvjfxzQBfDhXQPYNA0egXhDi-7lI/export?format=csv)
 > - PRD 예시(4교시 PRD를 못 끝낸 경우) → 1번 단계에서 복사
 
 > [!TIP]

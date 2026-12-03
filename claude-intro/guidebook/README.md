@@ -11,7 +11,7 @@
 1. **[00. 사전 준비](./00-setup/README.md)** 에서 계정과 프로그램을 준비합니다.
 2. 내 업무와 비슷한 **실습 트랙 하나**를 고릅니다 (아래 표). 2교시부터 7교시까지 같은 CSV로 이어집니다.
 3. 교시별 README를 위에서부터 읽으며 번호 순서대로 실행합니다. 각 태스크 끝의 ✅ 줄이 그 단계의 완료 기준입니다.
-4. **실습 자료는 각 단계 안에 들어 있습니다.** 내려받지 말고, 상자 오른쪽 위 **복사** 버튼으로 복사해 클로드 대화·프로젝트·구글시트에 붙여 넣습니다. 긴 자료는 **펼쳐 보기**를 눌러 엽니다. 파일이 꼭 필요한 6교시만 GitHub 화면의 다운로드 버튼을 씁니다.
+4. **실습 자료는 각 단계 안에 들어 있습니다.** 내려받지 말고, 상자 오른쪽 위 **복사** 버튼으로 복사해 클로드 대화·프로젝트·구글시트에 붙여 넣습니다. 긴 자료는 **펼쳐 보기**를 눌러 엽니다. CSV는 **구글시트로 보기**로 보고, 파일이 필요한 6교시만 **CSV 파일 받기** 링크를 누릅니다. 5교시는 템플릿 시트 **사본 만들기** 한 번이면 됩니다.
 
 ## 목차
 
@@ -58,6 +58,17 @@
 | 5 | [Code.gs](../lab-kit/homepage/Code.gs) · [Index.html](../lab-kit/homepage/Index.html) | Apps Script 홈페이지 참고용 완성본 |
 | 6 | [sample-app/index.html](../public/sample-app/index.html) | CSV BI 웹앱 참고용 완성본 ([바로 열기](https://bsmkorea1216sj.github.io/AIEdu/sample-app/)) |
 
+
+## 공유 구글시트 (보기 전용)
+
+강사 구글 드라이브의 시트를 **링크가 있는 사람 누구나 보기**로 공유했습니다. 수강생은 보기·CSV 받기만 하고, 고쳐야 할 때는 **사본 만들기**로 내 드라이브에 복사합니다.
+
+| 시트 | 쓰는 곳 |
+|---|---|
+| [스톱워치 대결](https://docs.google.com/spreadsheets/d/1wo-3-H7LAn68W0yj-GSoNRPm5gdpFkH7ZkBvYDixFk4/edit) | 2교시 사람 라운드 |
+| [트랙 A](https://docs.google.com/spreadsheets/d/1B9G0rx6I0O33bPjYnhPTI7x5E-abSaadZaN-XdtHoM0/edit) · [트랙 B](https://docs.google.com/spreadsheets/d/1SFpkMn27IxcXPkSIFeaDK9qgn7i9Zzyo0Me-CngbVoE/edit) · [트랙 C](https://docs.google.com/spreadsheets/d/1Se7X9bO2_2dO9RCx70oOvDTKH1O3F-AUOmcslh9al-E/edit) | 2~7교시 내 트랙 데이터 |
+| [함정 A](https://docs.google.com/spreadsheets/d/185G1GyidXHs5IL6aqwoXdoGoHbfFvjtmSxUBacV6ZuE/edit) · [함정 B](https://docs.google.com/spreadsheets/d/1L4EdXj-ZbgJBZBCgcdqYbQUCzFrarUiZnxcOjdywhSA/edit) · [함정 C](https://docs.google.com/spreadsheets/d/1cpBNNeW0Zp0sKHpCvjfxzQBfDhXQPYNA0egXhDi-7lI/edit) | 4교시 환각 확인, 6교시 디버깅 |
+| 홈페이지 템플릿 사본 만들기: [트랙 A](https://docs.google.com/spreadsheets/d/1s0ayYILAqB1BHnalc3rM3mCBrOaZxsw1UFNIKBgSPDQ/copy) · [트랙 B](https://docs.google.com/spreadsheets/d/1yv8DXplBfAtsznRXQyH7Zi11JjoXDi6TH2lvqINX3Xw/copy) · [트랙 C](https://docs.google.com/spreadsheets/d/16Cp3KUrN_gyCzFCabN7BJXhBg8a8tWAypf93blrAZuk/copy) | 5교시 (`홈`·`데이터` 탭) |
 
 ## 수료 조건
 
