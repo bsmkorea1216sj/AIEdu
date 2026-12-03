@@ -299,6 +299,22 @@ export const MarkdownRenderer: React.FC<MarkdownRendererProps> = ({
             break;
         }
 
+        // 긴 샘플(CSV 등)은 상자 높이를 제한하고 안에서 스크롤, 복사 버튼은 위쪽에 고정
+        const lineCount = normalizedCode.split('\n').length;
+        if (lineCount > 25) {
+          return (
+            <div className="markdown-code-block markdown-code-block--long">
+              <div className="markdown-code-block__bar">
+                <span>{lineCount}줄 · 상자 안에서 스크롤 · 복사 버튼은 전체를 복사합니다</span>
+                <CopyButton textToCopy={normalizedCode} />
+              </div>
+              <div className="markdown-code-block__scroll" tabIndex={0}>
+                <CodeView content={normalizedCode} highlight={highlight} lineNumbers />
+              </div>
+            </div>
+          );
+        }
+
         return (
           <div className="markdown-code-block">
             <CodeView

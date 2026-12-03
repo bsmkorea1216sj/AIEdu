@@ -75,7 +75,19 @@ def convert_block(lines):
         return out
     return lines
 
+def fold_long_samples(text):
+    """GitHub 화면에서는 긴 샘플을 접어 두고 '펼쳐 보기'로 연다 (사이트에서는 스크롤 상자)"""
+    def fold(m):
+        fence, lang, body = m.group(1), m.group(2), m.group(3)
+        n = body.count("\n") + 1
+        if n <= 25:
+            return m.group(0)
+        return (f"<details><summary>📂 펼쳐 보기 ({n}줄) — 펼친 뒤 상자 오른쪽 위 복사 버튼</summary>\n\n"
+                f"{fence}{lang}\n{body}\n{fence}\n\n</details>")
+    return re.sub(r"^(`{3,4})(\w*)\n(.*?)\n\1$", fold, text, flags=re.S | re.M)
+
 def convert(text):
+    text = fold_long_samples(text)
     text = re.sub(r"\[\[([^\]]+)\]\]", r"**\1**", text)
     text = re.sub(r"\]\((/files/[^)]+)\)", lambda m: "](" + rel("public" + m.group(1)) + ")", text)
     lines, out, i = text.splitlines(), [], 0

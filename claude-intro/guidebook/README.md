@@ -11,13 +11,13 @@
 1. **[00. 사전 준비](./00-setup/README.md)** 에서 계정과 프로그램을 준비합니다.
 2. 내 업무와 비슷한 **실습 트랙 하나**를 고릅니다 (아래 표). 2교시부터 7교시까지 같은 CSV로 이어집니다.
 3. 교시별 README를 위에서부터 읽으며 번호 순서대로 실행합니다. 각 태스크 끝의 ✅ 줄이 그 단계의 완료 기준입니다.
-4. 실습 파일은 각 교시의 **📦 실습 자료** 상자에서 받습니다. 파일을 누른 뒤 오른쪽 위 다운로드 버튼(Download raw file)을 누르거나, zip으로 한 번에 받습니다.
+4. **실습 자료는 각 단계 안에 들어 있습니다.** 내려받지 말고, 상자 오른쪽 위 **복사** 버튼으로 복사해 클로드 대화·프로젝트·구글시트에 붙여 넣습니다. 긴 자료는 **펼쳐 보기**를 눌러 엽니다. 파일이 꼭 필요한 6교시만 GitHub 화면의 다운로드 버튼을 씁니다.
 
 ## 목차
 
 | 교시 | 따라하기 | 핵심 결과물 |
 |---|---|---|
-| 준비 | [00. 사전 준비 & 실습 키트](./00-setup/README.md) | 계정·프로그램 체크리스트 |
+| 준비 | [00. 사전 준비 & 실습 자료](./00-setup/README.md) | 계정 체크리스트, 자료 쓰는 법 |
 | 1교시 | [01. 팀장님 말투 그대로 — 프롬프트 & 스킬](./01-prompt-style/README.md) | 말투 스킬 2종, 4요소 주간보고 |
 | 2교시 | [02. 엑셀 노가다 탈출 — CSV 분석 & Projects](./02-csv-projects/README.md) | 전용 Project, 주간 요약 리포트 |
 | 3교시 | [03. PPT 대신 살아있는 화면 — Artifacts](./03-artifacts-dashboard/README.md) | 인터랙티브 대시보드 시안 |
@@ -58,7 +58,6 @@
 | 5 | [Code.gs](../lab-kit/homepage/Code.gs) · [Index.html](../lab-kit/homepage/Index.html) | Apps Script 홈페이지 참고용 완성본 |
 | 6 | [sample-app/index.html](../public/sample-app/index.html) | CSV BI 웹앱 참고용 완성본 ([바로 열기](https://bsmkorea1216sj.github.io/AIEdu/sample-app/)) |
 
-교시별 zip: [1교시](../public/files/week1/week1-1-prompt-style-kit.zip) · [2교시](../public/files/week1/week1-2-csv-projects-kit.zip) · [4교시](../public/files/week1/week1-4-verify-prd-kit.zip) · [5교시](../public/files/week2/week2-1-csv-homepage-kit.zip) · [6교시](../public/files/week2/week2-2-bi-webapp-kit.zip)
 
 ## 수료 조건
 

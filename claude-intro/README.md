@@ -24,13 +24,12 @@
 claude-intro/
 ├─ guidebook/           # GitHub에서 읽는 교시별 따라하기 (public/content에서 자동 생성)
 ├─ public/content/        # 교시별 실습 가이드 (마크다운) + setup.md(사전 준비)
-├─ public/files/          # 교시별 실습 키트 zip (사이트에서 다운로드)
 ├─ lab-kit/               # 실습 키트 원본
 │  ├─ data/               # 트랙 A·B·C 샘플 CSV, 스톱워치 CSV, 4교시 함정 CSV (모두 가상 데이터)
 │  ├─ materials/          # 회의메모, 스킬용 글 샘플, PRD 템플릿·예시
 │  ├─ project-knowledge/  # 2교시 Projects 지식 파일 (보고서 양식, 임계치 기준표)
 │  ├─ instructor/         # 강사용 정답·채점 기준 (사이트에는 올라가지 않음)
-│  └─ tools/              # 데이터 생성·키트 zip 생성 스크립트
+│  └─ tools/              # 데이터 생성 · 가이드에 샘플 넣기 · 가이드북 생성 스크립트
 └─ src/                   # 사이트 코드 (siteConfig.ts, curriculum.ts 에서 과정 정보 수정)
 ```
 
@@ -39,12 +38,12 @@ claude-intro/
 - 과정명·강사·개요: `src/data/siteConfig.ts`
 - 교시 목록·학습목표: `src/data/curriculum.ts`
 - 실습 내용: `public/content/week*/*.md` (callout: `[!TIP]` `[!NOTE]` `[!IMPORTANT]` `[!WARNING]` `[!CONCEPT]` `[!DOWNLOAD]` `[!OUTPUT]`)
-- 샘플 데이터 다시 만들기 → 키트 zip 다시 묶기:
+- 샘플 데이터 다시 만들기 → 가이드 속 샘플 갱신 → 가이드북 다시 만들기:
 
 ```bash
 cd claude-intro
 python3 lab-kit/tools/make_sample_data.py lab-kit
-python3 lab-kit/tools/build_kits.py
+python3 lab-kit/tools/inline_samples.py   # 가이드 속 <!-- sample: ... --> 자리에 파일 내용 넣기
 python3 lab-kit/tools/build_guidebook.py   # 가이드북 다시 만들기
 ```
 

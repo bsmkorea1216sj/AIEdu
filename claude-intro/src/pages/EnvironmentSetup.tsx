@@ -19,8 +19,8 @@ export const EnvironmentSetup: React.FC = () => {
         <SpaceBetween direction="vertical" size="l">
             <Container
                 header={
-                    <Header variant="h1" description="실습을 시작하기 전에 필요한 계정·프로그램과 실습 키트">
-                        ⚙️ 사전 준비 & 실습 키트
+                    <Header variant="h1" description="실습을 시작하기 전에 필요한 계정과 실습 자료 쓰는 법">
+                        ⚙️ 사전 준비 & 실습 자료
                     </Header>
                 }
             >
