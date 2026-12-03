@@ -5,6 +5,10 @@
 - 전체 설계는 [`PLAN.md`](./PLAN.md)를 따른다 — 작업을 시작하기 전에 반드시 먼저 읽는다.
 - 교육 과정 슬라이드: https://docs.google.com/presentation/d/16tGynGPmL71UsK5N798315jIKfVT2I3hMxLz_uTlbS0/edit
 
+## 다른 과정
+
+- [`claude-intro/`](./claude-intro) — 한국스마트미디어협회- 클로드 입문교육 (7시간) — [📘 따라하기 가이드북](./claude-intro/guidebook/README.md) · 웹: https://bsmkorea1216sj.github.io/AIEdu/
+
 ## 에이전트 협업 방식
 
 이 저장소는 두 에이전트가 역할을 분리해서 작업한다.

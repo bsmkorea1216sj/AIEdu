@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSV BI 웹앱 — 참고용 완성본</title>
+<!-- 6교시 완성 예시. 수강생이 Claude Code로 만든 결과와 비교하는 참고용입니다. -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  :root { --ink:#0f172a; --body:#334155; --muted:#64748b; --line:#e2e8f0; --bg:#f8fafc; --card:#fff;
+          --navy:#1e3a8a; --teal:#0d9488; --red:#dc2626; --red-bg:#fef2f2; --amber:#b45309; --amber-bg:#fffbeb; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Malgun Gothic","Apple SD Gothic Neo",Pretendard,system-ui,sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:var(--navy); color:#fff; padding:16px 20px; }
+  header h1 { margin:0; font-size:20px; }
+  header p { margin:4px 0 0; font-size:13px; opacity:.85; }
+  main { max-width:1100px; margin:0 auto; padding:16px; }
+  #drop { display:block; border:2px dashed #94a3b8; border-radius:12px; background:var(--card); padding:28px 16px; text-align:center; color:var(--body); cursor:pointer; }
+  #drop.over { border-color:var(--teal); background:#f0fdfa; }
+  #drop small { display:block; color:var(--muted); margin-top:6px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:16px 0; }
+  .bar .spacer { flex:1; }
+  select, button { font:inherit; font-size:14px; padding:8px 12px; border-radius:8px; border:1px solid var(--line); background:#fff; color:var(--ink); }
+  button { cursor:pointer; }
+  button.primary { background:var(--navy); color:#fff; border-color:var(--navy); }
+  .alert { border-radius:10px; padding:12px 14px; margin:10px 0; font-size:14px; }
+  .alert.red { background:var(--red-bg); color:var(--red); border:1px solid #fecaca; font-weight:700; }
+  .alert.amber { background:var(--amber-bg); color:var(--amber); border:1px solid #fde68a; }
+  .alert ul { margin:6px 0 0; padding-left:20px; font-weight:400; }
+  .kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:12px 0; }
+  .kpi { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; }
+  .kpi b { display:block; font-size:26px; }
+  .kpi span { color:var(--muted); font-size:13px; }
+  .kpi.hot b { color:var(--red); }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; margin:12px 0; }
+  .panel h2 { margin:0 0 10px; font-size:16px; }
+  .chart-box { position:relative; height:280px; }
+  .table-wrap { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th, td { border-bottom:1px solid var(--line); padding:8px; text-align:left; white-space:nowrap; }
+  th { background:#f1f5f9; }
+  tr.hot td { background:var(--red-bg); }
+  tr.clickable { cursor:pointer; }
+  .split { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .split pre { white-space:pre-wrap; background:#f1f5f9; padding:10px; border-radius:8px; font-size:12px; margin:0; }
+  .exec li { margin:6px 0; font-size:15px; }
+  .hidden { display:none !important; }
+  footer { color:var(--muted); font-size:12px; text-align:center; padding:20px; }
+  @media (max-width:700px) { .kpis { grid-template-columns:1fr 1fr; } .split { grid-template-columns:1fr; } }
+  @media (max-width:420px) { .kpis { grid-template-columns:1fr; } }
+  @media print { #drop, .bar, footer { display:none; } body { background:#fff; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>CSV BI 웹앱 <span style="font-weight:400;font-size:14px">참고용 완성본</span></h1>
+  <p>CSV는 이 브라우저 안에서만 처리되며 외부 서버로 전송되지 않습니다.</p>
+</header>
+<main>
+  <label id="drop">
+    <input id="file" type="file" accept=".csv,text/csv" hidden>
+    <strong>CSV 파일을 여기에 끌어다 놓거나 눌러서 선택하세요</strong>
+    <small>트랙 A 설비점검 · 트랙 B 매출·VOC · 트랙 C 경비 CSV를 자동으로 알아봅니다 (UTF-8 / EUC-KR)</small>
+  </label>
+
+  <div id="result" class="hidden">
+    <div class="bar">
+      <strong id="trackName"></strong>
+      <select id="filter" aria-label="필터"></select>
+      <span class="spacer"></span>
+      <select id="mode" aria-label="리포트 모드">
+        <option value="staff">현장 실무자용 상세</option>
+        <option value="exec">임원진용 리스크 요약</option>
+      </select>
+      <button id="print">PDF로 인쇄</button>
+      <button id="download" class="primary">이상 항목 CSV 다운로드</button>
+    </div>
+
+    <div id="alertBox"></div>
+    <div id="warnBox"></div>
+    <div class="kpis" id="kpis"></div>
+
+    <div class="panel exec hidden" id="execPanel"><h2>임원 보고 — 리스크 요약</h2><ol id="execList"></ol></div>
+
+    <div class="panel staff"><h2 id="chartTitle"></h2><div class="chart-box"><canvas id="chart"></canvas></div></div>
+
+    <div class="panel staff">
+      <h2>이상 항목 <span style="font-weight:400;color:var(--muted);font-size:13px">(행을 누르면 원본과 나란히 봅니다 · 행 번호는 헤더 제외 1부터)</span></h2>
+      <div class="table-wrap"><table id="table"></table></div>
+      <div class="split hidden" id="split" style="margin-top:12px">
+        <div><h2>원본 행</h2><pre id="rawRow"></pre></div>
+        <div><h2>판정</h2><pre id="judge"></pre></div>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>클로드 입문교육 6교시 참고용 예시 · 판단 기준은 「임계치_판단기준표」와 같습니다</footer>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const won = (n) => Math.round(n).toLocaleString('ko-KR') + '원';
+let state = null, chart = null;
+
+// ---------- 파일 읽기: UTF-8 먼저, 깨지면 EUC-KR ----------
+async function readText(file) {
+  const buf = await file.arrayBuffer();
+  try { return new TextDecoder('utf-8', { fatal: true }).decode(buf).replace(/^﻿/, ''); }
+  catch { return new TextDecoder('euc-kr').decode(buf); }
+}
+function num(v) {
+  if (v === undefined || v === null) return null;
+  const s = String(v).replace(/,/g, '').trim();
+  if (s === '') return null;
+  const n = Number(s);
+  return Number.isFinite(n) ? n : null;
+}
+
+// ---------- 트랙별 규칙 (임계치_판단기준표) ----------
+const TRACKS = {
+  A: {
+    name: '트랙 A · 설비 점검', filterKey: '설비명', chartTitle: '설비별 평균 온도(℃)',
+    detect: (h) => h.includes('설비명'),
+    analyze(rows) {
+      const alerts = [], warns = [];
+      const words = ['냄새', '연기', '이상음', '소음', '경고', '누수'];
+      rows.forEach((r, i) => {
+        const t = num(r['온도(℃)']), v = num(r['진동(mm/s)']), memo = r['메모'] || '';
+        if (t === null) warns.push(`${i + 1}행 온도 값 확인 필요("${r['온도(℃)'] ?? ''}")`);
+        if (v === null) warns.push(`${i + 1}행 진동 값 확인 필요("${r['진동(mm/s)'] ?? ''}")`);
+        const why = [];
+        if (t !== null && t >= 100) why.push(`온도 ${t}℃`);
+        if (v !== null && v >= 7.1) why.push(`진동 ${v}mm/s`);
+        const hit = words.find((w) => memo.includes(w));
+        if (hit) why.push(`메모 "${memo}"`);
+        if (why.length) alerts.push({ row: i + 1, when: r['점검일시'], who: r['설비명'], why: why.join(', '), raw: r });
+      });
+      // 누락 구간: 설비마다 매일 08·12·16·20시
+      const have = new Set(rows.map((r) => `${r['설비명']}|${r['점검일시']}`));
+      const days = [...new Set(rows.map((r) => (r['점검일시'] || '').slice(0, 10)))].filter(Boolean).sort();
+      const machines = [...new Set(rows.map((r) => r['설비명']))];
+      const missing = {};
+      days.forEach((d) => ['08:00', '12:00', '16:00', '20:00'].forEach((h) => machines.forEach((m) => {
+        if (!have.has(`${m}|${d} ${h}`)) (missing[`${d} ${h}`] ||= []).push(m);
+      })));
+      Object.entries(missing).forEach(([k, ms]) => warns.push(`${k} 점검 기록 없음 (${ms.join(', ')})`));
+      const counts = {};
+      alerts.forEach((a) => (counts[a.who] = (counts[a.who] || 0) + 1));
+      const repeat = Object.entries(counts).filter(([, c]) => c >= 2).map(([m]) => m);
+      const temps = rows.map((r) => num(r['온도(℃)'])).filter((x) => x !== null);
+      const vibs = rows.map((r) => num(r['진동(mm/s)'])).filter((x) => x !== null);
+      const avg = (a) => (a.length ? a.reduce((s, x) => s + x, 0) / a.length : 0);
+      const byM = {};
+      rows.forEach((r) => { const t = num(r['온도(℃)']); if (t !== null) (byM[r['설비명']] ||= []).push(t); });
+      return {
+        alerts, warns,
+        kpis: [['점검 건수', rows.length], ['긴급', alerts.length, true], ['평균 온도', avg(temps).toFixed(1) + '℃'], ['평균 진동', avg(vibs).toFixed(1) + 'mm/s']],
+        chart: { labels: Object.keys(byM), datasets: [{ label: '평균 온도', data: Object.values(byM).map((a) => +avg(a).toFixed(1)) }] },
+        exec: [
+          `긴급 ${alerts.length}건 (온도·진동·메모 기준 초과)`,
+          repeat.length ? `반복 이상 설비: ${repeat.join(', ')} → 설비 점검 요청` : '반복 이상 설비 없음',
+          warns.length ? `데이터 확인 필요 ${warns.length}건 — 누락 구간이 있으면 "이상 없음"으로 판단하지 말 것` : '데이터 누락 없음',
+        ],
+      };
+    },
+  },
+  B: {
+    name: '트랙 B · 매출·VOC', filterKey: '지점', chartTitle: '지점별 월 매출(원)',
+    detect: (h) => h.includes('지점') && h.includes('품목'),
+    analyze(rows) {
+      const warns = [], agg = {}, months = new Set(), byBranch = {};
+      rows.forEach((r, i) => {
+        const amt = num(r['매출액(원)']), m = (r['거래일'] || '').slice(0, 7);
+        if (amt === null) { warns.push(`${i + 1}행 매출액 확인 필요("${r['매출액(원)'] ?? ''}")`); return; }
+        months.add(m);
+        const k = `${r['지점']}|${r['품목']}`;
+        (agg[k] ||= {})[m] = (agg[k][m] || 0) + amt;
+        (byBranch[r['지점']] ||= {})[m] = (byBranch[r['지점']][m] || 0) + amt;
+      });
+      const ms = [...months].sort(), prev = ms[ms.length - 2], cur = ms[ms.length - 1];
+      const alerts = [];
+      if (prev) Object.entries(agg).forEach(([k, v]) => {
+        const a = v[prev] || 0, b = v[cur] || 0;
+        if (a > 0 && (b - a) / a <= -0.3) {
+          const [br, it] = k.split('|');
+          alerts.push({ row: '-', when: `${prev} → ${cur}`, who: `${br} ${it}`, why: `매출 ${won(a)} → ${won(b)} (${(((b - a) / a) * 100).toFixed(1)}%)`, raw: { 지점: br, 품목: it, [prev]: a, [cur]: b } });
+        }
+      });
+      const defects = {};
+      rows.forEach((r) => { if ((r['거래일'] || '').startsWith(cur) && r['반품사유'] === '초기 불량') defects[r['품목']] = (defects[r['품목']] || 0) + 1; });
+      Object.entries(defects).filter(([, c]) => c >= 10).forEach(([it, c]) =>
+        alerts.push({ row: '-', when: cur, who: it, why: `초기 불량 반품 ${c}건 (기준 10건)`, raw: { 품목: it, 초기불량: c } }));
+      // 누락 구간: 거래일 간격이 평소(가장 흔한 간격)보다 크면 경고
+      const days = [...new Set(rows.map((r) => r['거래일']))].filter(Boolean).sort();
+      const gaps = days.slice(1).map((d, i) => (new Date(d) - new Date(days[i])) / 864e5);
+      const freq = {}; gaps.forEach((g) => (freq[g] = (freq[g] || 0) + 1));
+      const usual = +Object.entries(freq).sort((a, b) => b[1] - a[1])[0]?.[0] || 1;
+      gaps.forEach((g, i) => { if (g > usual && new Date(days[i + 1]).getMonth() === new Date(days[i]).getMonth()) warns.push(`${days[i]} ~ ${days[i + 1]} 사이 거래 기록 없음`); });
+      const total = (m) => Object.values(byBranch).reduce((s, v) => s + (v[m] || 0), 0);
+      return {
+        alerts, warns,
+        kpis: [['거래 건수', rows.length], ['경고', alerts.length, true], [`${cur || ''} 매출`, won(total(cur))], ['전월 대비', prev ? (((total(cur) - total(prev)) / total(prev)) * 100).toFixed(1) + '%' : '-']],
+        chart: { labels: Object.keys(byBranch), datasets: ms.slice(-2).map((m) => ({ label: m, data: Object.values(byBranch).map((v) => v[m] || 0) })) },
+        exec: [
+          `전월 대비 30% 이상 급락 ${alerts.filter((a) => a.why.startsWith('매출')).length}건: ${alerts.filter((a) => a.why.startsWith('매출')).map((a) => a.who).join(', ') || '없음'}`,
+          Object.entries(defects).filter(([, c]) => c >= 10).map(([it, c]) => `${it} 초기 불량 반품 ${c}건 → 품질 확인 필요`).join(' / ') || '품질 이슈 경고 없음',
+          warns.length ? `데이터 확인 필요 ${warns.length}건 — 누락 기간의 매출 감소는 실제 감소가 아닐 수 있음` : '데이터 누락 없음',
+        ],
+      };
+    },
+  },
+  C: {
+    name: '트랙 C · 경비', filterKey: '부서', chartTitle: '부서별 예산 대비 집행액(원)',
+    budgets: { 영업팀: 3500000, 개발팀: 2000000, 인사팀: 1200000, 총무팀: 2000000 },
+    detect: (h) => h.includes('부서') && h.includes('지출항목'),
+    analyze(rows) {
+      const warns = [], alerts = [], spend = {};
+      rows.forEach((r, i) => {
+        const amt = num(r['금액(원)']), time = r['사용시각'] || '';
+        if (amt === null) warns.push(`${i + 1}행 금액 확인 필요("${r['금액(원)'] ?? ''}")`);
+        if (!/^\d{1,2}:\d{2}$/.test(time)) warns.push(`${i + 1}행 사용시각 확인 필요 — 심야 여부 판단 불가`);
+        if (amt !== null) spend[r['부서']] = (spend[r['부서']] || 0) + amt;
+        const why = [];
+        const hh = parseInt(time, 10);
+        if (!isNaN(hh) && (hh >= 22 || hh < 6)) why.push(`심야 사용 ${time}`);
+        if (r['휴일여부'] === 'Y' && amt !== null && amt >= 100000) why.push(`휴일 ${won(amt)}`);
+        if (why.length) alerts.push({ row: i + 1, when: r['사용일자'], who: `${r['부서']} ${r['지출항목']}`, why: why.join(', '), raw: r });
+      });
+      const seen = {};
+      rows.forEach((r, i) => {
+        const k = [r['사용일자'], r['부서'], r['지출항목'], r['금액(원)']].join('|');
+        if (seen[k]) alerts.push({ row: `${seen[k]}·${i + 1}`, when: r['사용일자'], who: `${r['부서']} ${r['지출항목']}`, why: `중복결제 의심 ${won(num(r['금액(원)']) || 0)}`, raw: r });
+        else seen[k] = i + 1;
+      });
+      const over = [], near = [];
+      Object.entries(this.budgets).forEach(([d, b]) => {
+        const rate = ((spend[d] || 0) / b) * 100;
+        if (rate > 100) over.push(`${d} ${rate.toFixed(1)}%`); else if (rate >= 90) near.push(`${d} ${rate.toFixed(1)}%`);
+      });
+      over.forEach((o) => alerts.unshift({ row: '-', when: '월 누계', who: o.split(' ')[0], why: `예산 초과 ${o.split(' ')[1]}`, raw: {} }));
+      const days = [...new Set(rows.map((r) => r['사용일자']))].filter(Boolean).sort();
+      days.slice(1).forEach((d, i) => { const g = (new Date(d) - new Date(days[i])) / 864e5; if (g > 2) warns.push(`${days[i]} ~ ${d} 사이 경비 기록 없음`); });
+      const totalSpend = Object.values(spend).reduce((s, x) => s + x, 0);
+      return {
+        alerts, warns,
+        kpis: [['경비 건수', rows.length], ['경고', alerts.length, true], ['총 집행액', won(totalSpend)], ['예산 초과 부서', over.length + '개']],
+        chart: { labels: Object.keys(this.budgets), datasets: [
+          { label: '예산', data: Object.values(this.budgets) },
+          { label: '집행액', data: Object.keys(this.budgets).map((d) => spend[d] || 0) }] },
+        exec: [
+          `예산 초과: ${over.join(', ') || '없음'}${near.length ? ` / 주의: ${near.join(', ')}` : ''}`,
+          `규정 위반 의심 ${alerts.filter((a) => a.row !== '-').length}건 (심야·휴일 10만 원 이상·중복결제)`,
+          warns.length ? `데이터 확인 필요 ${warns.length}건 — 누락 기간이 있으면 집행률이 실제보다 낮게 나옴` : '데이터 누락 없음',
+        ],
+      };
+    },
+  },
+};
+
+// ---------- 화면 그리기 ----------
+function render() {
+  const { track, rows } = state;
+  const f = $('filter').value;
+  const view = f ? rows.filter((r) => r[track.filterKey] === f) : rows;
+  // 행 번호는 원본 기준을 유지하기 위해 필터 전 인덱스를 붙여 둔다
+  const res = track.analyze(rows); // 행 번호는 항상 원본 기준
+  const alerts = f ? res.alerts.filter((a) => (a.who || '').includes(f) || a.raw?.[track.filterKey] === f) : res.alerts;
+  state.alerts = alerts;
+
+  $('alertBox').innerHTML = alerts.length ? `<div class="alert red">긴급·경고 ${alerts.length}건</div>` : '';
+  $('warnBox').innerHTML = res.warns.length
+    ? `<div class="alert amber"><b>데이터 확인 필요 ${res.warns.length}건</b> — 빠진 값을 0이나 평균으로 채우지 않았습니다<ul>${res.warns.slice(0, 8).map((w) => `<li>${w}</li>`).join('')}${res.warns.length > 8 ? `<li>외 ${res.warns.length - 8}건</li>` : ''}</ul></div>` : '';
+  $('kpis').innerHTML = res.kpis.map(([k, v, hot]) => `<div class="kpi ${hot && Number(v) > 0 ? 'hot' : ''}"><b>${f && k.endsWith('건수') ? view.length : v}</b><span>${k}</span></div>`).join('');
+  $('execList').innerHTML = res.exec.map((x) => `<li>${x}</li>`).join('');
+
+  $('chartTitle').textContent = track.chartTitle;
+  if (chart) chart.destroy();
+  if (window.Chart) {
+    chart = new Chart($('chart'), {
+      type: 'bar', data: { labels: res.chart.labels, datasets: res.chart.datasets.map((d, i) => ({ ...d, backgroundColor: ['#1e3a8a', '#0d9488'][i % 2] })) },
+      options: { maintainAspectRatio: false, plugins: { legend: { display: res.chart.datasets.length > 1 } } },
+    });
+  }
+
+  const head = ['행', '일시', '대상', '걸린 기준'];
+  $('table').innerHTML = `<tr>${head.map((h) => `<th>${h}</th>`).join('')}</tr>` +
+    (alerts.length ? alerts.map((a, i) => `<tr class="hot clickable" data-i="${i}"><td>${a.row}</td><td>${a.when}</td><td>${a.who}</td><td>${a.why}</td></tr>`).join('')
+      : '<tr><td colspan="4">기준을 넘은 항목이 없습니다</td></tr>');
+  $('split').classList.add('hidden');
+  applyMode();
+}
+function applyMode() {
+  const exec = $('mode').value === 'exec';
+  document.querySelectorAll('.staff').forEach((e) => e.classList.toggle('hidden', exec));
+  $('execPanel').classList.toggle('hidden', !exec);
+}
+
+async function load(file) {
+  const text = await readText(file);
+  const parsed = Papa.parse(text, { header: true, skipEmptyLines: true });
+  const headers = parsed.meta.fields || [];
+  const key = Object.keys(TRACKS).find((k) => TRACKS[k].detect(headers));
+  if (!key) { alert('알 수 없는 CSV 형식입니다. 트랙 A·B·C 샘플 CSV 열 이름을 확인하세요.'); return; }
+  const track = TRACKS[key];
+  state = { track, rows: parsed.data };
+  $('trackName').textContent = `${track.name} · ${file.name}`;
+  const opts = [...new Set(parsed.data.map((r) => r[track.filterKey]).filter(Boolean))];
+  $('filter').innerHTML = `<option value="">${track.filterKey} 전체</option>` + opts.map((o) => `<option>${o}</option>`).join('');
+  $('result').classList.remove('hidden');
+  render();
+}
+
+// ---------- 이벤트 ----------
+const drop = $('drop');
+['dragenter', 'dragover'].forEach((e) => drop.addEventListener(e, (ev) => { ev.preventDefault(); drop.classList.add('over'); }));
+['dragleave', 'drop'].forEach((e) => drop.addEventListener(e, (ev) => { ev.preventDefault(); drop.classList.remove('over'); }));
+drop.addEventListener('drop', (ev) => ev.dataTransfer.files[0] && load(ev.dataTransfer.files[0]));
+$('file').addEventListener('change', (ev) => ev.target.files[0] && load(ev.target.files[0]));
+$('filter').addEventListener('change', render);
+$('mode').addEventListener('change', applyMode);
+$('print').addEventListener('click', () => window.print());
+$('table').addEventListener('click', (ev) => {
+  const tr = ev.target.closest('tr[data-i]'); if (!tr) return;
+  const a = state.alerts[+tr.dataset.i];
+  $('rawRow').textContent = Object.entries(a.raw || {}).map(([k, v]) => `${k}: ${v}`).join('\n') || '(집계 항목)';
+  $('judge').textContent = `행: ${a.row}\n대상: ${a.who}\n걸린 기준: ${a.why}`;
+  $('split').classList.remove('hidden');
+});
+$('download').addEventListener('click', () => {
+  if (!state) return;
+  const csv = Papa.unparse(state.alerts.map((a) => ({ 행: a.row, 일시: a.when, 대상: a.who, 걸린기준: a.why })));
+  const url = URL.createObjectURL(new Blob(['﻿' + csv], { type: 'text/csv;charset=utf-8' }));
+  const link = Object.assign(document.createElement('a'), { href: url, download: '이상항목.csv' });
+  link.click(); URL.revokeObjectURL(url);
+});
+</script>
+</body>
+</html>
