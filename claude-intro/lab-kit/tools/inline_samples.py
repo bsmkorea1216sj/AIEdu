@@ -9,6 +9,8 @@ REPO = "bsmkorea1216sj/AIEdu"
 BASE = "claude-intro/lab-kit/"
 # 강사 구글 드라이브에 올린 공유 시트(링크가 있는 사람 누구나 보기) — 파일 ↔ 시트 ID
 SHEETS = json.load(open("lab-kit/sheets.json", encoding="utf-8"))
+# 강사 구글 드라이브에 올린 실습 파일(링크가 있는 사람 누구나 보기) — 파일 ↔ 드라이브 파일 ID
+DRIVE = json.load(open("lab-kit/drive.json", encoding="utf-8"))
 
 LANG = {".csv": "csv", ".txt": "text", ".md": "markdown", ".gs": "javascript", ".html": "html"}
 PAT = re.compile(r"<!-- sample: (\S+) -->\n.*?<!-- /sample -->", re.S)
@@ -20,13 +22,14 @@ def block(rel):
     lines = text.count("\n") + 1
     rows = f" · 데이터 {lines - 1}행" if name.endswith(".csv") else ""
     fence = "````" if "```" in text else "```"
-    q = quote(BASE + rel)
     sid = SHEETS.get(rel)
     if sid:
         links = (f"[구글시트로 보기](https://docs.google.com/spreadsheets/d/{sid}/edit) · "
                  f"[CSV 파일 받기](https://docs.google.com/spreadsheets/d/{sid}/export?format=csv)")
+    elif rel in DRIVE:
+        links = f"[파일 보기](https://drive.google.com/file/d/{DRIVE[rel]}/view)"
     else:
-        links = f"[GitHub에서 보기](https://github.com/{REPO}/blob/main/{q})"
+        raise SystemExit(f"드라이브 연결 없음: {rel} — lab-kit/drive.json에 파일 ID를 추가하세요 (GitHub 링크는 쓰지 않습니다)")
     return (f"<!-- sample: {rel} -->\n"
             f"**📄 {name}** ({lines}줄{rows}) · {links}\n\n"
             f"{fence}{LANG.get(os.path.splitext(name)[1], 'text')}\n{text}\n{fence}\n"

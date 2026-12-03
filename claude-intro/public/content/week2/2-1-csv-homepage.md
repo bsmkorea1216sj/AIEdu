@@ -57,7 +57,7 @@ learningObjectives:
 3. 프로젝트 **지식 → 텍스트 추가**로 아래 `홈페이지_콘텐츠.csv`와 **내 트랙 CSV**(2교시 태스크 0에서 복사)를 하나씩 붙여 넣습니다. 제목은 파일 이름과 같게 적습니다.
 
 <!-- sample: homepage/홈페이지_콘텐츠.csv -->
-**📄 홈페이지_콘텐츠.csv** (7줄 · 데이터 6행) · [GitHub에서 보기](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/homepage/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80_%EC%BD%98%ED%85%90%EC%B8%A0.csv)
+**📄 홈페이지_콘텐츠.csv** (7줄 · 데이터 6행) · [파일 보기](https://drive.google.com/file/d/16IS50tBPSMW3G8dU7y1F9lzUiA0CPWOF/view)
 
 ```csv
 구역,제목,내용,링크,순서
@@ -115,7 +115,7 @@ learningObjectives:
 > 막히면 아래 `UI_설계서_예시.md`와 비교합니다. 설계서에 **데이터가 어디서 오는지(시트 탭 이름·열 이름)** 가 적혀 있어야 다음 태스크에서 코드가 한 번에 맞게 나옵니다.
 
 <!-- sample: homepage/UI_설계서_예시.md -->
-**📄 UI_설계서_예시.md** (48줄) · [GitHub에서 보기](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/homepage/UI_%EC%84%A4%EA%B3%84%EC%84%9C_%EC%98%88%EC%8B%9C.md)
+**📄 UI_설계서_예시.md** (48줄) · [파일 보기](https://drive.google.com/file/d/1WwaanUi6KdS9xIgNav-lc9G7ERs27LaG/view)
 
 ````markdown
 # UI 설계서 — 나만의 업무 홈페이지 (예시: 트랙 A 생산관리팀)
@@ -224,7 +224,7 @@ learningObjectives:
 > 클로드가 만든 코드가 잘 안 되면 아래 **참고용 완성본**을 붙여 넣어 먼저 동작을 확인한 뒤, 내 코드와 다른 점을 클로드에게 물어봅니다.
 
 <!-- sample: homepage/Code.gs -->
-**📄 Code.gs** (46줄) · [GitHub에서 보기](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/homepage/Code.gs)
+**📄 Code.gs** (46줄) · [파일 보기](https://drive.google.com/file/d/1_OEFuNo1VJPwTTgtp5Ek_0650i7lEc8m/view)
 
 ```javascript
 /**
@@ -277,7 +277,7 @@ function test_getSiteData() {
 <!-- /sample -->
 
 <!-- sample: homepage/Index.html -->
-**📄 Index.html** (117줄) · [GitHub에서 보기](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/homepage/Index.html)
+**📄 Index.html** (117줄) · [파일 보기](https://drive.google.com/file/d/1qFIc41BwIQvBSEI8eslk2liApU4NDa7P/view)
 
 ```html
 <!DOCTYPE html>

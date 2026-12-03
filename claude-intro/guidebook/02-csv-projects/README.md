@@ -737,7 +737,7 @@
 7. 프로젝트 **지식(Project knowledge)** 에서 **텍스트 추가(Add text content)** 를 눌러 아래 두 문서를 하나씩 붙여 넣습니다. 제목은 각각 `주간_요약_리포트_양식`, `임계치_판단기준표`로 적습니다.
 
 <!-- sample: project-knowledge/주간_요약_리포트_양식.md -->
-**📄 주간_요약_리포트_양식.md** (36줄) · [GitHub에서 보기](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/project-knowledge/%EC%A3%BC%EA%B0%84_%EC%9A%94%EC%95%BD_%EB%A6%AC%ED%8F%AC%ED%8A%B8_%EC%96%91%EC%8B%9D.md)
+**📄 주간_요약_리포트_양식.md** (36줄) · [파일 보기](https://drive.google.com/file/d/1ARTTIqJ__LVWLFxO4riQhxYYY0u0Yj0-/view)
 
 <details><summary>📂 펼쳐 보기 (36줄) — 펼친 뒤 상자 오른쪽 위 복사 버튼</summary>
 
@@ -784,7 +784,7 @@
 <!-- /sample -->
 
 <!-- sample: project-knowledge/임계치_판단기준표.md -->
-**📄 임계치_판단기준표.md** (41줄) · [GitHub에서 보기](https://github.com/bsmkorea1216sj/AIEdu/blob/main/claude-intro/lab-kit/project-knowledge/%EC%9E%84%EA%B3%84%EC%B9%98_%ED%8C%90%EB%8B%A8%EA%B8%B0%EC%A4%80%ED%91%9C.md)
+**📄 임계치_판단기준표.md** (41줄) · [파일 보기](https://drive.google.com/file/d/1WQeubzuwX89uQB_I8T7_d0zwsdLMmUDl/view)
 
 <details><summary>📂 펼쳐 보기 (41줄) — 펼친 뒤 상자 오른쪽 위 복사 버튼</summary>
 
