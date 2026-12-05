@@ -8,6 +8,8 @@
 ## 다른 과정
 
 - [`claude-intro/`](./claude-intro) — 한국스마트미디어협회- 클로드 입문교육 (7시간) — [📘 따라하기 가이드북](./claude-intro/guidebook/README.md) · 웹: https://bsmkorea1216sj.github.io/AIEdu/
+- [`self-serve-ai-analytics/`](./self-serve-ai-analytics) — AICA ⑤ 비즈니스 개발자를 위한 'Self-serve AI Analytics' (단원4~6 실습 ipynb 10종) — 웹: https://bsmkorea1216sj.github.io/AIEdu/self-serve-ai-analytics/
+- [`ai-cloud-intro/`](./ai-cloud-intro) — 한양대 ERICA K-MOOC "AI활용 클라우드 입문" 차시별 퀴즈·중간/기말고사 문제 은행
 
 ## 에이전트 협업 방식
 
