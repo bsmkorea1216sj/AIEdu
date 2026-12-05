@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="AI활용 클라우드 입문 — 차시별 퀴즈 및 중간·기말고사 문제 은행" />
+<title>AI활용 클라우드 입문 — 퀴즈·시험 문제 은행</title>
+<link rel="stylesheet" as="style" crossorigin
+  href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<style>
+  :root{
+    --aws-orange:#ff9900; --aws-orange-dark:#e68a03; --aws-blue:#0073bb;
+    --topnav-bg:#16191f; --sidenav-bg:#ffffff; --bg:#f2f3f3;
+    --border:#d5dbdb; --text:#16191f; --text-2:#5f6b7a;
+  }
+  *{box-sizing:border-box;}
+  html,body{height:100%;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+    display:flex; flex-direction:column; min-height:100vh;
+  }
+
+  .topnav{
+    background:var(--topnav-bg); color:#fff; height:56px; flex:0 0 56px;
+    display:flex; align-items:center; padding:0 20px; gap:14px;
+    position:sticky; top:0; z-index:20;
+  }
+  .topnav .brand{display:flex; align-items:center; gap:10px; font-weight:700; font-size:.95rem;}
+  .topnav .brand .dot{width:9px; height:9px; border-radius:50%; background:var(--aws-orange);}
+  .topnav .spacer{flex:1;}
+  .topnav a.top-link{color:#d5dbdb; text-decoration:none; font-size:.82rem; padding:6px 10px; border-radius:4px;}
+  .topnav a.top-link:hover{background:rgba(255,255,255,.08); color:#fff;}
+
+  .shell{flex:1; display:flex; min-height:0;}
+  .sidenav{
+    width:300px; flex:0 0 300px; background:var(--sidenav-bg); border-right:1px solid var(--border);
+    overflow-y:auto; padding:14px 0 40px;
+  }
+  .sidenav .sidenav-title{
+    font-size:.72rem; font-weight:700; color:var(--text-2); text-transform:uppercase;
+    letter-spacing:.5px; padding:10px 18px 6px;
+  }
+  .sidenav .group-head{
+    padding:8px 18px; font-size:.84rem; font-weight:700; color:var(--text);
+    border-left:4px solid var(--aws-orange); background:#fafbfb; margin-top:4px;
+  }
+  .sidenav .nav-item{
+    display:block; padding:8px 18px 8px 26px; font-size:.84rem; color:#33414f; text-decoration:none;
+    border-left:4px solid transparent; cursor:pointer;
+  }
+  .sidenav .nav-item:hover{background:#f2f3f3;}
+  .sidenav .nav-item.active{background:#fff3e5; border-left-color:var(--aws-orange); color:#0f141a; font-weight:700;}
+  .sidenav .nav-item .meta{display:block; font-size:.7rem; color:var(--text-2); font-weight:400; margin-top:2px;}
+  .sidenav .nav-item.exam{border-left-color:#d13212;}
+  .sidenav .nav-item.exam.active{background:#fdecea; border-left-color:#d13212;}
+
+  .content{flex:1; min-width:0; overflow-y:auto;}
+  .breadcrumb{padding:10px 24px; font-size:.78rem; color:var(--text-2); border-bottom:1px solid var(--border); background:#fff;}
+  .breadcrumb b{color:var(--text);}
+  .content-header{padding:18px 24px 14px; background:#fff; border-bottom:1px solid var(--border);}
+  .content-header .badge{
+    display:inline-flex; align-items:center; padding:4px 10px; border-radius:4px;
+    font-size:.72rem; font-weight:700; letter-spacing:.3px; text-transform:uppercase;
+    background:#8c4fff; color:#fff; margin-bottom:8px;
+  }
+  .content-header .badge.exam{background:#d13212;}
+  .content-header h1{margin:0 0 6px; font-size:1.25rem;}
+  .content-header .meta-line{font-size:.82rem; color:var(--text-2);}
+
+  .questions{padding:20px 24px 60px; max-width:860px;}
+  .qcard{background:#fff; border:1px solid var(--border); border-radius:8px; padding:16px 18px; margin-bottom:14px;}
+  .qcard .qnum{font-size:.74rem; font-weight:700; color:var(--aws-blue); margin-bottom:6px;}
+  .qcard .qtext{font-size:.95rem; font-weight:600; margin:0 0 10px; line-height:1.5;}
+  .qcard ol{margin:0 0 10px; padding-left:22px; font-size:.88rem; line-height:1.8;}
+  .qcard ol li.correct{font-weight:700; color:#1d8102;}
+  .qcard details{margin-top:6px;}
+  .qcard summary{
+    cursor:pointer; font-size:.82rem; font-weight:700; color:var(--aws-blue); list-style:none; outline:none;
+  }
+  .qcard summary::-webkit-details-marker{display:none;}
+  .qcard summary::before{content:"▶ "; font-size:.7rem;}
+  .qcard details[open] summary::before{content:"▼ ";}
+  .qcard .answer-box{
+    margin-top:8px; padding:10px 12px; background:#f2f8ff; border-left:3px solid var(--aws-blue);
+    border-radius:4px; font-size:.84rem; line-height:1.6;
+  }
+  .qcard .answer-box b{color:#0f141a;}
+  .qcard .answer-box .src{color:var(--text-2); font-size:.78rem;}
+
+  .intro{padding:26px 28px; max-width:860px;}
+  .intro h1{font-size:1.5rem; margin:0 0 10px;}
+  .intro p{color:var(--text-2); line-height:1.6;}
+  .intro .badge-row{display:flex; gap:8px; flex-wrap:wrap; margin:12px 0 18px;}
+  .intro .badge-row span{padding:4px 10px; border-radius:4px; font-size:.72rem; font-weight:700; background:#0084c7; color:#fff;}
+
+  @media (max-width:860px){
+    .shell{flex-direction:column;}
+    .sidenav{width:100%; flex:0 0 auto; max-height:280px; border-right:0; border-bottom:1px solid var(--border);}
+    .content{min-height:60vh;}
+  }
+</style>
+</head>
+<body>
+
+<div class="topnav">
+  <div class="brand"><span class="dot"></span> AI활용 클라우드 입문 — 퀴즈·시험 문제 은행</div>
+  <div class="spacer"></div>
+  <a class="top-link" href="https://github.com/bsmkorea1216sj/AIEdu/tree/main/ai-cloud-intro" target="_blank" rel="noopener">📂 GitHub 저장소</a>
+</div>
+
+<div class="shell">
+  <nav class="sidenav" id="sidenav"></nav>
+  <main class="content" id="content"></main>
+</div>
+
+<script>
+let DATA = null;
+
+async function load(){
+  const res = await fetch("./quiz-data.json");
+  DATA = await res.json();
+  route();
+}
+
+function sessionsOf(){
+  return DATA.quizzes.map(q => ({ ...q, kind: "quiz" }));
+}
+
+function findByKey(key){
+  if (key === "midterm") return { key, kind: "exam", title: "중간고사 (1~7주차, 25문항)", items: DATA.midterm };
+  if (key === "final") return { key, kind: "exam", title: "기말고사 (9~14주차, 25문항)", items: DATA.final };
+  return sessionsOf().find(s => s.key === key);
+}
+
+function renderSidenav(activeKey){
+  const nav = document.getElementById("sidenav");
+  let html = `<div class="sidenav-title">목차</div>`;
+  html += `<div class="group-head">차시별 퀴즈 (각 2문항)</div>`;
+  for (const s of sessionsOf()){
+    html += `<a class="nav-item ${s.key===activeKey?'active':''}" data-key="${s.key}">
+      ${s.key.split('-')[0].replace('week','')}주 · ${s.key.split('-').slice(1).join('-')}
+      <span class="meta">${s.title.split(' — ')[1] || s.title}</span>
+    </a>`;
+  }
+  html += `<div class="group-head">시험</div>`;
+  html += `<a class="nav-item exam ${activeKey==='midterm'?'active':''}" data-key="midterm">중간고사 <span class="meta">1~7주차 · 25문항</span></a>`;
+  html += `<a class="nav-item exam ${activeKey==='final'?'active':''}" data-key="final">기말고사 <span class="meta">9~14주차 · 25문항</span></a>`;
+  nav.innerHTML = html;
+  nav.querySelectorAll(".nav-item").forEach(el => {
+    el.addEventListener("click", () => { location.hash = el.dataset.key; });
+  });
+}
+
+function renderIntro(){
+  document.getElementById("content").innerHTML = `
+    <div class="intro">
+      <div class="badge-row"><span>한양대 ERICA K-MOOC</span><span>15주 과정</span><span>객관식 4지선다</span></div>
+      <h1>AI활용 클라우드 입문 — 퀴즈·시험 문제 은행</h1>
+      <p>왼쪽 목차에서 차시별 퀴즈(각 2문항) 또는 중간·기말고사(각 25문항)를 선택하세요. 문항을 클릭하면 정답·해설·출처가 펼쳐집니다.</p>
+      <p>커리큘럼 근거: <code>KMOOC커리만수정_260716.pdf</code> (13주 강의 + 8주 중간고사 + 15주 기말고사).</p>
+    </div>
+  `;
+}
+
+function renderQuestions(sess){
+  const isExam = sess.kind === "exam";
+  document.getElementById("content").innerHTML = `
+    <div class="breadcrumb"><b>${isExam ? '시험' : '차시별 퀴즈'}</b> / ${sess.title}</div>
+    <div class="content-header">
+      <span class="badge ${isExam ? 'exam' : ''}">${isExam ? '시험 · ' + sess.items.length + '문항' : '퀴즈 · ' + sess.items.length + '문항'}</span>
+      <h1>${sess.title}</h1>
+      <div class="meta-line">${sess.meta || ''}</div>
+    </div>
+    <div class="questions">
+      ${sess.items.map((it, i) => `
+        <div class="qcard">
+          <div class="qnum">Q${i+1}</div>
+          <p class="qtext">${it.q}</p>
+          <ol type="1">
+            ${it.choices.map((c, j) => `<li class="${j+1===it.answer ? 'correct' : ''}">${c}</li>`).join("")}
+          </ol>
+          <details>
+            <summary>정답·해설 보기</summary>
+            <div class="answer-box">
+              <div><b>정답</b>: ${it.answer}) ${it.choices[it.answer-1]}</div>
+              <div><b>해설</b>: ${it.explain}</div>
+              <div class="src"><b>출처</b>: ${it.source}</div>
+            </div>
+          </details>
+        </div>
+      `).join("")}
+    </div>
+  `;
+}
+
+function route(){
+  if (!DATA) return;
+  const key = location.hash.replace('#', '');
+  const sess = key ? findByKey(key) : null;
+  renderSidenav(key);
+  if (sess) renderQuestions(sess);
+  else renderIntro();
+}
+
+window.addEventListener('hashchange', route);
+load();
+</script>
+</body>
+</html>
