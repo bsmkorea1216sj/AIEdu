@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="비즈니스 개발자를 위한 'Self-serve AI Analytics' — 실습 가이드북 (단원 4~6, ipynb 10종)" />
+<title>Self-serve AI Analytics — 실습 가이드북</title>
+<link rel="stylesheet" as="style" crossorigin
+  href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<style>
+  :root{
+    --aws-orange:#ff9900; --aws-orange-dark:#e68a03; --aws-blue:#0073bb;
+    --bg:#f2f3f3; --card-bg:#ffffff; --border:#d5dbdb; --text:#16191f; --text-2:#5f6b7a;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+  }
+  header.hero{
+    background:linear-gradient(135deg,#16191f 0%,#232f3e 60%,#16191f 100%);
+    color:#fff; padding:40px 24px 32px;
+  }
+  .wrap{max-width:1040px; margin:0 auto;}
+  header.hero .eyebrow{color:var(--aws-orange); font-weight:700; letter-spacing:.5px; font-size:.8rem; text-transform:uppercase;}
+  header.hero h1{margin:8px 0 10px; font-size:1.9rem; line-height:1.3;}
+  header.hero p{color:#d5dbdb; margin:0 0 18px; font-size:.95rem;}
+  .badge-row{display:flex; gap:8px; flex-wrap:wrap;}
+  .badge{
+    display:inline-flex; align-items:center; padding:4px 10px; border-radius:4px;
+    font-size:.72rem; font-weight:700; letter-spacing:.3px; text-transform:uppercase; white-space:nowrap;
+  }
+  .badge--lab{background:#8c4fff; color:#fff;}
+  .badge--theory{background:#5294cf; color:#fff;}
+  .badge--info{background:#0084c7; color:#fff;}
+  .badge--warning{background:var(--aws-orange); color:#000;}
+  .badge--grey{background:#879596; color:#fff;}
+  main{padding:28px 24px 60px;}
+  .top-links{display:flex; gap:10px; flex-wrap:wrap; margin:18px 0 6px;}
+  a.btn{
+    display:inline-flex; align-items:center; gap:6px; text-decoration:none;
+    padding:9px 16px; border-radius:4px; font-size:.85rem; font-weight:600;
+    border:1px solid var(--border); transition:all .15s ease;
+  }
+  a.btn.primary{background:var(--aws-orange); border-color:var(--aws-orange); color:#0f141a;}
+  a.btn.primary:hover{background:var(--aws-orange-dark); border-color:var(--aws-orange-dark);}
+  a.btn.normal{background:#fff; color:#0f141a;}
+  a.btn.normal:hover{background:#fafafa; border-color:#879596;}
+  section.unit{margin-top:34px;}
+  section.unit h2{
+    font-size:1.2rem; margin:0 0 4px; padding-bottom:10px; border-bottom:2px solid var(--aws-orange);
+  }
+  section.unit .unit-desc{color:var(--text-2); font-size:.88rem; margin:8px 0 16px;}
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:16px;}
+  .card{
+    background:var(--card-bg); border:1px solid var(--border); border-radius:8px;
+    padding:18px 18px 16px; transition:box-shadow .15s ease, border-color .15s ease;
+  }
+  .card:hover{box-shadow:0 2px 10px rgba(0,0,0,.08); border-color:#aab7b8;}
+  .card .card-top{display:flex; justify-content:space-between; align-items:flex-start; gap:8px; margin-bottom:8px;}
+  .card h3{font-size:1rem; margin:0; line-height:1.4;}
+  .card .session-no{font-size:.78rem; color:var(--text-2); font-weight:700;}
+  .card ul{margin:10px 0 14px; padding-left:18px; font-size:.84rem; color:#33414f; line-height:1.55;}
+  .card .card-actions{display:flex; gap:8px; flex-wrap:wrap;}
+  .card .card-actions a.btn{padding:6px 12px; font-size:.78rem;}
+  footer{
+    max-width:1040px; margin:40px auto 0; padding:20px 24px 50px; color:var(--text-2); font-size:.82rem;
+    border-top:1px solid var(--border);
+  }
+  footer a{color:var(--aws-blue);}
+  code.inline{background:#eef1f1; border-radius:3px; padding:1px 6px; font-size:.82em;}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">AICA ⑤ · 실습 가이드북</div>
+    <h1>비즈니스 개발자를 위한 'Self-serve AI Analytics'</h1>
+    <p>AI 데이터 셀프 분석 자동화 툴 익히기 — 단원 4~6 실습(ipynb) 10차시, Google Colab 기준</p>
+    <div class="badge-row">
+      <span class="badge badge--info">24h (이론 14h · 실습 10h)</span>
+      <span class="badge badge--grey">수준: 기초</span>
+      <span class="badge badge--lab">Self-serve Data Analytics</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="top-links">
+    <a class="btn normal" href="https://github.com/bsmkorea1216sj/AIEdu/tree/main/self-serve-ai-analytics" target="_blank" rel="noopener">📂 GitHub 저장소 폴더</a>
+    <a class="btn normal" href="https://github.com/bsmkorea1216sj/AIEdu/blob/main/self-serve-ai-analytics/data/business_sales_sample.csv" target="_blank" rel="noopener">🗂 실습 공용 데이터(CSV)</a>
+    <a class="btn normal" href="../" rel="noopener">← AIEdu 전체 가이드북</a>
+  </div>
+
+  <section class="unit">
+    <h2>단원 4 · 데이터 분석 프로세스 및 Self-serve Data Analytics tool 소개</h2>
+    <p class="unit-desc">이론 3h · 실습 2h — 'Codeless &amp; Self-serve Data Analytics S/W tool'(예: Microsoft Power BI 등) 개념을 익히고, 이 과정에서는 Google Colab 기반 코드형 Self-serve 분석 환경을 구축합니다.</p>
+    <div class="grid" id="unit4"></div>
+  </section>
+
+  <section class="unit">
+    <h2>단원 5 · Self-serve Data Analytics tool 활용 방법 및 기본 기능 학습</h2>
+    <p class="unit-desc">이론 1h · 실습 4h — 데이터 변환·모델링부터 기본 집계·시각화까지, Self-serve 도구의 핵심 기능을 코드로 재현합니다.</p>
+    <div class="grid" id="unit5"></div>
+  </section>
+
+  <section class="unit">
+    <h2>단원 6 · Self-serve Data Analytics tool 활용 심화 기능 학습</h2>
+    <p class="unit-desc">이론 1h · 실습 4h — 심화 시각화, BI 대시보드·모바일 공유, AI 기반 자동 인사이트까지 다루는 심화 실습과 종합 프로젝트입니다.</p>
+    <div class="grid" id="unit6"></div>
+  </section>
+
+  <footer>
+    <p>커리큘럼 근거: AICA ⑤ 「비즈니스 개발자를 위한 'Self-serve AI Analytics'」 교육계획서 v1.0. 실습 데이터(<code class="inline">business_sales_sample.csv</code>)는 교육용으로 생성한 가상 데이터입니다.</p>
+    <p>라이브러리 참고: <a href="https://pandas.pydata.org/docs/" target="_blank" rel="noopener">pandas</a> · <a href="https://docs.profiling.ydata.ai/" target="_blank" rel="noopener">ydata-profiling</a> · <a href="https://plotly.com/python/plotly-express/" target="_blank" rel="noopener">Plotly Express</a> · <a href="https://docs.kanaries.net/pygwalker" target="_blank" rel="noopener">PyGWalker</a> · <a href="https://learn.microsoft.com/power-bi/" target="_blank" rel="noopener">Microsoft Power BI</a></p>
+  </footer>
+</main>
+
+<script>
+const REPO = "bsmkorea1216sj/AIEdu";
+const BRANCH = "main";
+const NB_DIR = "self-serve-ai-analytics/notebooks";
+
+function colabUrl(file){
+  return `https://colab.research.google.com/github/${REPO}/blob/${BRANCH}/${NB_DIR}/${file}`;
+}
+function githubUrl(file){
+  return `https://github.com/${REPO}/blob/${BRANCH}/${NB_DIR}/${file}`;
+}
+
+const sessions = {
+  unit4: [
+    {
+      no: "4-4차시 · 실습", badge: "badge--lab",
+      title: "Self-serve Data Analytics 도구 개념과 실습 환경 구축",
+      file: "4-4-self-serve-analytics-intro.ipynb",
+      points: [
+        "Codeless Self-serve(Power BI 등) vs 코드 기반 Self-serve 비교",
+        "Google Colab 실습 환경 구축, 데이터 불러오기",
+      ],
+    },
+    {
+      no: "4-5차시 · 실습", badge: "badge--lab",
+      title: "자동 프로파일링으로 데이터 기초 기능 실습",
+      file: "4-5-auto-profiling-basics.ipynb",
+      points: [
+        "ydata-profiling 자동 EDA 리포트 생성",
+        "Sweetviz로 그룹(채널) 간 비교 리포트 실습",
+      ],
+    },
+  ],
+  unit5: [
+    {
+      no: "5-2차시 · 실습", badge: "badge--lab",
+      title: "데이터 변환(전처리) 실습",
+      file: "5-2-data-transformation-basics.ipynb",
+      points: ["결측치 처리, 타입 변환", "조건 필터링·정렬"],
+    },
+    {
+      no: "5-3차시 · 실습", badge: "badge--lab",
+      title: "데이터 모델링 기초 실습",
+      file: "5-3-data-modeling-basics.ipynb",
+      points: ["테이블 병합(Join)·파생변수", "지점×제품군 KPI 집계 테이블"],
+    },
+    {
+      no: "5-4차시 · 실습", badge: "badge--lab",
+      title: "기본 기능 실습 I — 집계·기본 시각화",
+      file: "5-4-basic-aggregation-charts.ipynb",
+      points: ["피벗 테이블", "막대·선·파이 차트 3종"],
+    },
+    {
+      no: "5-5차시 · 실습", badge: "badge--lab",
+      title: "기본 기능 실습 II — 인터랙티브·미니 프로젝트",
+      file: "5-5-interactive-mini-project.ipynb",
+      points: ["PyGWalker 드래그&드롭 탐색", "주간 비즈니스 리포트 자동 생성"],
+    },
+  ],
+  unit6: [
+    {
+      no: "6-2차시 · 실습", badge: "badge--lab",
+      title: "심화 시각화 분석",
+      file: "6-2-advanced-visual-analysis.ipynb",
+      points: ["상관관계 히트맵", "이동평균 트렌드 · IQR 이상치 탐지"],
+    },
+    {
+      no: "6-3차시 · 실습", badge: "badge--lab",
+      title: "BI 보고서 및 대시보드 생성",
+      file: "6-3-bi-dashboard-report.ipynb",
+      points: ["KPI 카드 + 복합 차트 대시보드", "HTML로 내보내 공유"],
+    },
+    {
+      no: "6-4차시 · 실습", badge: "badge--lab",
+      title: "모바일 앱 연동 및 보고서 공유",
+      file: "6-4-mobile-sharing.ipynb",
+      points: ["반응형 모바일 HTML 리포트", "Power BI 모바일 앱과의 비교"],
+    },
+    {
+      no: "6-5차시 · 실습", badge: "badge--lab",
+      title: "AI 기술 접목 심화 분석 + 종합 프로젝트",
+      file: "6-5-ai-insight-final-project.ipynb",
+      points: ["AI 기반 자동 인사이트 요약", "4~6단원 종합 미니 프로젝트"],
+    },
+  ],
+};
+
+function render(){
+  for (const [unitId, list] of Object.entries(sessions)){
+    const grid = document.getElementById(unitId);
+    grid.innerHTML = list.map(s => `
+      <div class="card">
+        <div class="card-top">
+          <h3>${s.title}</h3>
+        </div>
+        <div><span class="badge ${s.badge}">${s.no}</span></div>
+        <ul>${s.points.map(p => `<li>${p}</li>`).join("")}</ul>
+        <div class="card-actions">
+          <a class="btn primary" href="${colabUrl(s.file)}" target="_blank" rel="noopener">▶ Colab에서 열기</a>
+          <a class="btn normal" href="${githubUrl(s.file)}" target="_blank" rel="noopener">GitHub에서 보기</a>
+        </div>
+      </div>
+    `).join("");
+  }
+}
+render();
+</script>
+</body>
+</html>
