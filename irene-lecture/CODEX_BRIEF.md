@@ -21,6 +21,7 @@
 | 실습 화면 | https://claude.ai | 보스 계정. 스킬 `실무보고체`, `임원-3줄요약체`가 이미 있다 |
 | 아이린 그림·썸네일 | https://chatgpt.com | 보스 계정 |
 | 음성 | ChatGPT(CHATGPT_VOICE.md) 또는 CapCut 웹 https://www.capcut.com (12/7 EP1 음성은 '야무진 언니') | 보스 계정 |
+| **아이린 말하는 클립** | **드리미나 Dreamina** https://dreamina.capcut.com (이미지 + 음성 → 립싱크 영상) | 보스 캡컷 계정 |
 | 짧은 예고 영상 | Gemini / NotebookLM | 보스 구글 계정 |
 | 유튜브 | YouTube Studio, 채널 **AI노마드연구소** (채널 ID UC56jdn5srhpuR4KQKnzO0iw). EP1 영상: https://youtu.be/j0crhN1nCTQ | bsmkorea1216@gmail.com |
 | 블로그 | https://netk.tistory.com | 보스 티스토리 |

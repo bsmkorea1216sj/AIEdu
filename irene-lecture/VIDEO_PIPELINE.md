@@ -13,6 +13,7 @@
 | ChatGPT | 아이린 캐릭터 이미지와 썸네일 그림 |
 | Gemini | 예고편 같은 짧은 영상(NotebookLM 등)과 대량 문구 |
 | CapCut | 내레이션 음성(TTS). 필요하면 최종 확인용 편집 |
+| **드리미나 (dreamina.capcut.com)** | 아이린 말하는 클립: `irene.png` + 장면 음성으로 립싱크 영상 생성 |
 
 ## 2. 툴
 
