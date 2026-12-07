@@ -2,6 +2,7 @@
 
 이 저장소에서 아이린 강의 영상 작업(`irene-lecture/`)을 이어받을 때는 아래 순서로 읽고 진행한다.
 
+0. **지금 맡은 일: [`irene-lecture/WORK_ORDER_NEO.md`](./irene-lecture/WORK_ORDER_NEO.md) — 제미니 네오가 1교시 영상 제작을 끝까지 진행**
 1. [`irene-lecture/STATUS.md`](./irene-lecture/STATUS.md) — 지금 상태와 담당자
 2. [`irene-lecture/GEMINI_BRIEF.md`](./irene-lecture/GEMINI_BRIEF.md) — 이어받기 안내와 할 일
 3. [`irene-lecture/CODEX_BRIEF.md`](./irene-lecture/CODEX_BRIEF.md) — 사이트·계정, 제작 방식 요약
