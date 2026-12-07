@@ -10,7 +10,7 @@
 | 1 | 3일 구성안, 지시서, 제작 방식, 음성 지시서 | Claude | 완료 | 3일_구성안.md, WORK_ORDER.md, VIDEO_PIPELINE.md, CHATGPT_VOICE.md |
 | 2 | 1교시 촬영 대본 v2 | Codex | 완료 | 1교시_대본_v2.md |
 | 3 | G 드라이브 1교시 폴더(voice/clips/out) | 네오(Gemini) | 대기 | |
-| 4 | 음성 샘플 S01 → 보스 목소리 선택 | 네오(Gemini) | 대기 | API 키는 보스가 발급 (없으면 B안) |
+| 4 | 음성 — CapCut "야무진 언니"(어제 확정, 샘플 승인 생략) | 네오(Gemini) | 대기 | WORK_ORDER_NEO v2 |
 | 5 | 가이드북·claude.ai 실습 화면 녹화 | 네오(Gemini) | 대기 | |
 | 6 | 전체 음성 생성 | 네오(Gemini) | 대기 | 4번 다음 |
 | 7 | 영상 조립(ffmpeg), 자막 | 네오(Gemini) | 대기 | |
