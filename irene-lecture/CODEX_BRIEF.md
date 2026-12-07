@@ -50,7 +50,7 @@
 
 ## 4. 지금 Codex가 할 일 (1교시)
 1. `git pull` 후 이 파일 → VIDEO_PIPELINE.md → WORK_ORDER.md → CHATGPT_VOICE.md 순서로 읽는다.
-2. 로컬에서 고친 `1교시_대본_v2.md`를 `irene-lecture/`에 커밋한다. 원본은 저장소 하나로 맞춘다.
+2. 대본은 저장소의 `irene-lecture/1교시_대본_v2.md`(커밋 ea1abcf)를 기준으로 쓴다. 이미 올라와 있다.
 3. `G:\내 드라이브\유튜브작업\클로드3일과정\1교시\` 아래에 `voice\`, `clips\`, `out\` 폴더를 만든다.
 4. WORK_ORDER 장면표대로 가이드북 화면과 claude.ai 실습 화면을 녹화한다.
 5. 음성 샘플(S01)을 만들어 보스 승인을 받는다. API 키가 없으면 B안(ChatGPT '소리 내어 읽기' 녹음)을 쓴다.
