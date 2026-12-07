@@ -9,6 +9,7 @@
 - 실습 구간은 화면 위주로 진행한다.
 
 ## 1. 기준 자료 — 이것 기준으로 설명한다
+0. **`irene-lecture/VIDEO_PIPELINE.md` — 제작 방식(툴·절차). 먼저 읽고 그대로 따른다**
 1. **대시보드 (메인 기준)**
    - https://bsmkorea1216sj.github.io/AIEdu/dashboard
    - 한국스마트미디어협회 클로드 입문교육, 7교시, 무료 계정
