@@ -1,6 +1,6 @@
 # AGENTS.md — ChatGPT Codex 작업 가이드
 
-> **아이린 강의 영상 작업(`irene-lecture/`)은 보스가 직접 맡긴 작업이다.** 아래 이슈 규칙의 예외이며, **역할: Claude가 흐름·검수, Codex/ChatGPT가 대량 실행([`irene-lecture/ROLES.md`](./irene-lecture/ROLES.md)). 전체 순서는 [`irene-lecture/SERIES_PART1_PLAN.md`](./irene-lecture/SERIES_PART1_PLAN.md)(1-1→1-4 한 강씩), 지금 할 일은 [`irene-lecture/WORK_ORDER_BOSS_1-1.md`](./irene-lecture/WORK_ORDER_BOSS_1-1.md).** 먼저 [`irene-lecture/STATUS.md`](./irene-lecture/STATUS.md)로 담당을 확인하고 [`irene-lecture/CODEX_BRIEF.md`](./irene-lecture/CODEX_BRIEF.md)를 읽고 그대로 진행한다.
+> **아이린 강의 영상 작업(`irene-lecture/`)은 보스가 직접 맡긴 작업이다.** 아래 이슈 규칙의 예외이며, **역할: Claude가 흐름·검수, Codex/ChatGPT가 대량 실행([`irene-lecture/ROLES.md`](./irene-lecture/ROLES.md)). 전체 순서는 [`irene-lecture/SERIES_PART1_PLAN.md`](./irene-lecture/SERIES_PART1_PLAN.md)(1-1→1-4 한 강씩), 지금 할 일은 [`irene-lecture/KICKOFF_1-1.md`](./irene-lecture/KICKOFF_1-1.md) → [`irene-lecture/WORK_ORDER_BOSS_1-1.md`](./irene-lecture/WORK_ORDER_BOSS_1-1.md).** 먼저 [`irene-lecture/STATUS.md`](./irene-lecture/STATUS.md)로 담당을 확인하고 [`irene-lecture/CODEX_BRIEF.md`](./irene-lecture/CODEX_BRIEF.md)를 읽고 그대로 진행한다.
 
 이 저장소에서 Codex는 **GitHub 이슈로 명시 위임된 작업만** 처리한다. 이슈에 없는 작업을 임의로 시작하지 않는다.
 
