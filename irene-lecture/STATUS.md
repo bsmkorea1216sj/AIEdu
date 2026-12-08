@@ -6,6 +6,7 @@
 > - 자세한 내용(검수, 결과, 원고)은 각 md에 두고, 여기에는 링크만 건다. 보스에게 따로 링크를 보내지 않는다.
 
 ## 최신 보고 (새 줄을 맨 위에)
+- 12/9 01:51 · ChatGPT(Codex) · 1-1 새 오프닝 18.48초에 원형 화면 전환, 립싱크 재보정, 실제 Claude 팀장 보고·임원 요약 화면 삽입 ([Drive 수정본](https://drive.google.com/file/d/14tYa8lmcJFpOmtRo9fAszpF3rqpgFRAM/view?usp=drivesdk), [실습 캡처](https://drive.google.com/drive/folders/1aid3z09p_POZYiN2AlO0IBYrI8E_dHY4)) · 오프닝 수정본 검수
 - 12/9 01:43 · ChatGPT(Codex) · 1-1 새 오프닝 대본·승인 음성·25초 풀샷 립싱크 검수본 제작 ([Drive 영상](https://drive.google.com/file/d/14tYa8lmcJFpOmtRo9fAszpF3rqpgFRAM/view?usp=drivesdk), [대본](https://drive.google.com/file/d/131BinvvMfY739LBaxFneGbUiAhi6JaSK/view?usp=drivesdk)) · 새 오프닝 검수
 - 12/9 01:32 · ChatGPT(Codex) · 1-1 첫 1분 풀샷·원형 화면 흰 테두리 보정 및 음성 확인 ([Drive 수정본](https://drive.google.com/file/d/1wjPX7jfYcKPWPt4AAcFLp1sTwMcPuTea/view?usp=drivesdk)) · 첫 1분 재검수
 - 12/9 01:27 · ChatGPT(Codex) · 1-1 첫 1분 립싱크 검수본 제작 및 오프닝·실습 안내 음성 확인 ([Drive 영상](https://drive.google.com/file/d/1wjPX7jfYcKPWPt4AAcFLp1sTwMcPuTea/view?usp=drivesdk)) · 첫 1분 검수
