@@ -1,5 +1,16 @@
 # 아이린 강의 작업 상태판 (Claude · Codex · Gemini 공용)
 
+> ## 📌 보고 링크는 이 파일 하나다 (보스 지시 12/8 21:03)
+> **https://github.com/bsmkorea1216sj/AIEdu/blob/main/irene-lecture/STATUS.md**
+> - Claude, ChatGPT(Codex), Gemini 모두 작업을 시작하거나 끝내면, 또는 막히면 **아래 '최신 보고' 맨 위에 한 줄을 추가**한다. 형식: `날짜 시간 · 누가 · 무엇 · 보스 할 일`
+> - 자세한 내용(검수, 결과, 원고)은 각 md에 두고, 여기에는 링크만 건다. 보스에게 따로 링크를 보내지 않는다.
+
+## 최신 보고 (새 줄을 맨 위에)
+- 12/8 21:03 · Claude · 보고 링크를 STATUS.md 하나로 통일 · 없음
+- 12/8 20:59 · 보스 · 1-1 대본·녹음 원고·거실 이미지 3장 승인, 작업 진행 지시 · 구간 2~9 녹음 → `G:\내 드라이브\유튜브작업\ChatGPT\1.3.m4a`~
+- 12/8 20:20 · Claude · 1-1 검수 a·b 통과 ([검수](./1-1_검수.md)) · —
+- 12/8 20:08 · ChatGPT · 1-1 받아쓰기, 대본, 녹음 원고, 거실 이미지 3장, 시작 시안 12초 · —
+
 > **PART 1 연속 강의 계획(1-1→1-4, 한 강씩): [SERIES_PART1_PLAN.md](./SERIES_PART1_PLAN.md)**
 > **12/8 역할 변경: 흐름·검수 = Claude, 실행 = ChatGPT(Codex) → [ROLES.md](./ROLES.md). 담당 칸 '네오(Gemini)'는 'ChatGPT'로 읽는다.**
 > **12/8 변경: 1-1 영상은 보스 진행으로 바뀜 → 최신 [WORK_ORDER_BOSS_1-1.md](./WORK_ORDER_BOSS_1-1.md) (v4).** 아이린 음성·드리미나 아이린 클립 항목은 보스 육성·보스 클립으로 대체.
