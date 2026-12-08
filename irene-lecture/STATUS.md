@@ -1,5 +1,6 @@
 # 아이린 강의 작업 상태판 (Claude · Codex · Gemini 공용)
 
+> **12/8 역할 변경: 흐름·검수 = Claude, 실행 = ChatGPT(Codex) → [ROLES.md](./ROLES.md). 담당 칸 '네오(Gemini)'는 'ChatGPT'로 읽는다.**
 > **12/8 변경: 1-1 영상은 보스 진행으로 바뀜 → 최신 [WORK_ORDER_BOSS_1-1.md](./WORK_ORDER_BOSS_1-1.md) (v4).** 아이린 음성·드리미나 아이린 클립 항목은 보스 육성·보스 클립으로 대체.
 > 1교시 영상 제작(3~8, 12번)은 **제미니 네오(Gemini)**에게 지시됨 → 최신 [WORK_ORDER_CAPCUT_10MIN.md](./WORK_ORDER_CAPCUT_10MIN.md) (캡컷 편집 v3). 블로그·메타·쇼츠(9~11번)도 네오.
 > 작업을 시작할 때 담당자 칸에 이름을 적고, 끝나면 상태와 결과 링크를 적는다. 다른 사람이 담당 중인 줄은 건드리지 않는다.
