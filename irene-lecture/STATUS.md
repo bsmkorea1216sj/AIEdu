@@ -6,6 +6,7 @@
 > - 자세한 내용(검수, 결과, 원고)은 각 md에 두고, 여기에는 링크만 건다. 보스에게 따로 링크를 보내지 않는다.
 
 ## 최신 보고 (새 줄을 맨 위에)
+- 12/9 01:32 · ChatGPT(Codex) · 1-1 첫 1분 풀샷·원형 화면 흰 테두리 보정 및 음성 확인 ([Drive 수정본](https://drive.google.com/file/d/1wjPX7jfYcKPWPt4AAcFLp1sTwMcPuTea/view?usp=drivesdk)) · 첫 1분 재검수
 - 12/9 01:27 · ChatGPT(Codex) · 1-1 첫 1분 립싱크 검수본 제작 및 오프닝·실습 안내 음성 확인 ([Drive 영상](https://drive.google.com/file/d/1wjPX7jfYcKPWPt4AAcFLp1sTwMcPuTea/view?usp=drivesdk)) · 첫 1분 검수
 - 12/9 01:05 / Claude / 코랩 립싱크 기준 확정(입꼬리 원본 유지), 1분 단위 제작 지시 ([NEXT_1-1_LIPSYNC](./NEXT_1-1_LIPSYNC.md)) / 1분씩 확인
 - 12/8 21:46 / ChatGPT(Codex) / 캡컷 탭 연결 재확인, 구간 2~9 음성·실습 녹화 대기 ([후속 기록](./1-1_후속작업.md)) / 연결 가능한 Codex 세션 필요
