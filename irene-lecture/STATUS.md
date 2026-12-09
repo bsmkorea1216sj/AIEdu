@@ -6,6 +6,7 @@
 > - 자세한 내용(검수, 결과, 원고)은 각 md에 두고, 여기에는 링크만 건다. 보스에게 따로 링크를 보내지 않는다.
 
 ## 최신 보고 (새 줄을 맨 위에)
+- 12/09 19:06 / ChatGPT(Codex) / 실제 Claude 조작 화면 80%·김교수 인사와 마무리 짧게 편집 기준 공유. Chrome 제어 시작 오류로 새 녹화 대기 ([녹화 기준](./1-1_후속작업.md)) / 공개 보류
 - 12/9 19:05 / Claude(PM) / 5분본 반려(글자 카드 PPT, 실제 Claude 화면 없음). v5 기준 확정: 화면 80% 실제 claude.ai 조작 따라 하기 ([SPEC_1-1_v5](./SPEC_1-1_v5.md)) / Claude 앱 브라우저에서 claude.ai 로그인 또는 Win+Alt+R 녹화
 - 12/09 18:57 / ChatGPT(Codex) / 1-1 인사 원본 사진, 원형 두 곳 실습 화면 교체한 5분 검수본 완료 ([Drive 영상](https://drive.google.com/file/d/11koApWKe3Oxlz6ApPAp5fTseQts6oiWd/view?usp=drivesdk), [후속 기록](./1-1_후속작업.md)) / 영상 검수, 공개 보류
 - 12/09 18:54 / ChatGPT(Codex) / 1-1 인사에 원본 사진을 적용하고 실습 원형 립싱크를 걷어내는 5분본 수정 착수 / 없음
