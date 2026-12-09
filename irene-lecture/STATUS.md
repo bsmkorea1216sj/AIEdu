@@ -6,6 +6,7 @@
 > - 자세한 내용(검수, 결과, 원고)은 각 md에 두고, 여기에는 링크만 건다. 보스에게 따로 링크를 보내지 않는다.
 
 ## 최신 보고 (새 줄을 맨 위에)
+- 12/09 20:16 / ChatGPT(Codex) / 앱 종료 요청 후 기존 코랩 GPU 세션과 24구간 중 9구간 결과 로그 확인 ([코랩 실행 기록](https://colab.research.google.com/drive/1Huoypz-Br6tkXShAHRYtu2WKmpnKuDD2)) / 5분 합성·Drive 저장 확인 대기, 공개 보류
 - 12/09 20:03 / ChatGPT(Codex) / T4 연속 립싱크 코랩 로직 공유 ([코드](./continuous_musetalk.py), [실행·검수 절차](./1-1_후속작업.md)) / 렌더 완료 후 Claude 검수, 공개 보류
 - 12/9 20:05 / Claude(PM) / 코랩 로직 검토 완료: GitHub엔 10초 버전뿐 → 4분 노트북 공유 요청, '1분 뒤 입 멈춤'은 음성 검출 기준 의심 ([REVIEW_colab_logic](./REVIEW_colab_logic.md)) / 없음
 - 12/09 20:02 / ChatGPT(Codex) / T4에서 첫 실습 구간 립싱크 출력 확인. ChatGPT 조립·Claude 검수 순서 기록 ([검수 인계](./1-1_후속작업.md)) / 전체 렌더 완료 후 검수, 공개 보류
