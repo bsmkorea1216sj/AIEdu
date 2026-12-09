@@ -6,6 +6,7 @@
 > - 자세한 내용(검수, 결과, 원고)은 각 md에 두고, 여기에는 링크만 건다. 보스에게 따로 링크를 보내지 않는다.
 
 ## 최신 보고 (새 줄을 맨 위에)
+- 12/09 09:41 / ChatGPT(Codex) / 1-1 이중 입술 보정 노트북 게시, 실제 비교 렌더 대기 ([Colab에서 열기](https://colab.research.google.com/github/bsmkorea1216sj/AIEdu/blob/main/irene-lecture/colab_lipsync_1-1_mouth_mask.ipynb), [코드](./colab_lipsync_1-1_mouth_mask.ipynb)) / Colab 실행 연결 후 비교본 확인
 - 12/9 09:22 · ChatGPT(Codex) · 1-1 오프닝 입 모양을 촬영 프레임마다 재보정하고 어깨 보정을 최대 5%로 낮춤 ([25초 수정본](https://drive.google.com/file/d/14tYa8lmcJFpOmtRo9fAszpF3rqpgFRAM/view?usp=drivesdk), [4초 비교](https://drive.google.com/file/d/14F6ERFUKUKCFxaQHIYucgkn9ReI04vUU/view?usp=drivesdk)) · 인사 입 모양 및 체형 재검수
 - 12/9 01:51 · ChatGPT(Codex) · 1-1 새 오프닝 18.48초에 원형 화면 전환, 립싱크 재보정, 실제 Claude 팀장 보고·임원 요약 화면 삽입 ([Drive 수정본](https://drive.google.com/file/d/14tYa8lmcJFpOmtRo9fAszpF3rqpgFRAM/view?usp=drivesdk), [실습 캡처](https://drive.google.com/drive/folders/1aid3z09p_POZYiN2AlO0IBYrI8E_dHY4)) · 오프닝 수정본 검수
 - 12/9 01:43 · ChatGPT(Codex) · 1-1 새 오프닝 대본·승인 음성·25초 풀샷 립싱크 검수본 제작 ([Drive 영상](https://drive.google.com/file/d/14tYa8lmcJFpOmtRo9fAszpF3rqpgFRAM/view?usp=drivesdk), [대본](https://drive.google.com/file/d/131BinvvMfY739LBaxFneGbUiAhi6JaSK/view?usp=drivesdk)) · 새 오프닝 검수
