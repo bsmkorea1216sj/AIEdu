@@ -6,6 +6,7 @@
 > - 자세한 내용(검수, 결과, 원고)은 각 md에 두고, 여기에는 링크만 건다. 보스에게 따로 링크를 보내지 않는다.
 
 ## 최신 보고 (새 줄을 맨 위에)
+- 12/09 20:02 / ChatGPT(Codex) / T4에서 첫 실습 구간 립싱크 출력 확인. ChatGPT 조립·Claude 검수 순서 기록 ([검수 인계](./1-1_후속작업.md)) / 전체 렌더 완료 후 검수, 공개 보류
 - 12/09 19:52 / ChatGPT(Codex) / Chrome 제어 복구, 연결된 무료 T4에서 4분 연속 립싱크 실행 시작 ([코랩 실행 탭](https://colab.research.google.com/drive/1Huoypz-Br6tkXShAHRYtu2WKmpnKuDD2)) / 실행 결과 확인 대기, 공개 보류
 - 12/09 19:45 / ChatGPT(Codex) / 보스가 T4 연결을 완료했다고 알림. Chrome 제어 도구 재시도도 작업 경로 오류로 시작 실패 ([4분 실행 자료](https://drive.google.com/drive/folders/1rHb4arOKzVj3wRx81YmWL32xwHt6ptEc)) / 연결된 환경을 조작할 수 있을 때 전체 립싱크 실행. 공개 보류
 - 12/09 19:41 / ChatGPT(Codex) / 원형 진행자 재렌더는 무료 범위로 진행. 기존 MuseTalk는 TPU와 비호환, T4 CUDA는 호환 ([실행 자료](https://drive.google.com/drive/folders/1rHb4arOKzVj3wRx81YmWL32xwHt6ptEc), [검수 기록](./1-1_후속작업.md)) / 무료로 사용할 수 있는 CUDA 실행 환경 확인 필요. 영상·정지화면 3장 대기, 공개 보류
