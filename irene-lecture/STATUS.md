@@ -6,6 +6,7 @@
 > - 자세한 내용(검수, 결과, 원고)은 각 md에 두고, 여기에는 링크만 건다. 보스에게 따로 링크를 보내지 않는다.
 
 ## 최신 보고 (새 줄을 맨 위에)
+- 12/09 10:19 / ChatGPT(Codex) / 1-1 최신 오프닝과 실습 안내로 첫 1분 검수본 조립 시작 / 없음
 - 12/09 09:52 / ChatGPT(Codex) / 1-1 첫 인사 5초 입꼬리·무음 보정 완료 ([후속 기록](./1-1_후속작업.md)) / 첫 인사와 쉬는 구간 비교 확인
 - 12/09 09:52 / ChatGPT(Codex) / 1-1 첫 인사 입꼬리와 무음 구간 보정 착수 / 없음
 - 12/9 09:43 · ChatGPT(Codex) · 얼굴 입력 위치를 보정해 1-1 오프닝의 겹친 입술선을 수정하고 25초 영상·음성을 확인 ([Drive 수정본](https://drive.google.com/file/d/14tYa8lmcJFpOmtRo9fAszpF3rqpgFRAM/view?usp=drivesdk), [4초 비교](https://drive.google.com/file/d/14F6ERFUKUKCFxaQHIYucgkn9ReI04vUU/view?usp=drivesdk)) · 입술선 재검수
