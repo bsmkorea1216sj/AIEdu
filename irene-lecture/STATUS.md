@@ -6,6 +6,7 @@
 > - 자세한 내용(검수, 결과, 원고)은 각 md에 두고, 여기에는 링크만 건다. 보스에게 따로 링크를 보내지 않는다.
 
 ## 최신 보고 (새 줄을 맨 위에)
+- 12/10 12:38 / ChatGPT(Codex) / 1-1 v6 검수본 저장 ([Drive 영상](https://drive.google.com/file/d/1yqwAYjeecGIF7Kam_EKEWi38NHO-e0pU/view), [편집 기록](./1-1_후속작업.md)) / 검수본 확인, 공개 보류
 - 12/10 11:19 / ChatGPT(Codex) / 5분 영상·발화 화면 3장 생성 확인, 전송 도중 세션이 끊겨 만료. Drive 직접 저장용 [4분 노트북](./colab_lipsync_1-1_continuous.ipynb) 추가 / 새 무료 T4와 Drive 연결 승인 후 재실행, 공개 보류
 - 12/09 20:16 / ChatGPT(Codex) / 앱 종료 요청 후 기존 코랩 GPU 세션과 24구간 중 9구간 결과 로그 확인 ([코랩 실행 기록](https://colab.research.google.com/drive/1Huoypz-Br6tkXShAHRYtu2WKmpnKuDD2)) / 5분 합성·Drive 저장 확인 대기, 공개 보류
 - 12/09 20:03 / ChatGPT(Codex) / T4 연속 립싱크 코랩 로직 공유 ([코드](./continuous_musetalk.py), [실행·검수 절차](./1-1_후속작업.md)) / 렌더 완료 후 Claude 검수, 공개 보류
