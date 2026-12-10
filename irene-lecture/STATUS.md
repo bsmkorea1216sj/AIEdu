@@ -6,6 +6,7 @@
 > - 자세한 내용(검수, 결과, 원고)은 각 md에 두고, 여기에는 링크만 건다. 보스에게 따로 링크를 보내지 않는다.
 
 ## 최신 보고 (새 줄을 맨 위에)
+- 12/10 22:15 / ChatGPT(Codex) / 1-2 대본과 10분 장면표 공유. 30분 뒤 브리핑 오프닝 이후 빅테크 사례, CSV 대결·원본 대조, Projects 주간보고로 구성 ([시나리오](./youtube/1-2/SCENARIO.md)) / 대본 검토
 - 12/10 20:23 / ChatGPT(Codex) / 1-1 공개 영상에 GitHub 실습 가이드북과 00:53 실습 시작점을 안내하는 댓글을 게시하고 상단 고정 확인 ([고정 댓글](https://www.youtube.com/watch?v=AFT_pJEgmko&lc=UgzeZA2-QWAo_kGEhRJ4AaABAg)) / 없음
 - 12/10 20:07 / ChatGPT(Codex) / 사용자 첨부 JPG 원본을 YouTube 1-1 썸네일로 교체하고 Chrome 공개 목록에서 확인. GitHub 게시 자료의 기존 썸네일도 같은 파일로 교체 ([영상](https://youtu.be/AFT_pJEgmko), [썸네일](./youtube/1-1/thumbnail.jpg)) / 없음
 - 12/10 20:02 / ChatGPT(Codex) / 최신 첨부 이미지와 동일한 바스트샷 원본으로 YouTube 1-1 썸네일 교체. Chrome의 채널 공개 목록에서 반영 확인 ([영상](https://youtu.be/AFT_pJEgmko)) / 없음
