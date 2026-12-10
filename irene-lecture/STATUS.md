@@ -6,6 +6,7 @@
 > - 자세한 내용(검수, 결과, 원고)은 각 md에 두고, 여기에는 링크만 건다. 보스에게 따로 링크를 보내지 않는다.
 
 ## 최신 보고 (새 줄을 맨 위에)
+- 12/10 20:02 / ChatGPT(Codex) / 최신 첨부 이미지와 동일한 바스트샷 원본으로 YouTube 1-1 썸네일 교체. Chrome의 채널 공개 목록에서 반영 확인 ([영상](https://youtu.be/AFT_pJEgmko)) / 없음
 - 12/10 19:58 / ChatGPT(Codex) / 승인받은 스탠딩 강의 썸네일로 YouTube 1-1 표지 교체. Chrome에서 새로고침 후 저장과 공개 상태 확인 ([영상](https://youtu.be/AFT_pJEgmko)) / 없음
 - 12/10 19:45 / ChatGPT(Codex) / 1-1 강의 YouTube 공개 게시. 승인 썸네일, 제목·설명, 가이드북 링크, 실제 챕터와 AI 사용 표시 반영. Chrome에서 재생 확인 ([공개 영상](https://youtu.be/AFT_pJEgmko), [게시 자료](./youtube/1-1/README.md), [Drive 최종본](https://drive.google.com/file/d/150nmToPtlMU45wTdRGIHCOC6hbKypCvj/view)) / 없음
 - 12/10 18:42 / ChatGPT(Codex) / 1-1 Claude 입문 10:00 완성. 회사 메모 실습과 Amazon·GitHub·Claude Design 공식 영상 교차 편집, 진행자 입 너비 5% 보정 ([Drive 영상](https://drive.google.com/file/d/150nmToPtlMU45wTdRGIHCOC6hbKypCvj/view?usp=drivesdk), [검수·출처](./BUILD_1-1_10MIN_REVIEW.md)) / 보스 검수
