@@ -6,6 +6,7 @@
 > - 자세한 내용(검수, 결과, 원고)은 각 md에 두고, 여기에는 링크만 건다. 보스에게 따로 링크를 보내지 않는다.
 
 ## 최신 보고 (새 줄을 맨 위에)
+- 12/11 01:08 / ChatGPT(Codex) / 1-1 제목을 ‘퇴근 3분 전, 클로드로 팀장 보고 끝내기’로, 썸네일을 ‘팀장님 한 줄만 주세요’ 바스트샷으로 교체. Chrome 공개 목록 확인. 교체 전 Studio는 게시 후 약 5시간 12분, 조회 19회, 노출 330회, 클릭률 0.6%, 노출 경유 조회 2회 ([영상](https://youtu.be/AFT_pJEgmko), [게시 자료](./youtube/1-1/README.md)) / 교체 후 노출·클릭 확인
 - 12/10 22:15 / ChatGPT(Codex) / 1-2 대본과 10분 장면표 공유. 30분 뒤 브리핑 오프닝 이후 빅테크 사례, CSV 대결·원본 대조, Projects 주간보고로 구성 ([시나리오](./youtube/1-2/SCENARIO.md)) / 대본 검토
 - 12/10 20:23 / ChatGPT(Codex) / 1-1 공개 영상에 GitHub 실습 가이드북과 00:53 실습 시작점을 안내하는 댓글을 게시하고 상단 고정 확인 ([고정 댓글](https://www.youtube.com/watch?v=AFT_pJEgmko&lc=UgzeZA2-QWAo_kGEhRJ4AaABAg)) / 없음
 - 12/10 20:07 / ChatGPT(Codex) / 사용자 첨부 JPG 원본을 YouTube 1-1 썸네일로 교체하고 Chrome 공개 목록에서 확인. GitHub 게시 자료의 기존 썸네일도 같은 파일로 교체 ([영상](https://youtu.be/AFT_pJEgmko), [썸네일](./youtube/1-1/thumbnail.jpg)) / 없음
