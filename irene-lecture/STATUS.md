@@ -6,6 +6,7 @@
 > - 자세한 내용(검수, 결과, 원고)은 각 md에 두고, 여기에는 링크만 건다. 보스에게 따로 링크를 보내지 않는다.
 
 ## 최신 보고 (새 줄을 맨 위에)
+- 12/10 17:14 / ChatGPT(Codex) / 1-1 수정본 4:36. 3:10·4:10 부근 긴 무음과 구절 중간 쉼을 줄이고 오프닝 10초대·엔딩 입꼬리 보정 ([Drive 영상](https://drive.google.com/file/d/1FZUdL44YX9MFGceSJgcwOTYiI9L86ohx/view?usp=drivesdk), [제작 과정](./BUILD_1-1_5MIN_REVIEW.md)) / 보스 검수, 공개 보류
 - 12/10 13:57 / ChatGPT(Codex) / 1-1 전체 5분 조립 완료. 입 크기 90% 오프닝과 실습 원형, 말투 스킬·주간보고 반영. 9,000프레임과 음성 확인 ([Drive 영상](https://drive.google.com/file/d/1QkpMrX9m0F3B2ooTNYhTM4d2rARtW5iP/view?usp=drivesdk), [정지 화면 다섯 장](https://drive.google.com/file/d/1vWD6SGmpVh6n8RQw0gCDxmMyaljuUNLI/view?usp=drivesdk), [제작 과정](./BUILD_1-1_5MIN_REVIEW.md)) / 보스 검수, 공개 보류
 - 12/10 13:24 / ChatGPT(Codex) / 1-1 오프닝 25초에서 입 중심 기준 가로·세로 90% 보정. 15곳과 기존 음성 확인 ([Drive 검수본](https://drive.google.com/file/d/1JVFMIkyz7ghYLvWD-IJOc237C0thmBbn/view?usp=drivesdk)) / 보정본 검수, 공개 보류
 - 12/10 13:17 / ChatGPT(Codex) / 1-1 오프닝 25초, 입술 아래 보정 범위를 넓혀 겹침을 줄이고 10초 부근 포함 14개 프레임과 기존 음성 확인 ([Drive 검수본](https://drive.google.com/file/d/1m0EBXAzGLE3RBIAfCkE5hBL9VcauN7EM/view?usp=drivesdk)) / 보정본 검수, 공개 보류
