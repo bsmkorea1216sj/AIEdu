@@ -24,7 +24,7 @@ export interface WeekCurriculum {
   difficulty?: 'beginner' | 'intermediate' | 'advanced';
 }
 
-// 7시간 커리큘럼 데이터 — week = PART, session = PART 안의 순서 (교시는 제목에 표기)
+// 8시간 커리큘럼 데이터 — week = PART, session = PART 안의 순서 (교시는 제목에 표기)
 export const curriculum: WeekCurriculum[] = [
   {
     week: 1,
@@ -95,9 +95,9 @@ export const curriculum: WeekCurriculum[] = [
   },
   {
     week: 2,
-    title: '바이브코딩 웹앱 만들기 & 배포',
+    title: '바이브코딩 웹앱 · 배포 & 사례 공유',
     description:
-      '후반부(5~7교시): 클로드 웹 바이브코딩으로 나만의 홈페이지(Apps Script), CSV BI 웹앱(Artifacts), GitHub Pages 배포',
+      '후반부(5~8교시): 클로드 웹 바이브코딩으로 나만의 홈페이지(Apps Script), CSV BI 웹앱(Artifacts), GitHub Pages 배포, 우리 회사 적용 사례 공유',
     sessions: [
       {
         session: 1,
@@ -141,9 +141,23 @@ export const curriculum: WeekCurriculum[] = [
           '사내 DB·RAG로 넓히는 3단계 확장 로드맵을 설명할 수 있습니다.',
         ],
       },
+      {
+        session: 4,
+        type: 'lab',
+        title: '[8교시] 우리 회사 적용 사례 공유',
+        hasContent: true,
+        markdownPath: '/content/week2/2-4-case-sharing.md',
+        description: '내 업무 1건에 오늘 만든 도구 적용, 사례 카드 발표·피드백, 현업 적용 계획서, 설문·수료',
+        awsServices: ['Claude Web', 'Skills', 'Projects'],
+        learningObjectives: [
+          '오늘 만든 도구 중 하나를 내 업무 1건에 적용한 사례를 정리할 수 있습니다.',
+          '3분 발표로 사례를 공유하고 피드백을 반영할 수 있습니다.',
+          '다음 주부터 실행할 현업 적용 계획서를 작성할 수 있습니다.',
+        ],
+      },
     ],
     prerequisites: ['PART 1 완료 (PRD.md)', 'Google 계정', 'GitHub 계정'],
-    estimatedTime: '180분',
+    estimatedTime: '240분',
     difficulty: 'beginner',
   },
 ];
