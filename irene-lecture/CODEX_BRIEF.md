@@ -2,6 +2,7 @@
 
 > 읽는 사람: 노트북의 Codex(ChatGPT)와 Claude Code. `irene-lecture/` 작업을 할 때 **이 파일을 가장 먼저 읽는다.**
 > 이어서 읽을 파일: `VIDEO_PIPELINE.md`(제작 절차) → `WORK_ORDER.md`(1교시 장면표) → `CHATGPT_VOICE.md`(음성)
+> 김교수가 출연하는 영상은 편집 전에 [고정 입 모양 참조와 10초 검수 루틴](./VIDEO_PIPELINE.md#7-김교수-입-모양-제작-루틴)을 확인한다.
 > 이 작업은 보스가 직접 맡긴 일이다. 따라서 AGENTS.md의 "이슈로 위임된 작업만" 규칙에서 예외다.
 
 ## 1. 누구를 위해, 무엇을
