@@ -109,7 +109,7 @@ clasp push
 `test/run.js` 의 문항을 바꿔 노트북에서 돌려 봅니다.
 
 ```bash
-cd chatbot-template && node test/run.js
+# (테스트 스크립트는 공개 저장소에 포함하지 않았습니다)
 ```
 
 점수가 `SCORE_FLOOR`(현재 0.30) 근처로 몰리면 `apps-script/Search.gs` 에서
